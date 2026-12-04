@@ -1,18 +1,17 @@
 {
  "meta": {
-  "generated": "2026-12-04 12:40Z",
-  "n_rows": 106,
-  "n_fights": 53,
-  "n_cards": 12,
+  "generated": "2026-12-04 21:30Z",
+  "n_rows": 144,
+  "n_fights": 72,
+  "n_cards": 13,
   "books": [
    "ballybet",
    "betmgm",
    "draftkings",
    "espnbet",
-   "fanduel",
-   "williamhill_us"
+   "fanduel"
   ],
-  "credits_left": "97370",
+  "credits_left": "97189",
   "sports": [
    "Boxing",
    "MMA"
@@ -22,358 +21,46 @@
  "rows": [
   {
    "sport": "Boxing",
-   "fighter": "Frazer Clarke",
-   "opponent": "Dan Garber",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T19:00:00Z",
-   "is_main": false,
-   "best_price": -5000,
-   "best_book": "draftkings",
-   "worst_price": -5000,
-   "n_books": 1,
-   "fair_p": 0.9321,
-   "mkt_p": 0.9804,
-   "ev_best": -4.93,
-   "shop_gain": 0.0,
-   "hedge_price": 1300,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0518,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": -5000,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Dan Garber",
-   "opponent": "Frazer Clarke",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T19:00:00Z",
-   "is_main": false,
-   "best_price": 1300,
-   "best_book": "draftkings",
-   "worst_price": 1300,
-   "n_books": 1,
-   "fair_p": 0.0679,
-   "mkt_p": 0.0714,
-   "ev_best": -4.93,
-   "shop_gain": 0.0,
-   "hedge_price": -5000,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0518,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1300,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Aaron Mckenna",
-   "opponent": "Jevgenijs Aleksejevs",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T20:00:00Z",
-   "is_main": false,
-   "best_price": -2400,
-   "best_book": "fanduel",
-   "worst_price": -3500,
-   "n_books": 2,
-   "fair_p": 0.9048,
-   "mkt_p": 0.96,
-   "ev_best": -5.75,
-   "shop_gain": 0.0122,
-   "hedge_price": 1100,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0433,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": -2400,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -3500,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Elliott Whale",
-   "opponent": "Bobby Faulkner",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T20:00:00Z",
-   "is_main": false,
-   "best_price": -250,
-   "best_book": "espnbet",
-   "worst_price": -290,
-   "n_books": 3,
-   "fair_p": 0.6905,
-   "mkt_p": 0.7143,
-   "ev_best": -3.33,
-   "shop_gain": 0.0293,
-   "hedge_price": 210,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0369,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": -250,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -275,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -290,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Bobby Faulkner",
-   "opponent": "Elliott Whale",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T20:00:00Z",
-   "is_main": false,
-   "best_price": 210,
-   "best_book": "draftkings",
-   "worst_price": 175,
-   "n_books": 3,
-   "fair_p": 0.3095,
-   "mkt_p": 0.3226,
-   "ev_best": -4.05,
-   "shop_gain": 0.0411,
-   "hedge_price": -250,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0369,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 210,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 200,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 175,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Jevgenijs Aleksejevs",
-   "opponent": "Aaron Mckenna",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T20:00:00Z",
-   "is_main": false,
-   "best_price": 1100,
-   "best_book": "draftkings",
-   "worst_price": 730,
-   "n_books": 2,
-   "fair_p": 0.0952,
-   "mkt_p": 0.0833,
-   "ev_best": 14.27,
-   "shop_gain": 0.0371,
-   "hedge_price": -2400,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0433,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1100,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 730,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Francesca Hennessy",
-   "opponent": "Johanna Wonyou",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T21:00:00Z",
-   "is_main": false,
-   "best_price": -350,
-   "best_book": "betmgm",
-   "worst_price": -460,
-   "n_books": 4,
-   "fair_p": 0.7631,
-   "mkt_p": 0.7778,
-   "ev_best": -1.89,
-   "shop_gain": 0.0437,
-   "hedge_price": 300,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0278,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": -350,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -425,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -460,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Johanna Wonyou",
-   "opponent": "Francesca Hennessy",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T21:00:00Z",
-   "is_main": false,
-   "best_price": 300,
-   "best_book": "draftkings",
-   "worst_price": 250,
-   "n_books": 4,
-   "fair_p": 0.2369,
-   "mkt_p": 0.25,
-   "ev_best": -5.23,
-   "shop_gain": 0.0357,
-   "hedge_price": -350,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0278,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 300,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 300,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 290,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 250,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
    "fighter": "Adam Azim",
    "opponent": "Gabriel Gollaz Valenzuela",
    "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
    "card_date": "2026-12-04",
    "commence": "2026-12-04T22:00:00Z",
    "is_main": true,
-   "best_price": -1000,
-   "best_book": "betmgm",
+   "best_price": -1200,
+   "best_book": "draftkings",
    "worst_price": -1600,
    "n_books": 4,
-   "fair_p": 0.8773,
-   "mkt_p": 0.9091,
-   "ev_best": -3.5,
-   "shop_gain": 0.0321,
-   "hedge_price": 750,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0267,
+   "fair_p": 0.8858,
+   "mkt_p": 0.9231,
+   "ev_best": -4.04,
+   "shop_gain": 0.0181,
+   "hedge_price": 850,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0283,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": -1000,
+     "book": "draftkings",
+     "price": -1200,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -1200,
+     "book": "espnbet",
+     "price": -1600,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -1200,
+     "price": -1600,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "betmgm",
      "price": -1600,
      "best": false,
      "bettable": true
@@ -388,28 +75,34 @@
    "card_date": "2026-12-04",
    "commence": "2026-12-04T22:00:00Z",
    "is_main": true,
-   "best_price": 750,
-   "best_book": "espnbet",
-   "worst_price": 550,
+   "best_price": 850,
+   "best_book": "fanduel",
+   "worst_price": 650,
    "n_books": 4,
-   "fair_p": 0.1227,
-   "mkt_p": 0.1176,
-   "ev_best": 4.33,
-   "shop_gain": 0.0362,
-   "hedge_price": -1000,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0267,
+   "fair_p": 0.1142,
+   "mkt_p": 0.1053,
+   "ev_best": 8.47,
+   "shop_gain": 0.0281,
+   "hedge_price": -1200,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0283,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": 750,
+     "book": "fanduel",
+     "price": 850,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "espnbet",
+     "price": 750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
      "price": 700,
      "best": false,
      "bettable": true
@@ -417,12 +110,6 @@
     {
      "book": "draftkings",
      "price": 650,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 550,
      "best": false,
      "bettable": true
     }
@@ -434,44 +121,38 @@
    "opponent": "Robert Bryczek",
    "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
-   "commence": "2026-12-05T15:00:00Z",
+   "commence": "2026-12-05T15:15:00Z",
    "is_main": false,
-   "best_price": -265,
-   "best_book": "fanduel",
+   "best_price": -290,
+   "best_book": "draftkings",
    "worst_price": -295,
-   "n_books": 5,
-   "fair_p": 0.7086,
-   "mkt_p": 0.726,
-   "ev_best": -2.4,
-   "shop_gain": 0.0208,
+   "n_books": 4,
+   "fair_p": 0.7136,
+   "mkt_p": 0.7436,
+   "ev_best": -4.04,
+   "shop_gain": 0.0032,
    "hedge_price": 235,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0245,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0421,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": -265,
+     "book": "draftkings",
+     "price": -290,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -280,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -285,
-     "best": false,
+     "book": "fanduel",
+     "price": -290,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -290,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -488,22 +169,34 @@
    "opponent": "Anvarbek Daniyalbekov",
    "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
-   "commence": "2026-12-05T15:00:00Z",
+   "commence": "2026-12-05T15:15:00Z",
    "is_main": false,
    "best_price": 235,
-   "best_book": "espnbet",
-   "worst_price": 210,
-   "n_books": 5,
-   "fair_p": 0.2914,
+   "best_book": "draftkings",
+   "worst_price": 225,
+   "n_books": 4,
+   "fair_p": 0.2864,
    "mkt_p": 0.2985,
-   "ev_best": -2.38,
-   "shop_gain": 0.0241,
-   "hedge_price": -265,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0245,
+   "ev_best": -4.04,
+   "shop_gain": 0.0092,
+   "hedge_price": -290,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0421,
    "low_hold": false,
    "arb": false,
    "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 235,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 235,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "espnbet",
      "price": 235,
@@ -511,26 +204,8 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 230,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 230,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
      "price": 225,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 210,
      "best": false,
      "bettable": true
     }
@@ -544,36 +219,24 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:30:00Z",
    "is_main": false,
-   "best_price": -176,
+   "best_price": -184,
    "best_book": "fanduel",
-   "worst_price": -186,
-   "n_books": 5,
-   "fair_p": 0.6164,
-   "mkt_p": 0.6377,
-   "ev_best": -3.33,
-   "shop_gain": 0.0127,
-   "hedge_price": 154,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0314,
+   "worst_price": -190,
+   "n_books": 4,
+   "fair_p": 0.6222,
+   "mkt_p": 0.6479,
+   "ev_best": -3.96,
+   "shop_gain": 0.0073,
+   "hedge_price": 160,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0325,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -176,
+     "price": -184,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -180,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -180,
-     "best": false,
      "bettable": true
     },
     {
@@ -587,6 +250,12 @@
      "price": -186,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -190,
+     "best": false,
+     "bettable": true
     }
    ]
   },
@@ -598,47 +267,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:30:00Z",
    "is_main": false,
-   "best_price": 154,
-   "best_book": "draftkings",
-   "worst_price": 142,
-   "n_books": 5,
-   "fair_p": 0.3836,
-   "mkt_p": 0.3937,
-   "ev_best": -2.58,
-   "shop_gain": 0.0195,
-   "hedge_price": -176,
+   "best_price": 160,
+   "best_book": "espnbet",
+   "worst_price": 148,
+   "n_books": 4,
+   "fair_p": 0.3778,
+   "mkt_p": 0.3846,
+   "ev_best": -1.78,
+   "shop_gain": 0.0186,
+   "hedge_price": -184,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0314,
+   "combined_hold": 0.0325,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 154,
+     "book": "espnbet",
+     "price": 160,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 150,
+     "book": "fanduel",
+     "price": 154,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 150,
+     "book": "draftkings",
+     "price": 154,
      "best": false,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": 148,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 142,
      "best": false,
      "bettable": true
     }
@@ -652,47 +315,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:55:00Z",
    "is_main": false,
-   "best_price": -130,
-   "best_book": "draftkings",
-   "worst_price": -138,
-   "n_books": 5,
-   "fair_p": 0.5507,
-   "mkt_p": 0.5652,
-   "ev_best": -2.58,
-   "shop_gain": 0.0146,
-   "hedge_price": 115,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0303,
+   "best_price": -127,
+   "best_book": "ballybet",
+   "worst_price": -134,
+   "n_books": 4,
+   "fair_p": 0.5427,
+   "mkt_p": 0.5595,
+   "ev_best": -2.99,
+   "shop_gain": 0.0132,
+   "hedge_price": 114,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0268,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "ballybet",
+     "price": -127,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": -130,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -130,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -135,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -137,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -138,
+     "price": -134,
      "best": false,
      "bettable": true
     }
@@ -706,36 +363,24 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:55:00Z",
    "is_main": false,
-   "best_price": 115,
-   "best_book": "williamhill_us",
-   "worst_price": 110,
-   "n_books": 5,
-   "fair_p": 0.4493,
-   "mkt_p": 0.4651,
-   "ev_best": -3.39,
-   "shop_gain": 0.0111,
-   "hedge_price": -130,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0303,
+   "best_price": 114,
+   "best_book": "fanduel",
+   "worst_price": 102,
+   "n_books": 4,
+   "fair_p": 0.4573,
+   "mkt_p": 0.4673,
+   "ev_best": -2.15,
+   "shop_gain": 0.0278,
+   "hedge_price": -127,
+   "hedge_book": "ballybet",
+   "combined_hold": 0.0268,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": 115,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": 112,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 112,
-     "best": false,
+     "price": 114,
+     "best": true,
      "bettable": true
     },
     {
@@ -747,6 +392,12 @@
     {
      "book": "espnbet",
      "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 102,
      "best": false,
      "bettable": true
     }
@@ -760,47 +411,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:20:00Z",
    "is_main": false,
-   "best_price": -125,
-   "best_book": "williamhill_us",
-   "worst_price": -138,
-   "n_books": 5,
-   "fair_p": 0.5514,
-   "mkt_p": 0.5556,
-   "ev_best": -0.74,
-   "shop_gain": 0.0243,
-   "hedge_price": 115,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0207,
+   "best_price": -135,
+   "best_book": "draftkings",
+   "worst_price": -139,
+   "n_books": 4,
+   "fair_p": 0.5524,
+   "mkt_p": 0.5745,
+   "ev_best": -3.84,
+   "shop_gain": 0.0071,
+   "hedge_price": 118,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0332,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -134,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": -135,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -135,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": -138,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -139,
      "best": false,
      "bettable": true
     }
@@ -814,24 +459,30 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:20:00Z",
    "is_main": false,
-   "best_price": 115,
-   "best_book": "espnbet",
-   "worst_price": 105,
-   "n_books": 5,
-   "fair_p": 0.4486,
-   "mkt_p": 0.4651,
-   "ev_best": -3.55,
-   "shop_gain": 0.0227,
-   "hedge_price": -125,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0207,
+   "best_price": 118,
+   "best_book": "fanduel",
+   "worst_price": 112,
+   "n_books": 4,
+   "fair_p": 0.4476,
+   "mkt_p": 0.4587,
+   "ev_best": -2.42,
+   "shop_gain": 0.013,
+   "hedge_price": -135,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0332,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "fanduel",
+     "price": 118,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
      "price": 115,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -841,104 +492,8 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 112,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": 107,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 105,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "MMA",
-   "fighter": "Matthieu Duclos",
-   "opponent": "Modestino Rodrigues",
-   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
-   "card_date": "2026-12-05",
-   "commence": "2026-12-05T16:40:00Z",
-   "is_main": false,
-   "best_price": -125,
-   "best_book": "espnbet",
-   "worst_price": -130,
-   "n_books": 3,
-   "fair_p": 0.538,
-   "mkt_p": 0.5556,
-   "ev_best": -3.17,
-   "shop_gain": 0.0097,
-   "hedge_price": 110,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0317,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": -125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -130,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -130,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "MMA",
-   "fighter": "Modestino Rodrigues",
-   "opponent": "Matthieu Duclos",
-   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
-   "card_date": "2026-12-05",
-   "commence": "2026-12-05T16:40:00Z",
-   "is_main": false,
-   "best_price": 110,
-   "best_book": "williamhill_us",
-   "worst_price": 105,
-   "n_books": 3,
-   "fair_p": 0.462,
-   "mkt_p": 0.4762,
-   "ev_best": -2.97,
-   "shop_gain": 0.0116,
-   "hedge_price": -125,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0317,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "williamhill_us",
-     "price": 110,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 106,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 105,
+     "price": 112,
      "best": false,
      "bettable": true
     }
@@ -950,7 +505,7 @@
    "opponent": "Alejandro Morales Chazaro",
    "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
    "card_date": "2026-12-05",
-   "commence": "2026-12-05T17:00:00Z",
+   "commence": "2026-12-05T16:30:00Z",
    "is_main": false,
    "best_price": -10000,
    "best_book": "draftkings",
@@ -976,11 +531,71 @@
   },
   {
    "sport": "Boxing",
+   "fighter": "Harley Burrows",
+   "opponent": "Giulio Fiorillo",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": -4000,
+   "best_book": "draftkings",
+   "worst_price": -4000,
+   "n_books": 1,
+   "fair_p": 0.936,
+   "mkt_p": 0.9756,
+   "ev_best": -4.06,
+   "shop_gain": 0.0,
+   "hedge_price": 1400,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0423,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -4000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Connor Mitchell",
+   "opponent": "Fernando Morillo",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": -3000,
+   "best_book": "draftkings",
+   "worst_price": -3000,
+   "n_books": 1,
+   "fair_p": 0.9264,
+   "mkt_p": 0.9677,
+   "ev_best": -4.28,
+   "shop_gain": 0.0,
+   "hedge_price": 1200,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0447,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -3000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
    "fighter": "Louie Ward",
    "opponent": "James Francis",
    "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
    "card_date": "2026-12-05",
-   "commence": "2026-12-05T17:00:00Z",
+   "commence": "2026-12-05T16:30:00Z",
    "is_main": false,
    "best_price": -2500,
    "best_book": "draftkings",
@@ -1011,6 +626,204 @@
    ]
   },
   {
+   "sport": "Boxing",
+   "fighter": "James Francis",
+   "opponent": "Louie Ward",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": 1000,
+   "best_book": "draftkings",
+   "worst_price": 1000,
+   "n_books": 2,
+   "fair_p": 0.0861,
+   "mkt_p": 0.0909,
+   "ev_best": -5.26,
+   "shop_gain": 0.0,
+   "hedge_price": -2500,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0524,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Fernando Morillo",
+   "opponent": "Connor Mitchell",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": 1200,
+   "best_book": "draftkings",
+   "worst_price": 1200,
+   "n_books": 1,
+   "fair_p": 0.0736,
+   "mkt_p": 0.0769,
+   "ev_best": -4.28,
+   "shop_gain": 0.0,
+   "hedge_price": -3000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0447,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1200,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Giulio Fiorillo",
+   "opponent": "Harley Burrows",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": 1400,
+   "best_book": "draftkings",
+   "worst_price": 1400,
+   "n_books": 1,
+   "fair_p": 0.064,
+   "mkt_p": 0.0667,
+   "ev_best": -4.06,
+   "shop_gain": 0.0,
+   "hedge_price": -4000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0423,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1400,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Alejandro Morales Chazaro",
+   "opponent": "Adam Maca",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:30:00Z",
+   "is_main": false,
+   "best_price": 2000,
+   "best_book": "draftkings",
+   "worst_price": 2000,
+   "n_books": 1,
+   "fair_p": 0.0459,
+   "mkt_p": 0.0476,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": -10000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 2000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Matthieu Duclos",
+   "opponent": "Modestino Rodrigues",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:40:00Z",
+   "is_main": false,
+   "best_price": -125,
+   "best_book": "espnbet",
+   "worst_price": -126,
+   "n_books": 2,
+   "fair_p": 0.5347,
+   "mkt_p": 0.5556,
+   "ev_best": -3.75,
+   "shop_gain": 0.002,
+   "hedge_price": 108,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0363,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -125,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -126,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Modestino Rodrigues",
+   "opponent": "Matthieu Duclos",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T16:40:00Z",
+   "is_main": false,
+   "best_price": 108,
+   "best_book": "fanduel",
+   "worst_price": 105,
+   "n_books": 2,
+   "fair_p": 0.4653,
+   "mkt_p": 0.4808,
+   "ev_best": -3.22,
+   "shop_gain": 0.007,
+   "hedge_price": -125,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0363,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 108,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 105,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
    "sport": "MMA",
    "fighter": "Mateusz Rebecki",
    "opponent": "Elves Brenner",
@@ -1018,47 +831,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
-   "best_price": -134,
+   "best_price": -132,
    "best_book": "fanduel",
-   "worst_price": -140,
-   "n_books": 5,
-   "fair_p": 0.5514,
-   "mkt_p": 0.5726,
-   "ev_best": -3.7,
-   "shop_gain": 0.0107,
+   "worst_price": -143,
+   "n_books": 4,
+   "fair_p": 0.5603,
+   "mkt_p": 0.569,
+   "ev_best": -1.52,
+   "shop_gain": 0.0195,
    "hedge_price": 120,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0272,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0235,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -134,
+     "price": -132,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -135,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -135,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -137,
-     "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -140,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -142,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -143,
      "best": false,
      "bettable": true
     }
@@ -1145,19 +952,25 @@
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
    "best_price": 120,
-   "best_book": "espnbet",
-   "worst_price": 110,
-   "n_books": 5,
-   "fair_p": 0.4486,
+   "best_book": "draftkings",
+   "worst_price": 112,
+   "n_books": 4,
+   "fair_p": 0.4397,
    "mkt_p": 0.4545,
-   "ev_best": -1.32,
-   "shop_gain": 0.0216,
-   "hedge_price": -134,
+   "ev_best": -3.26,
+   "shop_gain": 0.0172,
+   "hedge_price": -132,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0272,
+   "combined_hold": 0.0235,
    "low_hold": false,
    "arb": false,
    "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 120,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "espnbet",
      "price": 120,
@@ -1165,93 +978,15 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "ballybet",
      "price": 115,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 114,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": 110,
+     "price": 112,
      "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 110,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "James Francis",
-   "opponent": "Louie Ward",
-   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
-   "card_date": "2026-12-05",
-   "commence": "2026-12-05T17:00:00Z",
-   "is_main": false,
-   "best_price": 1000,
-   "best_book": "draftkings",
-   "worst_price": 1000,
-   "n_books": 2,
-   "fair_p": 0.0861,
-   "mkt_p": 0.0909,
-   "ev_best": -5.26,
-   "shop_gain": 0.0,
-   "hedge_price": -2500,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0524,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Alejandro Morales Chazaro",
-   "opponent": "Adam Maca",
-   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
-   "card_date": "2026-12-05",
-   "commence": "2026-12-05T17:00:00Z",
-   "is_main": false,
-   "best_price": 2000,
-   "best_book": "draftkings",
-   "worst_price": 2000,
-   "n_books": 1,
-   "fair_p": 0.0459,
-   "mkt_p": 0.0476,
-   "ev_best": -3.63,
-   "shop_gain": 0.0,
-   "hedge_price": -10000,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0377,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 2000,
-     "best": true,
      "bettable": true
     }
    ]
@@ -1264,47 +999,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:20:00Z",
    "is_main": false,
-   "best_price": -185,
-   "best_book": "espnbet",
-   "worst_price": -192,
-   "n_books": 5,
-   "fair_p": 0.6234,
-   "mkt_p": 0.6491,
-   "ev_best": -3.96,
-   "shop_gain": 0.0084,
-   "hedge_price": 160,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0337,
-   "low_hold": false,
+   "best_price": -184,
+   "best_book": "fanduel",
+   "worst_price": -215,
+   "n_books": 4,
+   "fair_p": 0.6367,
+   "mkt_p": 0.6479,
+   "ev_best": -1.72,
+   "shop_gain": 0.0347,
+   "hedge_price": 170,
+   "hedge_book": "ballybet",
+   "combined_hold": 0.0183,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": -185,
+     "book": "fanduel",
+     "price": -184,
      "best": true,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": -186,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -188,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -190,
+     "book": "espnbet",
+     "price": -195,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": -192,
+     "price": -198,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -215,
      "best": false,
      "bettable": true
     }
@@ -1318,47 +1047,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:20:00Z",
    "is_main": false,
-   "best_price": 160,
-   "best_book": "williamhill_us",
-   "worst_price": 148,
-   "n_books": 5,
-   "fair_p": 0.3766,
-   "mkt_p": 0.3846,
-   "ev_best": -2.08,
-   "shop_gain": 0.0186,
-   "hedge_price": -185,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0337,
-   "low_hold": false,
+   "best_price": 170,
+   "best_book": "ballybet",
+   "worst_price": 154,
+   "n_books": 4,
+   "fair_p": 0.3633,
+   "mkt_p": 0.3704,
+   "ev_best": -1.92,
+   "shop_gain": 0.0233,
+   "hedge_price": -184,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0183,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": 160,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 160,
+     "book": "ballybet",
+     "price": 170,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": 155,
+     "price": 165,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 164,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 152,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 148,
+     "price": 154,
      "best": false,
      "bettable": true
     }
@@ -1372,47 +1095,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:40:00Z",
    "is_main": false,
-   "best_price": -140,
-   "best_book": "espnbet",
-   "worst_price": -155,
-   "n_books": 5,
-   "fair_p": 0.5699,
-   "mkt_p": 0.5833,
-   "ev_best": -2.31,
-   "shop_gain": 0.0245,
-   "hedge_price": 130,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0181,
-   "low_hold": true,
+   "best_price": -143,
+   "best_book": "ballybet",
+   "worst_price": -150,
+   "n_books": 4,
+   "fair_p": 0.5707,
+   "mkt_p": 0.5885,
+   "ev_best": -3.02,
+   "shop_gain": 0.0115,
+   "hedge_price": 125,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0329,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": -140,
+     "book": "ballybet",
+     "price": -143,
      "best": true,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": -143,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": -148,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -150,
+     "price": -144,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": -155,
+     "price": -148,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -150,
      "best": false,
      "bettable": true
     }
@@ -1426,41 +1143,35 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:40:00Z",
    "is_main": false,
-   "best_price": 130,
-   "best_book": "draftkings",
+   "best_price": 125,
+   "best_book": "espnbet",
    "worst_price": 116,
-   "n_books": 5,
-   "fair_p": 0.4301,
-   "mkt_p": 0.4348,
-   "ev_best": -1.07,
-   "shop_gain": 0.0282,
-   "hedge_price": -140,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0181,
-   "low_hold": true,
+   "n_books": 4,
+   "fair_p": 0.4293,
+   "mkt_p": 0.4444,
+   "ev_best": -3.41,
+   "shop_gain": 0.0185,
+   "hedge_price": -143,
+   "hedge_book": "ballybet",
+   "combined_hold": 0.0329,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 130,
+     "book": "espnbet",
+     "price": 125,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 125,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": 122,
+     "price": 124,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 120,
+     "book": "draftkings",
+     "price": 124,
      "best": false,
      "bettable": true
     },
@@ -1480,47 +1191,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:15:00Z",
    "is_main": false,
-   "best_price": -180,
-   "best_book": "draftkings",
-   "worst_price": -188,
-   "n_books": 5,
-   "fair_p": 0.6164,
-   "mkt_p": 0.6429,
-   "ev_best": -4.11,
-   "shop_gain": 0.0099,
-   "hedge_price": 152,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0397,
+   "best_price": -175,
+   "best_book": "ballybet",
+   "worst_price": -192,
+   "n_books": 4,
+   "fair_p": 0.6192,
+   "mkt_p": 0.6364,
+   "ev_best": -2.69,
+   "shop_gain": 0.0212,
+   "hedge_price": 160,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.021,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -180,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": -180,
+     "price": -175,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -180,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -180,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -188,
+     "price": -184,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -192,
      "best": false,
      "bettable": true
     }
@@ -1534,29 +1239,29 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:15:00Z",
    "is_main": false,
-   "best_price": 152,
-   "best_book": "fanduel",
-   "worst_price": 143,
-   "n_books": 5,
-   "fair_p": 0.3836,
-   "mkt_p": 0.3968,
-   "ev_best": -3.34,
-   "shop_gain": 0.0147,
-   "hedge_price": -180,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0397,
+   "best_price": 160,
+   "best_book": "draftkings",
+   "worst_price": 138,
+   "n_books": 4,
+   "fair_p": 0.3808,
+   "mkt_p": 0.3846,
+   "ev_best": -1.0,
+   "shop_gain": 0.0356,
+   "hedge_price": -175,
+   "hedge_book": "ballybet",
+   "combined_hold": 0.021,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 152,
+     "book": "draftkings",
+     "price": 160,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 150,
+     "book": "fanduel",
+     "price": 154,
      "best": false,
      "bettable": true
     },
@@ -1567,14 +1272,8 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": 143,
+     "price": 138,
      "best": false,
      "bettable": true
     }
@@ -1590,15 +1289,15 @@
    "is_main": false,
    "best_price": -310,
    "best_book": "draftkings",
-   "worst_price": -340,
-   "n_books": 5,
-   "fair_p": 0.7273,
+   "worst_price": -335,
+   "n_books": 4,
+   "fair_p": 0.7297,
    "mkt_p": 0.7561,
-   "ev_best": -3.81,
-   "shop_gain": 0.0166,
-   "hedge_price": 260,
+   "ev_best": -3.49,
+   "shop_gain": 0.014,
+   "hedge_price": 265,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0339,
+   "combined_hold": 0.0301,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -1609,26 +1308,20 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -320,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
      "price": -320,
      "best": false,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": -335,
+     "book": "fanduel",
+     "price": -330,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -340,
+     "book": "ballybet",
+     "price": -335,
      "best": false,
      "bettable": true
     }
@@ -1642,35 +1335,29 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:45:00Z",
    "is_main": false,
-   "best_price": 260,
+   "best_price": 265,
    "best_book": "fanduel",
    "worst_price": 250,
-   "n_books": 5,
-   "fair_p": 0.2727,
-   "mkt_p": 0.2778,
-   "ev_best": -1.82,
-   "shop_gain": 0.0079,
+   "n_books": 4,
+   "fair_p": 0.2703,
+   "mkt_p": 0.274,
+   "ev_best": -1.35,
+   "shop_gain": 0.0117,
    "hedge_price": -310,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0339,
+   "combined_hold": 0.0301,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 260,
+     "price": 265,
      "best": true,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": 255,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 250,
      "best": false,
      "bettable": true
     },
@@ -1696,29 +1383,35 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:15:00Z",
    "is_main": false,
-   "best_price": -150,
-   "best_book": "williamhill_us",
-   "worst_price": -176,
-   "n_books": 5,
-   "fair_p": 0.5951,
-   "mkt_p": 0.6,
-   "ev_best": -0.81,
-   "shop_gain": 0.0377,
-   "hedge_price": 142,
+   "best_price": -160,
+   "best_book": "espnbet",
+   "worst_price": -167,
+   "n_books": 4,
+   "fair_p": 0.5942,
+   "mkt_p": 0.6154,
+   "ev_best": -3.44,
+   "shop_gain": 0.0101,
+   "hedge_price": 138,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0132,
-   "low_hold": true,
+   "combined_hold": 0.0356,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -150,
+     "book": "espnbet",
+     "price": -160,
      "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": -155,
+     "price": -162,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -164,
      "best": false,
      "bettable": true
     },
@@ -1727,16 +1420,76 @@
      "price": -167,
      "best": false,
      "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "William Crolla",
+   "opponent": "Billy Stanbury",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T19:15:00Z",
+   "is_main": false,
+   "best_price": -160,
+   "best_book": "betmgm",
+   "worst_price": -165,
+   "n_books": 2,
+   "fair_p": 0.582,
+   "mkt_p": 0.6154,
+   "ev_best": -5.43,
+   "shop_gain": 0.0073,
+   "hedge_price": 130,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0502,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
     {
-     "book": "espnbet",
-     "price": -170,
-     "best": false,
+     "book": "betmgm",
+     "price": -160,
+     "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -176,
+     "book": "draftkings",
+     "price": -165,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Billy Stanbury",
+   "opponent": "William Crolla",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T19:15:00Z",
+   "is_main": false,
+   "best_price": 130,
+   "best_book": "draftkings",
+   "worst_price": 120,
+   "n_books": 2,
+   "fair_p": 0.418,
+   "mkt_p": 0.4348,
+   "ev_best": -3.86,
+   "shop_gain": 0.0198,
+   "hedge_price": -160,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0502,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 130,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 120,
      "best": false,
      "bettable": true
     }
@@ -1750,29 +1503,29 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:15:00Z",
    "is_main": false,
-   "best_price": 142,
+   "best_price": 138,
    "best_book": "fanduel",
-   "worst_price": 125,
-   "n_books": 5,
-   "fair_p": 0.4049,
-   "mkt_p": 0.4132,
-   "ev_best": -2.02,
-   "shop_gain": 0.0312,
-   "hedge_price": -150,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0132,
-   "low_hold": true,
+   "worst_price": 135,
+   "n_books": 4,
+   "fair_p": 0.4058,
+   "mkt_p": 0.4202,
+   "ev_best": -3.43,
+   "shop_gain": 0.0054,
+   "hedge_price": -160,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0356,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 142,
+     "price": 138,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 140,
+     "book": "draftkings",
+     "price": 136,
      "best": false,
      "bettable": true
     },
@@ -1783,14 +1536,8 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 130,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 125,
+     "book": "espnbet",
+     "price": 135,
      "best": false,
      "bettable": true
     }
@@ -1804,47 +1551,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:45:00Z",
    "is_main": false,
-   "best_price": -125,
-   "best_book": "williamhill_us",
-   "worst_price": -128,
-   "n_books": 5,
-   "fair_p": 0.5325,
-   "mkt_p": 0.5556,
-   "ev_best": -4.16,
-   "shop_gain": 0.0058,
-   "hedge_price": 105,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0434,
+   "best_price": -122,
+   "best_book": "draftkings",
+   "worst_price": -127,
+   "n_books": 4,
+   "fair_p": 0.5315,
+   "mkt_p": 0.5495,
+   "ev_best": -3.28,
+   "shop_gain": 0.0099,
+   "hedge_price": 108,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0303,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -125,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
-     "price": -125,
+     "price": -122,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -127,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -128,
+     "price": -126,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -127,
      "best": false,
      "bettable": true
     }
@@ -1858,41 +1599,35 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:45:00Z",
    "is_main": false,
-   "best_price": 105,
-   "best_book": "williamhill_us",
+   "best_price": 108,
+   "best_book": "fanduel",
    "worst_price": 102,
-   "n_books": 5,
-   "fair_p": 0.4675,
-   "mkt_p": 0.4878,
-   "ev_best": -4.16,
-   "shop_gain": 0.0072,
-   "hedge_price": -125,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0434,
+   "n_books": 4,
+   "fair_p": 0.4685,
+   "mkt_p": 0.4808,
+   "ev_best": -2.55,
+   "shop_gain": 0.0143,
+   "hedge_price": -122,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0303,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": 105,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 105,
+     "book": "fanduel",
+     "price": 108,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 105,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 104,
+     "book": "draftkings",
+     "price": 102,
      "best": false,
      "bettable": true
     },
@@ -1956,12 +1691,12 @@
    "is_main": false,
    "best_price": 1400,
    "best_book": "espnbet",
-   "worst_price": 850,
+   "worst_price": 900,
    "n_books": 3,
    "fair_p": 0.0787,
    "mkt_p": 0.0667,
    "ev_best": 18.04,
-   "shop_gain": 0.0386,
+   "shop_gain": 0.0333,
    "hedge_price": -3000,
    "hedge_book": "betmgm",
    "combined_hold": 0.0344,
@@ -1982,7 +1717,7 @@
     },
     {
      "book": "betmgm",
-     "price": 850,
+     "price": 900,
      "best": false,
      "bettable": true
     }
@@ -1998,15 +1733,15 @@
    "is_main": false,
    "best_price": -148,
    "best_book": "draftkings",
-   "worst_price": -177,
-   "n_books": 5,
-   "fair_p": 0.5998,
+   "worst_price": -166,
+   "n_books": 4,
+   "fair_p": 0.5833,
    "mkt_p": 0.5968,
-   "ev_best": 0.5,
-   "shop_gain": 0.0422,
-   "hedge_price": 143,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0083,
+   "ev_best": -2.25,
+   "shop_gain": 0.0273,
+   "hedge_price": 140,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0134,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -2017,26 +1752,20 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -150,
+     "book": "ballybet",
+     "price": -155,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -170,
+     "book": "espnbet",
+     "price": -160,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -170,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -177,
+     "price": -166,
      "best": false,
      "bettable": true
     }
@@ -2050,47 +1779,41 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:15:00Z",
    "is_main": false,
-   "best_price": 143,
-   "best_book": "williamhill_us",
-   "worst_price": 124,
-   "n_books": 5,
-   "fair_p": 0.4002,
-   "mkt_p": 0.4115,
-   "ev_best": -2.74,
-   "shop_gain": 0.0349,
+   "best_price": 140,
+   "best_book": "fanduel",
+   "worst_price": 123,
+   "n_books": 4,
+   "fair_p": 0.4167,
+   "mkt_p": 0.4167,
+   "ev_best": 0.0,
+   "shop_gain": 0.0318,
    "hedge_price": -148,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0083,
+   "combined_hold": 0.0134,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": 143,
+     "book": "fanduel",
+     "price": 140,
      "best": true,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 140,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 138,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
-     "price": 125,
+     "price": 135,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": 124,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 123,
      "best": false,
      "bettable": true
     }
@@ -2105,33 +1828,27 @@
    "commence": "2026-12-05T20:45:00Z",
    "is_main": false,
    "best_price": -175,
-   "best_book": "draftkings",
-   "worst_price": -188,
-   "n_books": 5,
-   "fair_p": 0.6164,
+   "best_book": "espnbet",
+   "worst_price": -184,
+   "n_books": 4,
+   "fair_p": 0.6145,
    "mkt_p": 0.6364,
-   "ev_best": -3.13,
-   "shop_gain": 0.0164,
-   "hedge_price": 152,
+   "ev_best": -3.43,
+   "shop_gain": 0.0115,
+   "hedge_price": 154,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0332,
+   "combined_hold": 0.0301,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
+     "book": "espnbet",
      "price": -175,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -180,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
+     "book": "draftkings",
      "price": -180,
      "best": false,
      "bettable": true
@@ -2144,7 +1861,7 @@
     },
     {
      "book": "fanduel",
-     "price": -188,
+     "price": -184,
      "best": false,
      "bettable": true
     }
@@ -2158,47 +1875,113 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:45:00Z",
    "is_main": false,
-   "best_price": 152,
+   "best_price": 154,
    "best_book": "fanduel",
    "worst_price": 145,
-   "n_books": 5,
-   "fair_p": 0.3836,
-   "mkt_p": 0.3968,
-   "ev_best": -3.34,
-   "shop_gain": 0.0113,
+   "n_books": 4,
+   "fair_p": 0.3855,
+   "mkt_p": 0.3937,
+   "ev_best": -2.09,
+   "shop_gain": 0.0145,
    "hedge_price": -175,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0332,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0301,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 152,
+     "price": 154,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
-     "price": 145,
+     "price": 150,
      "best": false,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": 145,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 145,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Galal Yafai",
+   "opponent": "Eduardo Ajito",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T21:00:00Z",
+   "is_main": false,
+   "best_price": -2500,
+   "best_book": "draftkings",
+   "worst_price": -3300,
+   "n_books": 2,
+   "fair_p": 0.9173,
+   "mkt_p": 0.9615,
+   "ev_best": -4.6,
+   "shop_gain": 0.009,
+   "hedge_price": 1100,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0449,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -2500,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -3300,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Eduardo Ajito",
+   "opponent": "Galal Yafai",
+   "card": "2026-12-05 - Luis Hernandez Ramos vs Eric Priest",
+   "card_date": "2026-12-05",
+   "commence": "2026-12-05T21:00:00Z",
+   "is_main": false,
+   "best_price": 1100,
+   "best_book": "espnbet",
+   "worst_price": 1000,
+   "n_books": 2,
+   "fair_p": 0.0827,
+   "mkt_p": 0.0833,
+   "ev_best": -0.73,
+   "shop_gain": 0.0076,
+   "hedge_price": -2500,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0449,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 1100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 1000,
      "best": false,
      "bettable": true
     }
@@ -2216,9 +1999,9 @@
    "best_book": "espnbet",
    "worst_price": -250,
    "n_books": 3,
-   "fair_p": 0.6556,
+   "fair_p": 0.6586,
    "mkt_p": 0.6923,
-   "ev_best": -5.3,
+   "ev_best": -4.87,
    "shop_gain": 0.022,
    "hedge_price": 190,
    "hedge_book": "draftkings",
@@ -2234,8 +2017,8 @@
     },
     {
      "book": "betmgm",
-     "price": -225,
-     "best": true,
+     "price": -235,
+     "best": false,
      "bettable": true
     },
     {
@@ -2256,12 +2039,12 @@
    "is_main": false,
    "best_price": 190,
    "best_book": "draftkings",
-   "worst_price": 160,
+   "worst_price": 175,
    "n_books": 3,
-   "fair_p": 0.3444,
+   "fair_p": 0.3414,
    "mkt_p": 0.3448,
-   "ev_best": -0.13,
-   "shop_gain": 0.0398,
+   "ev_best": -0.99,
+   "shop_gain": 0.0188,
    "hedge_price": -225,
    "hedge_book": "espnbet",
    "combined_hold": 0.0371,
@@ -2282,7 +2065,7 @@
     },
     {
      "book": "betmgm",
-     "price": 160,
+     "price": 175,
      "best": false,
      "bettable": true
     }
@@ -2296,24 +2079,72 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T00:00:00Z",
    "is_main": false,
-   "best_price": -575,
+   "best_price": -900,
    "best_book": "draftkings",
-   "worst_price": -575,
+   "worst_price": -900,
    "n_books": 1,
-   "fair_p": 0.8067,
-   "mkt_p": 0.8519,
-   "ev_best": -5.3,
+   "fair_p": 0.854,
+   "mkt_p": 0.9,
+   "ev_best": -5.11,
    "shop_gain": 0.0,
-   "hedge_price": 390,
+   "hedge_price": 550,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0559,
+   "combined_hold": 0.0538,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": -575,
+     "price": -900,
      "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Elijah Garcia",
+   "opponent": "Thomas O'Toole",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T00:00:00Z",
+   "is_main": false,
+   "best_price": -325,
+   "best_book": "betmgm",
+   "worst_price": -370,
+   "n_books": 4,
+   "fair_p": 0.7284,
+   "mkt_p": 0.7647,
+   "ev_best": -4.75,
+   "shop_gain": 0.0225,
+   "hedge_price": 250,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0504,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -325,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -330,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -350,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -370,
+     "best": false,
      "bettable": true
     }
    ]
@@ -2330,13 +2161,13 @@
    "best_book": "fanduel",
    "worst_price": -350,
    "n_books": 4,
-   "fair_p": 0.7107,
+   "fair_p": 0.7202,
    "mkt_p": 0.7436,
-   "ev_best": -4.43,
+   "ev_best": -3.14,
    "shop_gain": 0.0342,
-   "hedge_price": 240,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0377,
+   "hedge_price": 260,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0214,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2353,13 +2184,13 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -300,
+     "book": "espnbet",
+     "price": -350,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "draftkings",
      "price": -350,
      "best": false,
      "bettable": true
@@ -2374,29 +2205,29 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T00:00:00Z",
    "is_main": false,
-   "best_price": 240,
-   "best_book": "espnbet",
+   "best_price": 260,
+   "best_book": "draftkings",
    "worst_price": 200,
    "n_books": 4,
-   "fair_p": 0.2893,
-   "mkt_p": 0.2941,
-   "ev_best": -1.62,
-   "shop_gain": 0.0392,
+   "fair_p": 0.2798,
+   "mkt_p": 0.2778,
+   "ev_best": 0.72,
+   "shop_gain": 0.0556,
    "hedge_price": -290,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0377,
+   "combined_hold": 0.0214,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": 240,
+     "book": "draftkings",
+     "price": 260,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 230,
+     "book": "espnbet",
+     "price": 250,
      "best": false,
      "bettable": true
     },
@@ -2416,29 +2247,137 @@
   },
   {
    "sport": "Boxing",
+   "fighter": "Thomas O'Toole",
+   "opponent": "Elijah Garcia",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T00:00:00Z",
+   "is_main": false,
+   "best_price": 250,
+   "best_book": "draftkings",
+   "worst_price": 240,
+   "n_books": 4,
+   "fair_p": 0.2716,
+   "mkt_p": 0.2857,
+   "ev_best": -4.93,
+   "shop_gain": 0.0084,
+   "hedge_price": -325,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0504,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 250,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 250,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 240,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 240,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
    "fighter": "Orlando Gonzalez",
    "opponent": "Joshua James Pagan",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
    "commence": "2026-12-06T00:00:00Z",
    "is_main": false,
-   "best_price": 390,
+   "best_price": 550,
    "best_book": "draftkings",
-   "worst_price": 390,
+   "worst_price": 550,
    "n_books": 1,
-   "fair_p": 0.1933,
-   "mkt_p": 0.2041,
-   "ev_best": -5.3,
+   "fair_p": 0.146,
+   "mkt_p": 0.1538,
+   "ev_best": -5.11,
    "shop_gain": 0.0,
-   "hedge_price": -575,
+   "hedge_price": -900,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0559,
+   "combined_hold": 0.0538,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 390,
+     "price": 550,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Marco Romero",
+   "opponent": "Cruse Stewart",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T01:05:00Z",
+   "is_main": false,
+   "best_price": -3500,
+   "best_book": "draftkings",
+   "worst_price": -3500,
+   "n_books": 1,
+   "fair_p": 0.9211,
+   "mkt_p": 0.9722,
+   "ev_best": -5.26,
+   "shop_gain": 0.0,
+   "hedge_price": 1100,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0556,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -3500,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Cruse Stewart",
+   "opponent": "Marco Romero",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T01:05:00Z",
+   "is_main": false,
+   "best_price": 1100,
+   "best_book": "draftkings",
+   "worst_price": 1100,
+   "n_books": 1,
+   "fair_p": 0.0789,
+   "mkt_p": 0.0833,
+   "ev_best": -5.26,
+   "shop_gain": 0.0,
+   "hedge_price": -3500,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0556,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1100,
      "best": true,
      "bettable": true
     }
@@ -2450,36 +2389,30 @@
    "opponent": "Roberto Valenzuela Jr",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
-   "commence": "2026-12-06T01:00:00Z",
+   "commence": "2026-12-06T01:45:00Z",
    "is_main": false,
-   "best_price": -600,
-   "best_book": "draftkings",
-   "worst_price": -700,
+   "best_price": -650,
+   "best_book": "fanduel",
+   "worst_price": -800,
    "n_books": 4,
-   "fair_p": 0.8124,
-   "mkt_p": 0.8571,
-   "ev_best": -5.22,
-   "shop_gain": 0.0179,
-   "hedge_price": 400,
+   "fair_p": 0.821,
+   "mkt_p": 0.8667,
+   "ev_best": -5.27,
+   "shop_gain": 0.0222,
+   "hedge_price": 450,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0571,
+   "combined_hold": 0.0485,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -600,
+     "book": "fanduel",
+     "price": -650,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -650,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
+     "book": "draftkings",
      "price": -700,
      "best": false,
      "bettable": true
@@ -2487,6 +2420,12 @@
     {
      "book": "betmgm",
      "price": -700,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -800,
      "best": false,
      "bettable": true
     }
@@ -2498,38 +2437,38 @@
    "opponent": "Nikita Tszyu",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
-   "commence": "2026-12-06T01:00:00Z",
+   "commence": "2026-12-06T01:45:00Z",
    "is_main": false,
-   "best_price": 400,
+   "best_price": 450,
    "best_book": "draftkings",
    "worst_price": 370,
    "n_books": 4,
-   "fair_p": 0.1876,
-   "mkt_p": 0.2,
-   "ev_best": -6.19,
-   "shop_gain": 0.0128,
-   "hedge_price": -600,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0571,
+   "fair_p": 0.179,
+   "mkt_p": 0.1818,
+   "ev_best": -1.53,
+   "shop_gain": 0.0309,
+   "hedge_price": -650,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0485,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 400,
+     "price": 450,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": 400,
+     "price": 450,
      "best": true,
      "bettable": true
     },
     {
      "book": "betmgm",
      "price": 400,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -2542,36 +2481,108 @@
   },
   {
    "sport": "Boxing",
-   "fighter": "Emiliano Vargas",
-   "opponent": "Omar Juarez",
+   "fighter": "Stephanie Pineiro Aquino",
+   "opponent": "Litzy Adilene Vazquez Ochoa",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
    "commence": "2026-12-06T02:00:00Z",
    "is_main": false,
-   "best_price": -1000,
-   "best_book": "draftkings",
-   "worst_price": -1300,
-   "n_books": 4,
-   "fair_p": 0.861,
-   "mkt_p": 0.9091,
-   "ev_best": -5.29,
-   "shop_gain": 0.0195,
-   "hedge_price": 600,
+   "best_price": -600,
+   "best_book": "espnbet",
+   "worst_price": -800,
+   "n_books": 2,
+   "fair_p": 0.8181,
+   "mkt_p": 0.8571,
+   "ev_best": -4.55,
+   "shop_gain": 0.0317,
+   "hedge_price": 500,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0519,
+   "combined_hold": 0.0238,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -600,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -800,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Litzy Adilene Vazquez Ochoa",
+   "opponent": "Stephanie Pineiro Aquino",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T02:00:00Z",
+   "is_main": false,
+   "best_price": 500,
+   "best_book": "draftkings",
+   "worst_price": 350,
+   "n_books": 2,
+   "fair_p": 0.1819,
+   "mkt_p": 0.1667,
+   "ev_best": 9.13,
+   "shop_gain": 0.0556,
+   "hedge_price": -600,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0238,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
+     "price": 500,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 350,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Emiliano Vargas",
+   "opponent": "Omar Juarez",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T02:30:00Z",
+   "is_main": false,
+   "best_price": -1000,
+   "best_book": "betmgm",
+   "worst_price": -1300,
+   "n_books": 4,
+   "fair_p": 0.8619,
+   "mkt_p": 0.9091,
+   "ev_best": -5.19,
+   "shop_gain": 0.0195,
+   "hedge_price": 650,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0424,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
      "price": -1000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -1000,
-     "best": true,
+     "book": "draftkings",
+     "price": -1200,
+     "best": false,
      "bettable": true
     },
     {
@@ -2590,108 +2601,36 @@
   },
   {
    "sport": "Boxing",
-   "fighter": "Stephanie Pineiro Aquino",
-   "opponent": "Litzy Adilene Vazquez Ochoa",
-   "card": "2026-12-06 - George Crotty vs James Osborne",
-   "card_date": "2026-12-06",
-   "commence": "2026-12-06T02:00:00Z",
-   "is_main": false,
-   "best_price": -700,
-   "best_book": "draftkings",
-   "worst_price": -700,
-   "n_books": 2,
-   "fair_p": 0.821,
-   "mkt_p": 0.875,
-   "ev_best": -6.18,
-   "shop_gain": 0.0,
-   "hedge_price": 450,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0568,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": -700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -700,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Litzy Adilene Vazquez Ochoa",
-   "opponent": "Stephanie Pineiro Aquino",
-   "card": "2026-12-06 - George Crotty vs James Osborne",
-   "card_date": "2026-12-06",
-   "commence": "2026-12-06T02:00:00Z",
-   "is_main": false,
-   "best_price": 450,
-   "best_book": "draftkings",
-   "worst_price": 400,
-   "n_books": 2,
-   "fair_p": 0.179,
-   "mkt_p": 0.1818,
-   "ev_best": -1.53,
-   "shop_gain": 0.0182,
-   "hedge_price": -700,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0568,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 450,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 400,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
    "fighter": "Omar Juarez",
    "opponent": "Emiliano Vargas",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
-   "commence": "2026-12-06T02:00:00Z",
+   "commence": "2026-12-06T02:30:00Z",
    "is_main": false,
-   "best_price": 600,
+   "best_price": 650,
    "best_book": "draftkings",
    "worst_price": 550,
    "n_books": 4,
-   "fair_p": 0.139,
-   "mkt_p": 0.1429,
-   "ev_best": -2.72,
-   "shop_gain": 0.011,
+   "fair_p": 0.1381,
+   "mkt_p": 0.1333,
+   "ev_best": 3.56,
+   "shop_gain": 0.0205,
    "hedge_price": -1000,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0519,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0424,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 600,
+     "price": 650,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 600,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -2716,24 +2655,30 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T03:15:00Z",
    "is_main": false,
-   "best_price": -1400,
-   "best_book": "betmgm",
+   "best_price": -1200,
+   "best_book": "fanduel",
    "worst_price": -2500,
-   "n_books": 3,
-   "fair_p": 0.9005,
-   "mkt_p": 0.9333,
-   "ev_best": -3.52,
-   "shop_gain": 0.0282,
+   "n_books": 4,
+   "fair_p": 0.8986,
+   "mkt_p": 0.9231,
+   "ev_best": -2.66,
+   "shop_gain": 0.0385,
    "hedge_price": 1000,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0242,
-   "low_hold": false,
+   "combined_hold": 0.014,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": -1400,
+     "book": "fanduel",
+     "price": -1200,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": -1600,
+     "best": false,
      "bettable": true
     },
     {
@@ -2760,16 +2705,16 @@
    "is_main": false,
    "best_price": 1000,
    "best_book": "draftkings",
-   "worst_price": 650,
-   "n_books": 3,
-   "fair_p": 0.0995,
+   "worst_price": 700,
+   "n_books": 4,
+   "fair_p": 0.1014,
    "mkt_p": 0.0909,
-   "ev_best": 9.48,
-   "shop_gain": 0.0424,
-   "hedge_price": -1400,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0242,
-   "low_hold": false,
+   "ev_best": 11.58,
+   "shop_gain": 0.0341,
+   "hedge_price": -1200,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.014,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
@@ -2785,8 +2730,14 @@
      "bettable": true
     },
     {
+     "book": "fanduel",
+     "price": 840,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "betmgm",
-     "price": 650,
+     "price": 700,
      "best": false,
      "bettable": true
     }
@@ -2798,7 +2749,7 @@
    "opponent": "Michal Cieslak",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
-   "commence": "2026-12-06T04:00:00Z",
+   "commence": "2026-12-06T04:30:00Z",
    "is_main": false,
    "best_price": -1800,
    "best_book": "draftkings",
@@ -2846,7 +2797,7 @@
    "opponent": "David Benavidez",
    "card": "2026-12-06 - George Crotty vs James Osborne",
    "card_date": "2026-12-06",
-   "commence": "2026-12-06T04:00:00Z",
+   "commence": "2026-12-06T04:30:00Z",
    "is_main": false,
    "best_price": 1320,
    "best_book": "fanduel",
@@ -2890,6 +2841,78 @@
   },
   {
    "sport": "Boxing",
+   "fighter": "Megan Redstall",
+   "opponent": "Lauryne Brankaer",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T17:00:00Z",
+   "is_main": false,
+   "best_price": -1000,
+   "best_book": "betmgm",
+   "worst_price": -1400,
+   "n_books": 2,
+   "fair_p": 0.8651,
+   "mkt_p": 0.9091,
+   "ev_best": -4.84,
+   "shop_gain": 0.0242,
+   "hedge_price": 650,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0424,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -1400,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Lauryne Brankaer",
+   "opponent": "Megan Redstall",
+   "card": "2026-12-06 - George Crotty vs James Osborne",
+   "card_date": "2026-12-06",
+   "commence": "2026-12-06T17:00:00Z",
+   "is_main": false,
+   "best_price": 650,
+   "best_book": "espnbet",
+   "worst_price": 550,
+   "n_books": 2,
+   "fair_p": 0.1349,
+   "mkt_p": 0.1333,
+   "ev_best": 1.15,
+   "shop_gain": 0.0205,
+   "hedge_price": -1000,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0424,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 650,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 550,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
    "fighter": "George Crotty",
    "opponent": "James Osborne",
    "card": "2026-12-06 - George Crotty vs James Osborne",
@@ -2900,12 +2923,12 @@
    "best_book": "espnbet",
    "worst_price": -360,
    "n_books": 3,
-   "fair_p": 0.7313,
+   "fair_p": 0.7239,
    "mkt_p": 0.75,
-   "ev_best": -2.49,
+   "ev_best": -3.48,
    "shop_gain": 0.0326,
    "hedge_price": 250,
-   "hedge_book": "fanduel",
+   "hedge_book": "betmgm",
    "combined_hold": 0.0357,
    "low_hold": false,
    "arb": false,
@@ -2939,12 +2962,12 @@
    "commence": "2026-12-06T19:10:00Z",
    "is_main": true,
    "best_price": 250,
-   "best_book": "fanduel",
+   "best_book": "betmgm",
    "worst_price": 225,
    "n_books": 3,
-   "fair_p": 0.2687,
+   "fair_p": 0.2761,
    "mkt_p": 0.2857,
-   "ev_best": -5.97,
+   "ev_best": -3.36,
    "shop_gain": 0.022,
    "hedge_price": -300,
    "hedge_book": "espnbet",
@@ -2953,15 +2976,15 @@
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
+     "book": "betmgm",
      "price": 250,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": 250,
-     "best": true,
+     "book": "fanduel",
+     "price": 235,
+     "best": false,
      "bettable": true
     },
     {
@@ -3264,7 +3287,7 @@
    "sport": "Boxing",
    "fighter": "Mikie Tallon",
    "opponent": "Sean Bruce",
-   "card": "2026-12-11 - Mauricio Lara vs Joe Cordina",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
    "card_date": "2026-12-11",
    "commence": "2026-12-11T16:00:00Z",
    "is_main": false,
@@ -3300,10 +3323,10 @@
    "sport": "Boxing",
    "fighter": "Joe Cordina",
    "opponent": "Mauricio Lara",
-   "card": "2026-12-11 - Mauricio Lara vs Joe Cordina",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
    "card_date": "2026-12-11",
    "commence": "2026-12-11T16:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": -260,
    "best_book": "fanduel",
    "worst_price": -285,
@@ -3342,10 +3365,10 @@
    "sport": "Boxing",
    "fighter": "Mauricio Lara",
    "opponent": "Joe Cordina",
-   "card": "2026-12-11 - Mauricio Lara vs Joe Cordina",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
    "card_date": "2026-12-11",
    "commence": "2026-12-11T16:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": 220,
    "best_book": "draftkings",
    "worst_price": 184,
@@ -3384,7 +3407,7 @@
    "sport": "Boxing",
    "fighter": "Sean Bruce",
    "opponent": "Mikie Tallon",
-   "card": "2026-12-11 - Mauricio Lara vs Joe Cordina",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
    "card_date": "2026-12-11",
    "commence": "2026-12-11T16:00:00Z",
    "is_main": false,
@@ -3418,23 +3441,515 @@
   },
   {
    "sport": "Boxing",
+   "fighter": "Mohammed Alakel",
+   "opponent": "Rogger Rivera",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": -10000,
+   "best_book": "draftkings",
+   "worst_price": -10000,
+   "n_books": 1,
+   "fair_p": 0.9541,
+   "mkt_p": 0.9901,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": 2000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -10000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Reito Tsutsumi",
+   "opponent": "Muheeb Fazeldin",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": -10000,
+   "best_book": "draftkings",
+   "worst_price": -10000,
+   "n_books": 1,
+   "fair_p": 0.9541,
+   "mkt_p": 0.9901,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": 2000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -10000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Odel Kamara",
+   "opponent": "Patrik Matejcek",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": -10000,
+   "best_book": "draftkings",
+   "worst_price": -10000,
+   "n_books": 1,
+   "fair_p": 0.9541,
+   "mkt_p": 0.9901,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": 2000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -10000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Rogger Rivera",
+   "opponent": "Mohammed Alakel",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": 2000,
+   "best_book": "draftkings",
+   "worst_price": 2000,
+   "n_books": 1,
+   "fair_p": 0.0459,
+   "mkt_p": 0.0476,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": -10000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 2000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Muheeb Fazeldin",
+   "opponent": "Reito Tsutsumi",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": 2000,
+   "best_book": "draftkings",
+   "worst_price": 2000,
+   "n_books": 1,
+   "fair_p": 0.0459,
+   "mkt_p": 0.0476,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": -10000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 2000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Patrik Matejcek",
+   "opponent": "Odel Kamara",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T17:00:00Z",
+   "is_main": false,
+   "best_price": 2000,
+   "best_book": "draftkings",
+   "worst_price": 2000,
+   "n_books": 1,
+   "fair_p": 0.0459,
+   "mkt_p": 0.0476,
+   "ev_best": -3.63,
+   "shop_gain": 0.0,
+   "hedge_price": -10000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0377,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 2000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Lerrone Richards",
+   "opponent": "Constantino Nanga",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T19:00:00Z",
+   "is_main": false,
+   "best_price": -135,
+   "best_book": "draftkings",
+   "worst_price": -176,
+   "n_books": 3,
+   "fair_p": 0.5575,
+   "mkt_p": 0.5745,
+   "ev_best": -2.95,
+   "shop_gain": 0.0632,
+   "hedge_price": 130,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0093,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -135,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -150,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -176,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Constantino Nanga",
+   "opponent": "Lerrone Richards",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T19:00:00Z",
+   "is_main": false,
+   "best_price": 130,
+   "best_book": "fanduel",
+   "worst_price": 110,
+   "n_books": 3,
+   "fair_p": 0.4425,
+   "mkt_p": 0.4348,
+   "ev_best": 1.77,
+   "shop_gain": 0.0414,
+   "hedge_price": -135,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0093,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 130,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Hayato Tsutsumi",
+   "opponent": "Victor Pasillas",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T20:00:00Z",
+   "is_main": false,
+   "best_price": -2000,
+   "best_book": "draftkings",
+   "worst_price": -2000,
+   "n_books": 1,
+   "fair_p": 0.905,
+   "mkt_p": 0.9524,
+   "ev_best": -4.98,
+   "shop_gain": 0.0,
+   "hedge_price": 900,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0524,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -2000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Victor Pasillas",
+   "opponent": "Hayato Tsutsumi",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T20:00:00Z",
+   "is_main": false,
+   "best_price": 900,
+   "best_book": "draftkings",
+   "worst_price": 900,
+   "n_books": 1,
+   "fair_p": 0.095,
+   "mkt_p": 0.1,
+   "ev_best": -4.98,
+   "shop_gain": 0.0,
+   "hedge_price": -2000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0524,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 900,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Damazion Vanhouter",
+   "opponent": "Michael Essomba",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T22:00:00Z",
+   "is_main": false,
+   "best_price": -2400,
+   "best_book": "fanduel",
+   "worst_price": -3300,
+   "n_books": 3,
+   "fair_p": 0.9136,
+   "mkt_p": 0.96,
+   "ev_best": -4.83,
+   "shop_gain": 0.0106,
+   "hedge_price": 1100,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0433,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -2400,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -2500,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -3300,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Michael Essomba",
+   "opponent": "Damazion Vanhouter",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T22:00:00Z",
+   "is_main": false,
+   "best_price": 1100,
+   "best_book": "espnbet",
+   "worst_price": 810,
+   "n_books": 3,
+   "fair_p": 0.0864,
+   "mkt_p": 0.0833,
+   "ev_best": 3.65,
+   "shop_gain": 0.0266,
+   "hedge_price": -2400,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0433,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 1100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 1000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 810,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Moses Jolly",
+   "opponent": "Igor Macedo",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T23:00:00Z",
+   "is_main": true,
+   "best_price": -120,
+   "best_book": "draftkings",
+   "worst_price": -132,
+   "n_books": 3,
+   "fair_p": 0.5263,
+   "mkt_p": 0.5455,
+   "ev_best": -3.51,
+   "shop_gain": 0.0235,
+   "hedge_price": 100,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0455,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -120,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -125,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -132,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Igor Macedo",
+   "opponent": "Moses Jolly",
+   "card": "2026-12-11 - Igor Macedo vs Moses Jolly",
+   "card_date": "2026-12-11",
+   "commence": "2026-12-11T23:00:00Z",
+   "is_main": true,
+   "best_price": 100,
+   "best_book": "espnbet",
+   "worst_price": -105,
+   "n_books": 3,
+   "fair_p": 0.4737,
+   "mkt_p": 0.5,
+   "ev_best": -5.26,
+   "shop_gain": 0.0122,
+   "hedge_price": -120,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0455,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -102,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -105,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
    "fighter": "Martin Bakole",
    "opponent": "Deontay Wilder",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T00:00:00Z",
    "is_main": false,
    "best_price": -190,
    "best_book": "espnbet",
-   "worst_price": -230,
+   "worst_price": -235,
    "n_books": 3,
    "fair_p": 0.6556,
    "mkt_p": 0.6552,
    "ev_best": 0.07,
-   "shop_gain": 0.0418,
-   "hedge_price": 176,
+   "shop_gain": 0.0463,
+   "hedge_price": 178,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0175,
+   "combined_hold": 0.0149,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -3452,7 +3967,7 @@
     },
     {
      "book": "fanduel",
-     "price": -230,
+     "price": -235,
      "best": false,
      "bettable": true
     }
@@ -3462,27 +3977,27 @@
    "sport": "Boxing",
    "fighter": "Deontay Wilder",
    "opponent": "Martin Bakole",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T00:00:00Z",
    "is_main": false,
-   "best_price": 176,
+   "best_price": 178,
    "best_book": "fanduel",
    "worst_price": 150,
    "n_books": 3,
    "fair_p": 0.3444,
-   "mkt_p": 0.3623,
-   "ev_best": -4.95,
-   "shop_gain": 0.0377,
+   "mkt_p": 0.3597,
+   "ev_best": -4.26,
+   "shop_gain": 0.0403,
    "hedge_price": -190,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0175,
+   "combined_hold": 0.0149,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 176,
+     "price": 178,
      "best": true,
      "bettable": true
     },
@@ -3504,7 +4019,7 @@
    "sport": "Boxing",
    "fighter": "Tyson Fury",
    "opponent": "Anthony Joshua",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T02:00:00Z",
    "is_main": false,
@@ -3546,7 +4061,7 @@
    "sport": "Boxing",
    "fighter": "Anthony Joshua",
    "opponent": "Tyson Fury",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T02:00:00Z",
    "is_main": false,
@@ -3588,7 +4103,7 @@
    "sport": "Boxing",
    "fighter": "Moussa Gholam",
    "opponent": "Joshua Padley",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T17:00:00Z",
    "is_main": false,
@@ -3618,7 +4133,7 @@
    "sport": "Boxing",
    "fighter": "Joshua Padley",
    "opponent": "Moussa Gholam",
-   "card": "2026-12-12 - Junaid Bostan vs Ishmael Davis",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
    "card_date": "2026-12-12",
    "commence": "2026-12-12T17:00:00Z",
    "is_main": false,
@@ -3645,6 +4160,222 @@
    ]
   },
   {
+   "sport": "Boxing",
+   "fighter": "George Liddard",
+   "opponent": "Michel Soro",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T21:00:00Z",
+   "is_main": true,
+   "best_price": -600,
+   "best_book": "draftkings",
+   "worst_price": -700,
+   "n_books": 2,
+   "fair_p": 0.8124,
+   "mkt_p": 0.8571,
+   "ev_best": -5.22,
+   "shop_gain": 0.0179,
+   "hedge_price": 400,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0571,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -600,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -700,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Michel Soro",
+   "opponent": "George Liddard",
+   "card": "2026-12-12 - George Liddard vs Michel Soro",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T21:00:00Z",
+   "is_main": true,
+   "best_price": 400,
+   "best_book": "draftkings",
+   "worst_price": 400,
+   "n_books": 2,
+   "fair_p": 0.1876,
+   "mkt_p": 0.2,
+   "ev_best": -6.19,
+   "shop_gain": 0.0,
+   "hedge_price": -600,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0571,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 400,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 400,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Cody Haddon",
+   "opponent": "Chris Gutierrez",
+   "card": "2026-12-12 - Chase Hooper vs Chris Padilla",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T23:00:00Z",
+   "is_main": false,
+   "best_price": -335,
+   "best_book": "ballybet",
+   "worst_price": -350,
+   "n_books": 2,
+   "fair_p": 0.7358,
+   "mkt_p": 0.7701,
+   "ev_best": -4.46,
+   "shop_gain": 0.0077,
+   "hedge_price": 270,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0404,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "ballybet",
+     "price": -335,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -350,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Chris Padilla",
+   "opponent": "Chase Hooper",
+   "card": "2026-12-12 - Chase Hooper vs Chris Padilla",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T23:00:00Z",
+   "is_main": true,
+   "best_price": -250,
+   "best_book": "espnbet",
+   "worst_price": -250,
+   "n_books": 2,
+   "fair_p": 0.68,
+   "mkt_p": 0.7143,
+   "ev_best": -4.8,
+   "shop_gain": 0.0,
+   "hedge_price": 200,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0476,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -250,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -250,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Chase Hooper",
+   "opponent": "Chris Padilla",
+   "card": "2026-12-12 - Chase Hooper vs Chris Padilla",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T23:00:00Z",
+   "is_main": true,
+   "best_price": 200,
+   "best_book": "espnbet",
+   "worst_price": 195,
+   "n_books": 2,
+   "fair_p": 0.32,
+   "mkt_p": 0.3333,
+   "ev_best": -4.0,
+   "shop_gain": 0.0056,
+   "hedge_price": -250,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0476,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 195,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Chris Gutierrez",
+   "opponent": "Cody Haddon",
+   "card": "2026-12-12 - Chase Hooper vs Chris Padilla",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T23:00:00Z",
+   "is_main": false,
+   "best_price": 270,
+   "best_book": "espnbet",
+   "worst_price": 250,
+   "n_books": 2,
+   "fair_p": 0.2642,
+   "mkt_p": 0.2703,
+   "ev_best": -2.23,
+   "shop_gain": 0.0154,
+   "hedge_price": -335,
+   "hedge_book": "ballybet",
+   "combined_hold": 0.0404,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 270,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 250,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
    "sport": "MMA",
    "fighter": "Ethyn Ewing",
    "opponent": "Kyler Phillips",
@@ -3656,9 +4387,9 @@
    "best_book": "draftkings",
    "worst_price": -290,
    "n_books": 3,
-   "fair_p": 0.7086,
+   "fair_p": 0.705,
    "mkt_p": 0.7354,
-   "ev_best": -3.65,
+   "ev_best": -4.14,
    "shop_gain": 0.0081,
    "hedge_price": 235,
    "hedge_book": "espnbet",
@@ -3673,9 +4404,9 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -280,
-     "best": false,
+     "book": "ballybet",
+     "price": -278,
+     "best": true,
      "bettable": true
     },
     {
@@ -3694,29 +4425,29 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T00:00:00Z",
    "is_main": false,
-   "best_price": -205,
-   "best_book": "williamhill_us",
+   "best_price": -218,
+   "best_book": "draftkings",
    "worst_price": -235,
    "n_books": 3,
-   "fair_p": 0.6636,
-   "mkt_p": 0.6721,
-   "ev_best": -1.26,
-   "shop_gain": 0.0294,
+   "fair_p": 0.6575,
+   "mkt_p": 0.6855,
+   "ev_best": -4.09,
+   "shop_gain": 0.016,
    "hedge_price": 190,
    "hedge_book": "espnbet",
-   "combined_hold": 0.017,
-   "low_hold": true,
+   "combined_hold": 0.0304,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -205,
+     "book": "draftkings",
+     "price": -218,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -225,
+     "book": "ballybet",
+     "price": -220,
      "best": false,
      "bettable": true
     },
@@ -3740,14 +4471,14 @@
    "best_book": "espnbet",
    "worst_price": 170,
    "n_books": 3,
-   "fair_p": 0.3364,
+   "fair_p": 0.3425,
    "mkt_p": 0.3448,
-   "ev_best": -2.46,
+   "ev_best": -0.67,
    "shop_gain": 0.0255,
-   "hedge_price": -205,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.017,
-   "low_hold": true,
+   "hedge_price": -218,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0304,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
@@ -3758,12 +4489,12 @@
     },
     {
      "book": "draftkings",
-     "price": 185,
+     "price": 180,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "ballybet",
      "price": 170,
      "best": false,
      "bettable": true
@@ -3780,12 +4511,12 @@
    "is_main": false,
    "best_price": 235,
    "best_book": "espnbet",
-   "worst_price": 225,
+   "worst_price": 215,
    "n_books": 3,
-   "fair_p": 0.2914,
+   "fair_p": 0.295,
    "mkt_p": 0.2985,
-   "ev_best": -2.38,
-   "shop_gain": 0.0092,
+   "ev_best": -1.19,
+   "shop_gain": 0.019,
    "hedge_price": -278,
    "hedge_book": "draftkings",
    "combined_hold": 0.034,
@@ -3799,14 +4530,278 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 230,
+     "book": "draftkings",
+     "price": 225,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 215,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Quentin Pasley",
+   "opponent": "Junior Tafa",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": -370,
+   "best_book": "espnbet",
+   "worst_price": -370,
+   "n_books": 1,
+   "fair_p": 0.7495,
+   "mkt_p": 0.7872,
+   "ev_best": -4.8,
+   "shop_gain": 0.0,
+   "hedge_price": 280,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0504,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -370,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Roque Conceicao",
+   "opponent": "Nilson Rojas",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": -255,
+   "best_book": "espnbet",
+   "worst_price": -255,
+   "n_books": 1,
+   "fair_p": 0.6866,
+   "mkt_p": 0.7183,
+   "ev_best": -4.41,
+   "shop_gain": 0.0,
+   "hedge_price": 205,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0462,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -255,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Michelle Montague",
+   "opponent": "Jacqueline Cavalcanti",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": -140,
+   "best_book": "espnbet",
+   "worst_price": -140,
+   "n_books": 1,
+   "fair_p": 0.562,
+   "mkt_p": 0.5833,
+   "ev_best": -3.65,
+   "shop_gain": 0.0,
+   "hedge_price": 120,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0379,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -140,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Jacqueline Cavalcanti",
+   "opponent": "Michelle Montague",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": 120,
+   "best_book": "espnbet",
+   "worst_price": 120,
+   "n_books": 1,
+   "fair_p": 0.438,
+   "mkt_p": 0.4545,
+   "ev_best": -3.65,
+   "shop_gain": 0.0,
+   "hedge_price": -140,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0379,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 120,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Nilson Rojas",
+   "opponent": "Roque Conceicao",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": 205,
+   "best_book": "espnbet",
+   "worst_price": 205,
+   "n_books": 1,
+   "fair_p": 0.3134,
+   "mkt_p": 0.3279,
+   "ev_best": -4.41,
+   "shop_gain": 0.0,
+   "hedge_price": -255,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0462,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 205,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Junior Tafa",
+   "opponent": "Quentin Pasley",
+   "card": "2026-12-13 - Diego Lopes vs Charles Oliveira",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T02:00:00Z",
+   "is_main": false,
+   "best_price": 280,
+   "best_book": "espnbet",
+   "worst_price": 280,
+   "n_books": 1,
+   "fair_p": 0.2505,
+   "mkt_p": 0.2632,
+   "ev_best": -4.8,
+   "shop_gain": 0.0,
+   "hedge_price": -370,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0504,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 280,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Liam Wilson",
+   "opponent": "Elnur Samedov",
+   "card": "2026-12-13 - Tim Tszyu vs Erislandy Lara",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T03:00:00Z",
+   "is_main": false,
+   "best_price": 100,
+   "best_book": "draftkings",
+   "worst_price": -130,
+   "n_books": 3,
+   "fair_p": 0.5,
+   "mkt_p": 0.5,
+   "ev_best": 0.0,
+   "shop_gain": 0.0652,
+   "hedge_price": 104,
+   "hedge_book": "fanduel",
+   "combined_hold": -0.0098,
+   "low_hold": true,
+   "arb": true,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -115,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -130,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Elnur Samedov",
+   "opponent": "Liam Wilson",
+   "card": "2026-12-13 - Tim Tszyu vs Erislandy Lara",
+   "card_date": "2026-12-13",
+   "commence": "2026-12-13T03:00:00Z",
+   "is_main": false,
+   "best_price": 104,
+   "best_book": "fanduel",
+   "worst_price": -125,
+   "n_books": 3,
+   "fair_p": 0.5,
+   "mkt_p": 0.4902,
+   "ev_best": 2.0,
+   "shop_gain": 0.0654,
+   "hedge_price": 100,
+   "hedge_book": "draftkings",
+   "combined_hold": -0.0098,
+   "low_hold": true,
+   "arb": true,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 104,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -115,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": 225,
+     "price": -125,
      "best": false,
      "bettable": true
     }
@@ -3820,30 +4815,24 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T03:30:00Z",
    "is_main": false,
-   "best_price": -190,
-   "best_book": "williamhill_us",
+   "best_price": -195,
+   "best_book": "espnbet",
    "worst_price": -218,
-   "n_books": 5,
-   "fair_p": 0.6342,
-   "mkt_p": 0.6552,
-   "ev_best": -3.19,
-   "shop_gain": 0.0304,
+   "n_books": 4,
+   "fair_p": 0.6354,
+   "mkt_p": 0.661,
+   "ev_best": -3.87,
+   "shop_gain": 0.0245,
    "hedge_price": 180,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0123,
+   "combined_hold": 0.0182,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -190,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
      "price": -195,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -3877,14 +4866,14 @@
    "best_price": 180,
    "best_book": "draftkings",
    "worst_price": 158,
-   "n_books": 5,
-   "fair_p": 0.3658,
+   "n_books": 4,
+   "fair_p": 0.3646,
    "mkt_p": 0.3571,
-   "ev_best": 2.41,
+   "ev_best": 2.08,
    "shop_gain": 0.0305,
-   "hedge_price": -190,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0123,
+   "hedge_price": -195,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0182,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -3897,12 +4886,6 @@
     {
      "book": "espnbet",
      "price": 165,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 160,
      "best": false,
      "bettable": true
     },
@@ -3928,30 +4911,24 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T04:00:00Z",
    "is_main": true,
-   "best_price": -140,
-   "best_book": "williamhill_us",
+   "best_price": -142,
+   "best_book": "draftkings",
    "worst_price": -162,
-   "n_books": 5,
-   "fair_p": 0.5755,
-   "mkt_p": 0.5833,
-   "ev_best": -1.35,
-   "shop_gain": 0.035,
+   "n_books": 4,
+   "fair_p": 0.5792,
+   "mkt_p": 0.5868,
+   "ev_best": -1.3,
+   "shop_gain": 0.0315,
    "hedge_price": 130,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0181,
-   "low_hold": true,
+   "combined_hold": 0.0216,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -140,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": -142,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -3984,16 +4961,16 @@
    "is_main": true,
    "best_price": 130,
    "best_book": "espnbet",
-   "worst_price": 118,
-   "n_books": 5,
-   "fair_p": 0.4245,
+   "worst_price": 120,
+   "n_books": 4,
+   "fair_p": 0.4208,
    "mkt_p": 0.4348,
-   "ev_best": -2.36,
-   "shop_gain": 0.0239,
-   "hedge_price": -140,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0181,
-   "low_hold": true,
+   "ev_best": -3.21,
+   "shop_gain": 0.0198,
+   "hedge_price": -142,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0216,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
@@ -4017,12 +4994,6 @@
     {
      "book": "draftkings",
      "price": 120,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 118,
      "best": false,
      "bettable": true
     }
@@ -4284,7 +5255,7 @@
    "sport": "Boxing",
    "fighter": "Brian Norman Jr",
    "opponent": "Abel Ramos",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T03:00:00Z",
    "is_main": false,
@@ -4326,7 +5297,7 @@
    "sport": "Boxing",
    "fighter": "Abel Ramos",
    "opponent": "Brian Norman Jr",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T03:00:00Z",
    "is_main": false,
@@ -4368,7 +5339,7 @@
    "sport": "Boxing",
    "fighter": "Devin Haney",
    "opponent": "Liam Paro",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T04:00:00Z",
    "is_main": false,
@@ -4410,7 +5381,7 @@
    "sport": "Boxing",
    "fighter": "Liam Paro",
    "opponent": "Devin Haney",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T04:00:00Z",
    "is_main": false,
@@ -4452,10 +5423,10 @@
    "sport": "Boxing",
    "fighter": "Jonathan Tetteh",
    "opponent": "Elvis Ahorgah",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T15:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": -700,
    "best_book": "espnbet",
    "worst_price": -700,
@@ -4482,10 +5453,10 @@
    "sport": "Boxing",
    "fighter": "Elvis Ahorgah",
    "opponent": "Jonathan Tetteh",
-   "card": "2026-12-20 - Elvis Ahorgah vs Jonathan Tetteh",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
    "card_date": "2026-12-20",
    "commence": "2026-12-20T15:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": 400,
    "best_book": "espnbet",
    "worst_price": 400,
@@ -4512,7 +5483,7 @@
    "sport": "Boxing",
    "fighter": "Chantelle Cameron",
    "opponent": "Mikaela Mayer",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
    "card_date": "2026-12-24",
    "commence": "2026-12-24T18:00:00Z",
    "is_main": false,
@@ -4554,7 +5525,7 @@
    "sport": "Boxing",
    "fighter": "Mikaela Mayer",
    "opponent": "Chantelle Cameron",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
    "card_date": "2026-12-24",
    "commence": "2026-12-24T18:00:00Z",
    "is_main": false,
@@ -4596,10 +5567,10 @@
    "sport": "Boxing",
    "fighter": "Jake Paul",
    "opponent": "C\u00e9dric Doumb\u00e9",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
    "card_date": "2026-12-24",
    "commence": "2026-12-24T19:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": -275,
    "best_book": "espnbet",
    "worst_price": -300,
@@ -4632,10 +5603,10 @@
    "sport": "Boxing",
    "fighter": "C\u00e9dric Doumb\u00e9",
    "opponent": "Jake Paul",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
    "card_date": "2026-12-24",
    "commence": "2026-12-24T19:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": 220,
    "best_book": "fanduel",
    "worst_price": 200,
@@ -4660,6 +5631,126 @@
      "book": "espnbet",
      "price": 200,
      "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Jahmal Harvey",
+   "opponent": "Craig Morgan",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T22:00:00Z",
+   "is_main": false,
+   "best_price": -8000,
+   "best_book": "fanduel",
+   "worst_price": -8000,
+   "n_books": 1,
+   "fair_p": 0.9438,
+   "mkt_p": 0.9877,
+   "ev_best": -4.44,
+   "shop_gain": 0.0,
+   "hedge_price": 1600,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0465,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -8000,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Alistair Overeem",
+   "opponent": "Jimi Manuwa",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T22:00:00Z",
+   "is_main": true,
+   "best_price": -290,
+   "best_book": "fanduel",
+   "worst_price": -290,
+   "n_books": 1,
+   "fair_p": 0.694,
+   "mkt_p": 0.7436,
+   "ev_best": -6.67,
+   "shop_gain": 0.0,
+   "hedge_price": 205,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0715,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -290,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Jimi Manuwa",
+   "opponent": "Alistair Overeem",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T22:00:00Z",
+   "is_main": true,
+   "best_price": 205,
+   "best_book": "fanduel",
+   "worst_price": 205,
+   "n_books": 1,
+   "fair_p": 0.306,
+   "mkt_p": 0.3279,
+   "ev_best": -6.67,
+   "shop_gain": 0.0,
+   "hedge_price": -290,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0715,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 205,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Craig Morgan",
+   "opponent": "Jahmal Harvey",
+   "card": "2026-12-24 - Jimi Manuwa vs Alistair Overeem",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T22:00:00Z",
+   "is_main": false,
+   "best_price": 1600,
+   "best_book": "fanduel",
+   "worst_price": 1600,
+   "n_books": 1,
+   "fair_p": 0.0562,
+   "mkt_p": 0.0588,
+   "ev_best": -4.44,
+   "shop_gain": 0.0,
+   "hedge_price": -8000,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0465,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 1600,
+     "best": true,
      "bettable": true
     }
    ]
