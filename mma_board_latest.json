@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2026-12-03 20:35Z",
-  "n_rows": 108,
-  "n_fights": 54,
-  "n_cards": 13,
+  "generated": "2026-12-04 12:40Z",
+  "n_rows": 106,
+  "n_fights": 53,
+  "n_cards": 12,
   "books": [
    "ballybet",
    "betmgm",
@@ -12,7 +12,7 @@
    "fanduel",
    "williamhill_us"
   ],
-  "credits_left": "98101",
+  "credits_left": "97370",
   "sports": [
    "Boxing",
    "MMA"
@@ -20,78 +20,6 @@
   "note": "moneyline line-shopping board; no fight model and no claimed edge. ev_best = best book's price vs the books' own no-vig consensus, i.e. the SHOPPING gain, not an independent edge."
  },
  "rows": [
-  {
-   "sport": "Boxing",
-   "fighter": "Max McIntyre",
-   "opponent": "Francis Waitai",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T10:00:00Z",
-   "is_main": false,
-   "best_price": -1200,
-   "best_book": "draftkings",
-   "worst_price": -1300,
-   "n_books": 2,
-   "fair_p": 0.8658,
-   "mkt_p": 0.9231,
-   "ev_best": -6.2,
-   "shop_gain": 0.0055,
-   "hedge_price": 650,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0564,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": -1200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -1300,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Francis Waitai",
-   "opponent": "Max McIntyre",
-   "card": "2026-12-04 - Gabriel Gollaz Valenzuela vs Adam Azim",
-   "card_date": "2026-12-04",
-   "commence": "2026-12-04T10:00:00Z",
-   "is_main": false,
-   "best_price": 650,
-   "best_book": "draftkings",
-   "worst_price": 550,
-   "n_books": 2,
-   "fair_p": 0.1342,
-   "mkt_p": 0.1333,
-   "ev_best": 0.63,
-   "shop_gain": 0.0205,
-   "hedge_price": -1200,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0564,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 650,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
   {
    "sport": "Boxing",
    "fighter": "Frazer Clarke",
@@ -162,15 +90,15 @@
    "is_main": false,
    "best_price": -2400,
    "best_book": "fanduel",
-   "worst_price": -2500,
+   "worst_price": -3500,
    "n_books": 2,
-   "fair_p": 0.9011,
+   "fair_p": 0.9048,
    "mkt_p": 0.96,
-   "ev_best": -6.14,
-   "shop_gain": 0.0015,
-   "hedge_price": 1000,
+   "ev_best": -5.75,
+   "shop_gain": 0.0122,
+   "hedge_price": 1100,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0509,
+   "combined_hold": 0.0433,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -182,7 +110,7 @@
     },
     {
      "book": "draftkings",
-     "price": -2500,
+     "price": -3500,
      "best": false,
      "bettable": true
     }
@@ -196,30 +124,30 @@
    "card_date": "2026-12-04",
    "commence": "2026-12-04T20:00:00Z",
    "is_main": false,
-   "best_price": -275,
-   "best_book": "draftkings",
+   "best_price": -250,
+   "best_book": "espnbet",
    "worst_price": -290,
    "n_books": 3,
    "fair_p": 0.6905,
-   "mkt_p": 0.7333,
-   "ev_best": -5.84,
-   "shop_gain": 0.0103,
+   "mkt_p": 0.7143,
+   "ev_best": -3.33,
+   "shop_gain": 0.0293,
    "hedge_price": 210,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0559,
+   "combined_hold": 0.0369,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -275,
+     "book": "espnbet",
+     "price": -250,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "draftkings",
      "price": -275,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -240,15 +168,15 @@
    "is_main": false,
    "best_price": 210,
    "best_book": "draftkings",
-   "worst_price": 200,
+   "worst_price": 175,
    "n_books": 3,
    "fair_p": 0.3095,
    "mkt_p": 0.3226,
    "ev_best": -4.05,
-   "shop_gain": 0.0108,
-   "hedge_price": -275,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0559,
+   "shop_gain": 0.0411,
+   "hedge_price": -250,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0369,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -259,14 +187,14 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "fanduel",
      "price": 200,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 200,
+     "book": "espnbet",
+     "price": 175,
      "best": false,
      "bettable": true
     }
@@ -280,23 +208,23 @@
    "card_date": "2026-12-04",
    "commence": "2026-12-04T20:00:00Z",
    "is_main": false,
-   "best_price": 1000,
+   "best_price": 1100,
    "best_book": "draftkings",
    "worst_price": 730,
    "n_books": 2,
-   "fair_p": 0.0989,
-   "mkt_p": 0.0909,
-   "ev_best": 8.84,
-   "shop_gain": 0.0296,
+   "fair_p": 0.0952,
+   "mkt_p": 0.0833,
+   "ev_best": 14.27,
+   "shop_gain": 0.0371,
    "hedge_price": -2400,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0509,
+   "combined_hold": 0.0433,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 1000,
+     "price": 1100,
      "best": true,
      "bettable": true
     },
@@ -320,12 +248,12 @@
    "best_book": "betmgm",
    "worst_price": -460,
    "n_books": 4,
-   "fair_p": 0.7545,
+   "fair_p": 0.7631,
    "mkt_p": 0.7778,
-   "ev_best": -2.99,
+   "ev_best": -1.89,
    "shop_gain": 0.0437,
    "hedge_price": 300,
-   "hedge_book": "espnbet",
+   "hedge_book": "draftkings",
    "combined_hold": 0.0278,
    "low_hold": false,
    "arb": false,
@@ -338,7 +266,7 @@
     },
     {
      "book": "draftkings",
-     "price": -370,
+     "price": -425,
      "best": false,
      "bettable": true
     },
@@ -365,12 +293,12 @@
    "commence": "2026-12-04T21:00:00Z",
    "is_main": false,
    "best_price": 300,
-   "best_book": "espnbet",
+   "best_book": "draftkings",
    "worst_price": 250,
    "n_books": 4,
-   "fair_p": 0.2455,
+   "fair_p": 0.2369,
    "mkt_p": 0.25,
-   "ev_best": -1.82,
+   "ev_best": -5.23,
    "shop_gain": 0.0357,
    "hedge_price": -350,
    "hedge_book": "betmgm",
@@ -378,6 +306,12 @@
    "low_hold": false,
    "arb": false,
    "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 300,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "espnbet",
      "price": 300,
@@ -387,12 +321,6 @@
     {
      "book": "fanduel",
      "price": 290,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 275,
      "best": false,
      "bettable": true
     },
@@ -504,45 +432,45 @@
    "sport": "MMA",
    "fighter": "Anvarbek Daniyalbekov",
    "opponent": "Robert Bryczek",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:00:00Z",
    "is_main": false,
-   "best_price": -235,
-   "best_book": "betmgm",
+   "best_price": -265,
+   "best_book": "fanduel",
    "worst_price": -295,
    "n_books": 5,
-   "fair_p": 0.6924,
-   "mkt_p": 0.7015,
-   "ev_best": -1.3,
-   "shop_gain": 0.0453,
-   "hedge_price": 230,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0045,
-   "low_hold": true,
+   "fair_p": 0.7086,
+   "mkt_p": 0.726,
+   "ev_best": -2.4,
+   "shop_gain": 0.0208,
+   "hedge_price": 235,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0245,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": -235,
+     "book": "fanduel",
+     "price": -265,
      "best": true,
      "bettable": true
     },
     {
      "book": "williamhill_us",
-     "price": -250,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -265,
+     "price": -280,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": -285,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -290,
      "best": false,
      "bettable": true
     },
@@ -558,28 +486,40 @@
    "sport": "MMA",
    "fighter": "Robert Bryczek",
    "opponent": "Anvarbek Daniyalbekov",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:00:00Z",
    "is_main": false,
-   "best_price": 230,
-   "best_book": "draftkings",
-   "worst_price": 190,
+   "best_price": 235,
+   "best_book": "espnbet",
+   "worst_price": 210,
    "n_books": 5,
-   "fair_p": 0.3076,
-   "mkt_p": 0.303,
-   "ev_best": 1.52,
-   "shop_gain": 0.0418,
-   "hedge_price": -235,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0045,
-   "low_hold": true,
+   "fair_p": 0.2914,
+   "mkt_p": 0.2985,
+   "ev_best": -2.38,
+   "shop_gain": 0.0241,
+   "hedge_price": -265,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0245,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "espnbet",
+     "price": 235,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 230,
-     "best": true,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 230,
+     "best": false,
      "bettable": true
     },
     {
@@ -593,18 +533,6 @@
      "price": 210,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 205,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 190,
-     "best": false,
-     "bettable": true
     }
    ]
   },
@@ -612,17 +540,17 @@
    "sport": "MMA",
    "fighter": "Marco Tulio Silva",
    "opponent": "Jun Yong Park",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:30:00Z",
    "is_main": false,
    "best_price": -176,
    "best_book": "fanduel",
    "worst_price": -186,
-   "n_books": 4,
-   "fair_p": 0.6169,
+   "n_books": 5,
+   "fair_p": 0.6164,
    "mkt_p": 0.6377,
-   "ev_best": -3.27,
+   "ev_best": -3.33,
    "shop_gain": 0.0127,
    "hedge_price": 154,
    "hedge_book": "draftkings",
@@ -638,6 +566,12 @@
     },
     {
      "book": "williamhill_us",
+     "price": -180,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
      "price": -180,
      "best": false,
      "bettable": true
@@ -660,17 +594,17 @@
    "sport": "MMA",
    "fighter": "Jun Yong Park",
    "opponent": "Marco Tulio Silva",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:30:00Z",
    "is_main": false,
    "best_price": 154,
    "best_book": "draftkings",
    "worst_price": 142,
-   "n_books": 4,
-   "fair_p": 0.3831,
+   "n_books": 5,
+   "fair_p": 0.3836,
    "mkt_p": 0.3937,
-   "ev_best": -2.68,
+   "ev_best": -2.58,
    "shop_gain": 0.0195,
    "hedge_price": -176,
    "hedge_book": "fanduel",
@@ -686,6 +620,12 @@
     },
     {
      "book": "williamhill_us",
+     "price": 150,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
      "price": 150,
      "best": false,
      "bettable": true
@@ -708,34 +648,40 @@
    "sport": "MMA",
    "fighter": "Pavel Andrusca",
    "opponent": "Mehemmedeli Osmanli",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:55:00Z",
    "is_main": false,
-   "best_price": -135,
+   "best_price": -130,
    "best_book": "draftkings",
-   "worst_price": -145,
+   "worst_price": -138,
    "n_books": 5,
-   "fair_p": 0.5514,
-   "mkt_p": 0.5745,
-   "ev_best": -4.01,
-   "shop_gain": 0.0174,
-   "hedge_price": 122,
+   "fair_p": 0.5507,
+   "mkt_p": 0.5652,
+   "ev_best": -2.58,
+   "shop_gain": 0.0146,
+   "hedge_price": 115,
    "hedge_book": "williamhill_us",
-   "combined_hold": 0.0249,
+   "combined_hold": 0.0303,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": -135,
+     "price": -130,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -135,
+     "book": "espnbet",
+     "price": -130,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -135,
+     "best": false,
      "bettable": true
     },
     {
@@ -749,12 +695,6 @@
      "price": -138,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -145,
-     "best": false,
-     "bettable": true
     }
    ]
   },
@@ -762,34 +702,28 @@
    "sport": "MMA",
    "fighter": "Mehemmedeli Osmanli",
    "opponent": "Pavel Andrusca",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T15:55:00Z",
    "is_main": false,
-   "best_price": 122,
+   "best_price": 115,
    "best_book": "williamhill_us",
    "worst_price": 110,
    "n_books": 5,
-   "fair_p": 0.4486,
-   "mkt_p": 0.4505,
-   "ev_best": -0.41,
-   "shop_gain": 0.0257,
-   "hedge_price": -135,
+   "fair_p": 0.4493,
+   "mkt_p": 0.4651,
+   "ev_best": -3.39,
+   "shop_gain": 0.0111,
+   "hedge_price": -130,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0249,
+   "combined_hold": 0.0303,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "williamhill_us",
-     "price": 122,
+     "price": 115,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 114,
-     "best": false,
      "bettable": true
     },
     {
@@ -805,7 +739,13 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "draftkings",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
      "price": 110,
      "best": false,
      "bettable": true
@@ -816,7 +756,7 @@
    "sport": "MMA",
    "fighter": "Jafel Filho",
    "opponent": "Bruno Silva",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:20:00Z",
    "is_main": false,
@@ -824,13 +764,13 @@
    "best_book": "williamhill_us",
    "worst_price": -138,
    "n_books": 5,
-   "fair_p": 0.5468,
+   "fair_p": 0.5514,
    "mkt_p": 0.5556,
-   "ev_best": -1.58,
+   "ev_best": -0.74,
    "shop_gain": 0.0243,
-   "hedge_price": 114,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0228,
+   "hedge_price": 115,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0207,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -847,13 +787,13 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "draftkings",
      "price": -135,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "espnbet",
      "price": -135,
      "best": false,
      "bettable": true
@@ -870,39 +810,39 @@
    "sport": "MMA",
    "fighter": "Bruno Silva",
    "opponent": "Jafel Filho",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:20:00Z",
    "is_main": false,
-   "best_price": 114,
-   "best_book": "draftkings",
+   "best_price": 115,
+   "best_book": "espnbet",
    "worst_price": 105,
    "n_books": 5,
-   "fair_p": 0.4532,
-   "mkt_p": 0.4673,
-   "ev_best": -3.01,
-   "shop_gain": 0.0205,
+   "fair_p": 0.4486,
+   "mkt_p": 0.4651,
+   "ev_best": -3.55,
+   "shop_gain": 0.0227,
    "hedge_price": -125,
    "hedge_book": "williamhill_us",
-   "combined_hold": 0.0228,
+   "combined_hold": 0.0207,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "espnbet",
+     "price": 115,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 114,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": 112,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 110,
      "best": false,
      "bettable": true
     },
@@ -924,39 +864,39 @@
    "sport": "MMA",
    "fighter": "Matthieu Duclos",
    "opponent": "Modestino Rodrigues",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:40:00Z",
    "is_main": false,
-   "best_price": -130,
-   "best_book": "williamhill_us",
-   "worst_price": -144,
+   "best_price": -125,
+   "best_book": "espnbet",
+   "worst_price": -130,
    "n_books": 3,
-   "fair_p": 0.5468,
-   "mkt_p": 0.5652,
-   "ev_best": -3.26,
-   "shop_gain": 0.0249,
-   "hedge_price": 118,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0239,
+   "fair_p": 0.538,
+   "mkt_p": 0.5556,
+   "ev_best": -3.17,
+   "shop_gain": 0.0097,
+   "hedge_price": 110,
+   "hedge_book": "williamhill_us",
+   "combined_hold": 0.0317,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -130,
+     "book": "espnbet",
+     "price": -125,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -135,
+     "book": "williamhill_us",
+     "price": -130,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -144,
+     "price": -130,
      "best": false,
      "bettable": true
     }
@@ -966,39 +906,39 @@
    "sport": "MMA",
    "fighter": "Modestino Rodrigues",
    "opponent": "Matthieu Duclos",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T16:40:00Z",
    "is_main": false,
-   "best_price": 118,
-   "best_book": "fanduel",
-   "worst_price": 110,
+   "best_price": 110,
+   "best_book": "williamhill_us",
+   "worst_price": 105,
    "n_books": 3,
-   "fair_p": 0.4532,
-   "mkt_p": 0.4587,
-   "ev_best": -1.2,
-   "shop_gain": 0.0175,
-   "hedge_price": -130,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0239,
+   "fair_p": 0.462,
+   "mkt_p": 0.4762,
+   "ev_best": -2.97,
+   "shop_gain": 0.0116,
+   "hedge_price": -125,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0317,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 118,
+     "book": "williamhill_us",
+     "price": 110,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 110,
+     "book": "fanduel",
+     "price": 106,
      "best": false,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": 110,
+     "book": "espnbet",
+     "price": 105,
      "best": false,
      "bettable": true
     }
@@ -1074,34 +1014,28 @@
    "sport": "MMA",
    "fighter": "Mateusz Rebecki",
    "opponent": "Elves Brenner",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
-   "best_price": -130,
-   "best_book": "williamhill_us",
-   "worst_price": -137,
-   "n_books": 4,
-   "fair_p": 0.5471,
-   "mkt_p": 0.5652,
-   "ev_best": -3.2,
-   "shop_gain": 0.0128,
-   "hedge_price": 114,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0325,
+   "best_price": -134,
+   "best_book": "fanduel",
+   "worst_price": -140,
+   "n_books": 5,
+   "fair_p": 0.5514,
+   "mkt_p": 0.5726,
+   "ev_best": -3.7,
+   "shop_gain": 0.0107,
+   "hedge_price": 120,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0272,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -130,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": -134,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -1111,8 +1045,20 @@
      "bettable": true
     },
     {
+     "book": "williamhill_us",
+     "price": -135,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": -137,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -140,
      "best": false,
      "bettable": true
     }
@@ -1122,7 +1068,7 @@
    "sport": "MMA",
    "fighter": "Matthieu Letho",
    "opponent": "Modestino Rodrigues",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
@@ -1158,7 +1104,7 @@
    "sport": "MMA",
    "fighter": "Modestino Rodrigues",
    "opponent": "Matthieu Letho",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
@@ -1194,28 +1140,40 @@
    "sport": "MMA",
    "fighter": "Elves Brenner",
    "opponent": "Mateusz Rebecki",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:00:00Z",
    "is_main": false,
-   "best_price": 114,
-   "best_book": "draftkings",
+   "best_price": 120,
+   "best_book": "espnbet",
    "worst_price": 110,
-   "n_books": 4,
-   "fair_p": 0.4529,
-   "mkt_p": 0.4673,
-   "ev_best": -3.09,
-   "shop_gain": 0.0089,
-   "hedge_price": -130,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0325,
+   "n_books": 5,
+   "fair_p": 0.4486,
+   "mkt_p": 0.4545,
+   "ev_best": -1.32,
+   "shop_gain": 0.0216,
+   "hedge_price": -134,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0272,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "espnbet",
+     "price": 120,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 115,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 114,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -1226,12 +1184,6 @@
     },
     {
      "book": "ballybet",
-     "price": 110,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
      "price": 110,
      "best": false,
      "bettable": true
@@ -1308,18 +1260,18 @@
    "sport": "MMA",
    "fighter": "Abdul Hussein",
    "opponent": "Enrique Hecher Sosa",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:20:00Z",
    "is_main": false,
    "best_price": -185,
-   "best_book": "draftkings",
-   "worst_price": -190,
-   "n_books": 4,
-   "fair_p": 0.6222,
+   "best_book": "espnbet",
+   "worst_price": -192,
+   "n_books": 5,
+   "fair_p": 0.6234,
    "mkt_p": 0.6491,
-   "ev_best": -4.15,
-   "shop_gain": 0.006,
+   "ev_best": -3.96,
+   "shop_gain": 0.0084,
    "hedge_price": 160,
    "hedge_book": "williamhill_us",
    "combined_hold": 0.0337,
@@ -1327,7 +1279,7 @@
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
+     "book": "espnbet",
      "price": -185,
      "best": true,
      "bettable": true
@@ -1349,6 +1301,12 @@
      "price": -190,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -192,
+     "best": false,
+     "bettable": true
     }
    ]
   },
@@ -1356,20 +1314,20 @@
    "sport": "MMA",
    "fighter": "Enrique Hecher Sosa",
    "opponent": "Abdul Hussein",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:20:00Z",
    "is_main": false,
    "best_price": 160,
    "best_book": "williamhill_us",
    "worst_price": 148,
-   "n_books": 4,
-   "fair_p": 0.3778,
+   "n_books": 5,
+   "fair_p": 0.3766,
    "mkt_p": 0.3846,
-   "ev_best": -1.77,
+   "ev_best": -2.08,
    "shop_gain": 0.0186,
    "hedge_price": -185,
-   "hedge_book": "draftkings",
+   "hedge_book": "espnbet",
    "combined_hold": 0.0337,
    "low_hold": false,
    "arb": false,
@@ -1382,7 +1340,13 @@
     },
     {
      "book": "draftkings",
-     "price": 154,
+     "price": 160,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 155,
      "best": false,
      "bettable": true
     },
@@ -1404,27 +1368,27 @@
    "sport": "MMA",
    "fighter": "Uran Satybaldiev",
    "opponent": "Ivan Gnizditskiy",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:40:00Z",
    "is_main": false,
-   "best_price": -142,
-   "best_book": "draftkings",
-   "worst_price": -150,
+   "best_price": -140,
+   "best_book": "espnbet",
+   "worst_price": -155,
    "n_books": 5,
-   "fair_p": 0.5635,
-   "mkt_p": 0.5868,
-   "ev_best": -3.97,
-   "shop_gain": 0.0132,
-   "hedge_price": 125,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0312,
-   "low_hold": false,
+   "fair_p": 0.5699,
+   "mkt_p": 0.5833,
+   "ev_best": -2.31,
+   "shop_gain": 0.0245,
+   "hedge_price": 130,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0181,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -142,
+     "book": "espnbet",
+     "price": -140,
      "best": true,
      "bettable": true
     },
@@ -1436,19 +1400,19 @@
     },
     {
      "book": "fanduel",
-     "price": -144,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -145,
+     "price": -148,
      "best": false,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": -150,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -155,
      "best": false,
      "bettable": true
     }
@@ -1458,45 +1422,45 @@
    "sport": "MMA",
    "fighter": "Ivan Gnizditskiy",
    "opponent": "Uran Satybaldiev",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T17:40:00Z",
    "is_main": false,
-   "best_price": 125,
-   "best_book": "williamhill_us",
+   "best_price": 130,
+   "best_book": "draftkings",
    "worst_price": 116,
    "n_books": 5,
-   "fair_p": 0.4365,
-   "mkt_p": 0.4444,
-   "ev_best": -1.79,
-   "shop_gain": 0.0185,
-   "hedge_price": -142,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0312,
-   "low_hold": false,
+   "fair_p": 0.4301,
+   "mkt_p": 0.4348,
+   "ev_best": -1.07,
+   "shop_gain": 0.0282,
+   "hedge_price": -140,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0181,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": 125,
+     "book": "draftkings",
+     "price": 130,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 120,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 120,
+     "book": "williamhill_us",
+     "price": 125,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 118,
+     "price": 122,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 120,
      "best": false,
      "bettable": true
     },
@@ -1512,21 +1476,21 @@
    "sport": "MMA",
    "fighter": "Magomed Tuchalov",
    "opponent": "Ion Cutelaba",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:15:00Z",
    "is_main": false,
    "best_price": -180,
    "best_book": "draftkings",
-   "worst_price": -192,
+   "worst_price": -188,
    "n_books": 5,
    "fair_p": 0.6164,
    "mkt_p": 0.6429,
    "ev_best": -4.11,
-   "shop_gain": 0.0147,
-   "hedge_price": 154,
+   "shop_gain": 0.0099,
+   "hedge_price": 152,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0366,
+   "combined_hold": 0.0397,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -1543,20 +1507,20 @@
      "bettable": true
     },
     {
+     "book": "espnbet",
+     "price": -180,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "williamhill_us",
      "price": -180,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -185,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": -192,
+     "price": -188,
      "best": false,
      "bettable": true
     }
@@ -1566,38 +1530,38 @@
    "sport": "MMA",
    "fighter": "Ion Cutelaba",
    "opponent": "Magomed Tuchalov",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:15:00Z",
    "is_main": false,
-   "best_price": 154,
+   "best_price": 152,
    "best_book": "fanduel",
    "worst_price": 143,
    "n_books": 5,
    "fair_p": 0.3836,
-   "mkt_p": 0.3937,
-   "ev_best": -2.58,
-   "shop_gain": 0.0178,
+   "mkt_p": 0.3968,
+   "ev_best": -3.34,
+   "shop_gain": 0.0147,
    "hedge_price": -180,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0366,
+   "combined_hold": 0.0397,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 154,
+     "price": 152,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "draftkings",
      "price": 150,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "espnbet",
      "price": 150,
      "best": false,
      "bettable": true
@@ -1620,33 +1584,39 @@
    "sport": "MMA",
    "fighter": "Akbar Abdullaev",
    "opponent": "Mairon Santos",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:45:00Z",
    "is_main": false,
-   "best_price": -320,
-   "best_book": "williamhill_us",
-   "worst_price": -350,
+   "best_price": -310,
+   "best_book": "draftkings",
+   "worst_price": -340,
    "n_books": 5,
-   "fair_p": 0.7335,
-   "mkt_p": 0.7619,
-   "ev_best": -3.72,
-   "shop_gain": 0.0159,
-   "hedge_price": 275,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0286,
+   "fair_p": 0.7273,
+   "mkt_p": 0.7561,
+   "ev_best": -3.81,
+   "shop_gain": 0.0166,
+   "hedge_price": 260,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0339,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -320,
+     "book": "draftkings",
+     "price": -310,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -325,
+     "book": "williamhill_us",
+     "price": -320,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -320,
      "best": false,
      "bettable": true
     },
@@ -1661,12 +1631,6 @@
      "price": -340,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -350,
-     "best": false,
-     "bettable": true
     }
    ]
   },
@@ -1674,40 +1638,28 @@
    "sport": "MMA",
    "fighter": "Mairon Santos",
    "opponent": "Akbar Abdullaev",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T18:45:00Z",
    "is_main": false,
-   "best_price": 275,
-   "best_book": "betmgm",
+   "best_price": 260,
+   "best_book": "fanduel",
    "worst_price": 250,
    "n_books": 5,
-   "fair_p": 0.2665,
-   "mkt_p": 0.2667,
-   "ev_best": -0.08,
-   "shop_gain": 0.019,
-   "hedge_price": -320,
-   "hedge_book": "williamhill_us",
-   "combined_hold": 0.0286,
+   "fair_p": 0.2727,
+   "mkt_p": 0.2778,
+   "ev_best": -1.82,
+   "shop_gain": 0.0079,
+   "hedge_price": -310,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0339,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": 275,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 260,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 260,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -1721,6 +1673,18 @@
      "price": 250,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 250,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 250,
+     "best": false,
+     "bettable": true
     }
    ]
   },
@@ -1728,39 +1692,33 @@
    "sport": "MMA",
    "fighter": "Islam Dulatov",
    "opponent": "Levan Chokheli",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:15:00Z",
    "is_main": false,
-   "best_price": -155,
+   "best_price": -150,
    "best_book": "williamhill_us",
-   "worst_price": -170,
+   "worst_price": -176,
    "n_books": 5,
-   "fair_p": 0.594,
-   "mkt_p": 0.6078,
-   "ev_best": -2.27,
-   "shop_gain": 0.0218,
-   "hedge_price": 138,
+   "fair_p": 0.5951,
+   "mkt_p": 0.6,
+   "ev_best": -0.81,
+   "shop_gain": 0.0377,
+   "hedge_price": 142,
    "hedge_book": "fanduel",
-   "combined_hold": 0.028,
-   "low_hold": false,
+   "combined_hold": 0.0132,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "williamhill_us",
-     "price": -155,
+     "price": -150,
      "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": -162,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -165,
+     "price": -155,
      "best": false,
      "bettable": true
     },
@@ -1771,8 +1729,14 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "espnbet",
      "price": -170,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -176,
      "best": false,
      "bettable": true
     }
@@ -1782,39 +1746,33 @@
    "sport": "MMA",
    "fighter": "Levan Chokheli",
    "opponent": "Islam Dulatov",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:15:00Z",
    "is_main": false,
-   "best_price": 138,
+   "best_price": 142,
    "best_book": "fanduel",
-   "worst_price": 130,
+   "worst_price": 125,
    "n_books": 5,
-   "fair_p": 0.406,
-   "mkt_p": 0.4202,
-   "ev_best": -3.38,
-   "shop_gain": 0.0146,
-   "hedge_price": -155,
+   "fair_p": 0.4049,
+   "mkt_p": 0.4132,
+   "ev_best": -2.02,
+   "shop_gain": 0.0312,
+   "hedge_price": -150,
    "hedge_book": "williamhill_us",
-   "combined_hold": 0.028,
-   "low_hold": false,
+   "combined_hold": 0.0132,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 138,
+     "price": 142,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 136,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 135,
+     "book": "espnbet",
+     "price": 140,
      "best": false,
      "bettable": true
     },
@@ -1825,8 +1783,14 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "draftkings",
      "price": 130,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 125,
      "best": false,
      "bettable": true
     }
@@ -1836,30 +1800,24 @@
    "sport": "MMA",
    "fighter": "Luke Riley",
    "opponent": "Gabriel Santos",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:45:00Z",
    "is_main": false,
    "best_price": -125,
-   "best_book": "betmgm",
-   "worst_price": -130,
+   "best_book": "williamhill_us",
+   "worst_price": -128,
    "n_books": 5,
    "fair_p": 0.5325,
    "mkt_p": 0.5556,
    "ev_best": -4.16,
-   "shop_gain": 0.0097,
-   "hedge_price": 106,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.041,
+   "shop_gain": 0.0058,
+   "hedge_price": 105,
+   "hedge_book": "williamhill_us",
+   "combined_hold": 0.0434,
    "low_hold": false,
    "arb": false,
    "book_prices": [
-    {
-     "book": "betmgm",
-     "price": -125,
-     "best": true,
-     "bettable": true
-    },
     {
      "book": "williamhill_us",
      "price": -125,
@@ -1868,6 +1826,12 @@
     },
     {
      "book": "draftkings",
+     "price": -125,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
      "price": -125,
      "best": true,
      "bettable": true
@@ -1880,7 +1844,7 @@
     },
     {
      "book": "fanduel",
-     "price": -130,
+     "price": -128,
      "best": false,
      "bettable": true
     }
@@ -1890,45 +1854,45 @@
    "sport": "MMA",
    "fighter": "Gabriel Santos",
    "opponent": "Luke Riley",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T19:45:00Z",
    "is_main": false,
-   "best_price": 106,
-   "best_book": "fanduel",
+   "best_price": 105,
+   "best_book": "williamhill_us",
    "worst_price": 102,
    "n_books": 5,
    "fair_p": 0.4675,
-   "mkt_p": 0.4854,
-   "ev_best": -3.69,
-   "shop_gain": 0.0096,
+   "mkt_p": 0.4878,
+   "ev_best": -4.16,
+   "shop_gain": 0.0072,
    "hedge_price": -125,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.041,
+   "hedge_book": "williamhill_us",
+   "combined_hold": 0.0434,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 106,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 105,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "williamhill_us",
      "price": 105,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": 105,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 105,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 104,
      "best": false,
      "bettable": true
     },
@@ -1948,35 +1912,35 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:10:00Z",
    "is_main": false,
-   "best_price": -2000,
-   "best_book": "draftkings",
-   "worst_price": -3300,
+   "best_price": -3000,
+   "best_book": "betmgm",
+   "worst_price": -5000,
    "n_books": 3,
-   "fair_p": 0.905,
-   "mkt_p": 0.9524,
-   "ev_best": -4.98,
-   "shop_gain": 0.0182,
-   "hedge_price": 1100,
+   "fair_p": 0.9213,
+   "mkt_p": 0.9677,
+   "ev_best": -4.8,
+   "shop_gain": 0.0127,
+   "hedge_price": 1400,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0357,
+   "combined_hold": 0.0344,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -2000,
+     "book": "betmgm",
+     "price": -3000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -3000,
+     "book": "draftkings",
+     "price": -4000,
      "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": -3300,
+     "price": -5000,
      "best": false,
      "bettable": true
     }
@@ -1990,29 +1954,29 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:10:00Z",
    "is_main": false,
-   "best_price": 1100,
+   "best_price": 1400,
    "best_book": "espnbet",
    "worst_price": 850,
    "n_books": 3,
-   "fair_p": 0.095,
-   "mkt_p": 0.0833,
-   "ev_best": 14.03,
-   "shop_gain": 0.0219,
-   "hedge_price": -2000,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0357,
+   "fair_p": 0.0787,
+   "mkt_p": 0.0667,
+   "ev_best": 18.04,
+   "shop_gain": 0.0386,
+   "hedge_price": -3000,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0344,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "espnbet",
-     "price": 1100,
+     "price": 1400,
      "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": 900,
+     "price": 1100,
      "best": false,
      "bettable": true
     },
@@ -2028,21 +1992,21 @@
    "sport": "MMA",
    "fighter": "Ian Garry",
    "opponent": "Yaroslav Amosov",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:15:00Z",
    "is_main": false,
    "best_price": -148,
    "best_book": "draftkings",
-   "worst_price": -182,
+   "worst_price": -177,
    "n_books": 5,
    "fair_p": 0.5998,
    "mkt_p": 0.5968,
    "ev_best": 0.5,
-   "shop_gain": 0.0486,
-   "hedge_price": 145,
-   "hedge_book": "ballybet",
-   "combined_hold": 0.0049,
+   "shop_gain": 0.0422,
+   "hedge_price": 143,
+   "hedge_book": "williamhill_us",
+   "combined_hold": 0.0083,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -2053,8 +2017,8 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": -165,
+     "book": "espnbet",
+     "price": -150,
      "best": false,
      "bettable": true
     },
@@ -2072,7 +2036,7 @@
     },
     {
      "book": "ballybet",
-     "price": -182,
+     "price": -177,
      "best": false,
      "bettable": true
     }
@@ -2082,33 +2046,33 @@
    "sport": "MMA",
    "fighter": "Yaroslav Amosov",
    "opponent": "Ian Garry",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:15:00Z",
    "is_main": false,
-   "best_price": 145,
-   "best_book": "ballybet",
+   "best_price": 143,
+   "best_book": "williamhill_us",
    "worst_price": 124,
    "n_books": 5,
    "fair_p": 0.4002,
-   "mkt_p": 0.4082,
-   "ev_best": -1.94,
-   "shop_gain": 0.0383,
+   "mkt_p": 0.4115,
+   "ev_best": -2.74,
+   "shop_gain": 0.0349,
    "hedge_price": -148,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0049,
+   "combined_hold": 0.0083,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "ballybet",
-     "price": 145,
+     "book": "williamhill_us",
+     "price": 143,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 143,
+     "book": "ballybet",
+     "price": 140,
      "best": false,
      "bettable": true
     },
@@ -2119,8 +2083,8 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": 135,
+     "book": "espnbet",
+     "price": 125,
      "best": false,
      "bettable": true
     },
@@ -2136,45 +2100,51 @@
    "sport": "MMA",
    "fighter": "Israel Adesanya",
    "opponent": "Roman Kopylov",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:45:00Z",
    "is_main": false,
-   "best_price": -167,
-   "best_book": "ballybet",
-   "worst_price": -185,
-   "n_books": 4,
-   "fair_p": 0.6099,
-   "mkt_p": 0.6255,
-   "ev_best": -2.49,
-   "shop_gain": 0.0237,
-   "hedge_price": 150,
-   "hedge_book": "betmgm",
-   "combined_hold": 0.0255,
+   "best_price": -175,
+   "best_book": "draftkings",
+   "worst_price": -188,
+   "n_books": 5,
+   "fair_p": 0.6164,
+   "mkt_p": 0.6364,
+   "ev_best": -3.13,
+   "shop_gain": 0.0164,
+   "hedge_price": 152,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0332,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "ballybet",
-     "price": -167,
+     "book": "draftkings",
+     "price": -175,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -175,
+     "book": "espnbet",
+     "price": -180,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -180,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -182,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": -184,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -185,
+     "price": -188,
      "best": false,
      "bettable": true
     }
@@ -2184,28 +2154,40 @@
    "sport": "MMA",
    "fighter": "Roman Kopylov",
    "opponent": "Israel Adesanya",
-   "card": "2026-12-05 - Gavin Hughes vs George Hardwick",
+   "card": "2026-12-05 - Farshad Nazarnia vs Justin Burlinson",
    "card_date": "2026-12-05",
    "commence": "2026-12-05T20:45:00Z",
    "is_main": false,
-   "best_price": 150,
-   "best_book": "betmgm",
-   "worst_price": 135,
-   "n_books": 4,
-   "fair_p": 0.3901,
-   "mkt_p": 0.4,
-   "ev_best": -2.48,
-   "shop_gain": 0.0255,
-   "hedge_price": -167,
-   "hedge_book": "ballybet",
-   "combined_hold": 0.0255,
+   "best_price": 152,
+   "best_book": "fanduel",
+   "worst_price": 145,
+   "n_books": 5,
+   "fair_p": 0.3836,
+   "mkt_p": 0.3968,
+   "ev_best": -3.34,
+   "shop_gain": 0.0113,
+   "hedge_price": -175,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0332,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": 150,
+     "book": "fanduel",
+     "price": 152,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 150,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 150,
+     "best": false,
      "bettable": true
     },
     {
@@ -2215,14 +2197,8 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 142,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": 135,
+     "price": 145,
      "best": false,
      "bettable": true
     }
@@ -2236,35 +2212,35 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T22:00:00Z",
    "is_main": false,
-   "best_price": -220,
-   "best_book": "draftkings",
-   "worst_price": -225,
+   "best_price": -225,
+   "best_book": "espnbet",
+   "worst_price": -250,
    "n_books": 3,
-   "fair_p": 0.6499,
-   "mkt_p": 0.6875,
-   "ev_best": -5.47,
-   "shop_gain": 0.0048,
-   "hedge_price": 175,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0511,
+   "fair_p": 0.6556,
+   "mkt_p": 0.6923,
+   "ev_best": -5.3,
+   "shop_gain": 0.022,
+   "hedge_price": 190,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0371,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -220,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
      "price": -225,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "betmgm",
      "price": -225,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -250,
      "best": false,
      "bettable": true
     }
@@ -2278,29 +2254,29 @@
    "card_date": "2026-12-05",
    "commence": "2026-12-05T22:00:00Z",
    "is_main": false,
-   "best_price": 175,
-   "best_book": "espnbet",
+   "best_price": 190,
+   "best_book": "draftkings",
    "worst_price": 160,
    "n_books": 3,
-   "fair_p": 0.3501,
-   "mkt_p": 0.3636,
-   "ev_best": -3.72,
-   "shop_gain": 0.021,
-   "hedge_price": -220,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0511,
+   "fair_p": 0.3444,
+   "mkt_p": 0.3448,
+   "ev_best": -0.13,
+   "shop_gain": 0.0398,
+   "hedge_price": -225,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0371,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": 175,
+     "book": "draftkings",
+     "price": 190,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 170,
+     "book": "espnbet",
+     "price": 175,
      "best": false,
      "bettable": true
     },
@@ -2320,23 +2296,23 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T00:00:00Z",
    "is_main": false,
-   "best_price": -550,
+   "best_price": -575,
    "best_book": "draftkings",
-   "worst_price": -550,
+   "worst_price": -575,
    "n_books": 1,
-   "fair_p": 0.8024,
-   "mkt_p": 0.8462,
-   "ev_best": -5.17,
+   "fair_p": 0.8067,
+   "mkt_p": 0.8519,
+   "ev_best": -5.3,
    "shop_gain": 0.0,
-   "hedge_price": 380,
+   "hedge_price": 390,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0545,
+   "combined_hold": 0.0559,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": -550,
+     "price": -575,
      "best": true,
      "bettable": true
     }
@@ -2400,12 +2376,12 @@
    "is_main": false,
    "best_price": 240,
    "best_book": "espnbet",
-   "worst_price": 205,
+   "worst_price": 200,
    "n_books": 4,
    "fair_p": 0.2893,
    "mkt_p": 0.2941,
    "ev_best": -1.62,
-   "shop_gain": 0.0338,
+   "shop_gain": 0.0392,
    "hedge_price": -290,
    "hedge_book": "fanduel",
    "combined_hold": 0.0377,
@@ -2432,7 +2408,7 @@
     },
     {
      "book": "fanduel",
-     "price": 205,
+     "price": 200,
      "best": false,
      "bettable": true
     }
@@ -2446,23 +2422,23 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T00:00:00Z",
    "is_main": false,
-   "best_price": 380,
+   "best_price": 390,
    "best_book": "draftkings",
-   "worst_price": 380,
+   "worst_price": 390,
    "n_books": 1,
-   "fair_p": 0.1976,
-   "mkt_p": 0.2083,
-   "ev_best": -5.17,
+   "fair_p": 0.1933,
+   "mkt_p": 0.2041,
+   "ev_best": -5.3,
    "shop_gain": 0.0,
-   "hedge_price": -550,
+   "hedge_price": -575,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0545,
+   "combined_hold": 0.0559,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 380,
+     "price": 390,
      "best": true,
      "bettable": true
     }
@@ -2480,9 +2456,9 @@
    "best_book": "draftkings",
    "worst_price": -700,
    "n_books": 4,
-   "fair_p": 0.8132,
+   "fair_p": 0.8124,
    "mkt_p": 0.8571,
-   "ev_best": -5.12,
+   "ev_best": -5.22,
    "shop_gain": 0.0179,
    "hedge_price": 400,
    "hedge_book": "draftkings",
@@ -2526,12 +2502,12 @@
    "is_main": false,
    "best_price": 400,
    "best_book": "draftkings",
-   "worst_price": 400,
+   "worst_price": 370,
    "n_books": 4,
-   "fair_p": 0.1868,
+   "fair_p": 0.1876,
    "mkt_p": 0.2,
-   "ev_best": -6.61,
-   "shop_gain": 0.0,
+   "ev_best": -6.19,
+   "shop_gain": 0.0128,
    "hedge_price": -600,
    "hedge_book": "draftkings",
    "combined_hold": 0.0571,
@@ -2551,15 +2527,15 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "betmgm",
      "price": 400,
      "best": true,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": 400,
-     "best": true,
+     "book": "fanduel",
+     "price": 370,
+     "best": false,
      "bettable": true
     }
    ]
@@ -2576,9 +2552,9 @@
    "best_book": "draftkings",
    "worst_price": -1300,
    "n_books": 4,
-   "fair_p": 0.8646,
+   "fair_p": 0.861,
    "mkt_p": 0.9091,
-   "ev_best": -4.89,
+   "ev_best": -5.29,
    "shop_gain": 0.0195,
    "hedge_price": 600,
    "hedge_book": "draftkings",
@@ -2622,12 +2598,12 @@
    "is_main": false,
    "best_price": -700,
    "best_book": "draftkings",
-   "worst_price": -800,
+   "worst_price": -700,
    "n_books": 2,
-   "fair_p": 0.8291,
+   "fair_p": 0.821,
    "mkt_p": 0.875,
-   "ev_best": -5.25,
-   "shop_gain": 0.0139,
+   "ev_best": -6.18,
+   "shop_gain": 0.0,
    "hedge_price": 450,
    "hedge_book": "draftkings",
    "combined_hold": 0.0568,
@@ -2642,8 +2618,8 @@
     },
     {
      "book": "espnbet",
-     "price": -800,
-     "best": false,
+     "price": -700,
+     "best": true,
      "bettable": true
     }
    ]
@@ -2658,12 +2634,12 @@
    "is_main": false,
    "best_price": 450,
    "best_book": "draftkings",
-   "worst_price": 450,
+   "worst_price": 400,
    "n_books": 2,
-   "fair_p": 0.1709,
+   "fair_p": 0.179,
    "mkt_p": 0.1818,
-   "ev_best": -5.99,
-   "shop_gain": 0.0,
+   "ev_best": -1.53,
+   "shop_gain": 0.0182,
    "hedge_price": -700,
    "hedge_book": "draftkings",
    "combined_hold": 0.0568,
@@ -2678,8 +2654,8 @@
     },
     {
      "book": "espnbet",
-     "price": 450,
-     "best": true,
+     "price": 400,
+     "best": false,
      "bettable": true
     }
    ]
@@ -2696,9 +2672,9 @@
    "best_book": "draftkings",
    "worst_price": 550,
    "n_books": 4,
-   "fair_p": 0.1354,
+   "fair_p": 0.139,
    "mkt_p": 0.1429,
-   "ev_best": -5.22,
+   "ev_best": -2.72,
    "shop_gain": 0.011,
    "hedge_price": -1000,
    "hedge_book": "draftkings",
@@ -2720,7 +2696,7 @@
     },
     {
      "book": "fanduel",
-     "price": 590,
+     "price": 550,
      "best": false,
      "bettable": true
     },
@@ -2832,10 +2808,10 @@
    "mkt_p": 0.9474,
    "ev_best": -4.02,
    "shop_gain": 0.0142,
-   "hedge_price": 1240,
+   "hedge_price": 1320,
    "hedge_book": "fanduel",
-   "combined_hold": 0.022,
-   "low_hold": false,
+   "combined_hold": 0.0178,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
@@ -2845,14 +2821,14 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "fanduel",
      "price": -2000,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -2400,
+     "book": "betmgm",
+     "price": -2000,
      "best": false,
      "bettable": true
     },
@@ -2872,23 +2848,23 @@
    "card_date": "2026-12-06",
    "commence": "2026-12-06T04:00:00Z",
    "is_main": false,
-   "best_price": 1240,
+   "best_price": 1320,
    "best_book": "fanduel",
    "worst_price": 750,
    "n_books": 4,
    "fair_p": 0.0907,
-   "mkt_p": 0.0746,
-   "ev_best": 21.58,
-   "shop_gain": 0.043,
+   "mkt_p": 0.0704,
+   "ev_best": 28.84,
+   "shop_gain": 0.0472,
    "hedge_price": -1800,
    "hedge_book": "draftkings",
-   "combined_hold": 0.022,
-   "low_hold": false,
+   "combined_hold": 0.0178,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 1240,
+     "price": 1320,
      "best": true,
      "bettable": true
     },
@@ -3532,23 +3508,23 @@
    "card_date": "2026-12-12",
    "commence": "2026-12-12T02:00:00Z",
    "is_main": false,
-   "best_price": -145,
+   "best_price": -135,
    "best_book": "espnbet",
    "worst_price": -166,
    "n_books": 3,
    "fair_p": 0.5888,
-   "mkt_p": 0.5918,
-   "ev_best": -0.51,
-   "shop_gain": 0.0322,
+   "mkt_p": 0.5745,
+   "ev_best": 2.5,
+   "shop_gain": 0.0496,
    "hedge_price": 130,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0266,
-   "low_hold": false,
+   "combined_hold": 0.0093,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "espnbet",
-     "price": -145,
+     "price": -135,
      "best": true,
      "bettable": true
     },
@@ -3576,16 +3552,16 @@
    "is_main": false,
    "best_price": 130,
    "best_book": "fanduel",
-   "worst_price": 115,
+   "worst_price": 110,
    "n_books": 3,
    "fair_p": 0.4112,
    "mkt_p": 0.4348,
    "ev_best": -5.43,
-   "shop_gain": 0.0303,
-   "hedge_price": -145,
+   "shop_gain": 0.0414,
+   "hedge_price": -135,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0266,
-   "low_hold": false,
+   "combined_hold": 0.0093,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
@@ -3602,7 +3578,7 @@
     },
     {
      "book": "espnbet",
-     "price": 115,
+     "price": 110,
      "best": false,
      "bettable": true
     }
@@ -3679,10 +3655,10 @@
    "best_price": -278,
    "best_book": "draftkings",
    "worst_price": -290,
-   "n_books": 2,
-   "fair_p": 0.7093,
+   "n_books": 3,
+   "fair_p": 0.7086,
    "mkt_p": 0.7354,
-   "ev_best": -3.56,
+   "ev_best": -3.65,
    "shop_gain": 0.0081,
    "hedge_price": 235,
    "hedge_book": "espnbet",
@@ -3694,6 +3670,12 @@
      "book": "draftkings",
      "price": -278,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -280,
+     "best": false,
      "bettable": true
     },
     {
@@ -3712,29 +3694,35 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T00:00:00Z",
    "is_main": false,
-   "best_price": -230,
-   "best_book": "draftkings",
-   "worst_price": -240,
-   "n_books": 2,
-   "fair_p": 0.6723,
-   "mkt_p": 0.697,
-   "ev_best": -3.54,
-   "shop_gain": 0.0089,
-   "hedge_price": 195,
+   "best_price": -205,
+   "best_book": "williamhill_us",
+   "worst_price": -235,
+   "n_books": 3,
+   "fair_p": 0.6636,
+   "mkt_p": 0.6721,
+   "ev_best": -1.26,
+   "shop_gain": 0.0294,
+   "hedge_price": 190,
    "hedge_book": "espnbet",
-   "combined_hold": 0.036,
-   "low_hold": false,
+   "combined_hold": 0.017,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": -230,
+     "book": "williamhill_us",
+     "price": -205,
      "best": true,
      "bettable": true
     },
     {
+     "book": "draftkings",
+     "price": -225,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
-     "price": -240,
+     "price": -235,
      "best": false,
      "bettable": true
     }
@@ -3748,29 +3736,35 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T00:00:00Z",
    "is_main": false,
-   "best_price": 195,
+   "best_price": 190,
    "best_book": "espnbet",
-   "worst_price": 190,
-   "n_books": 2,
-   "fair_p": 0.3277,
-   "mkt_p": 0.339,
-   "ev_best": -3.33,
-   "shop_gain": 0.0058,
-   "hedge_price": -230,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.036,
-   "low_hold": false,
+   "worst_price": 170,
+   "n_books": 3,
+   "fair_p": 0.3364,
+   "mkt_p": 0.3448,
+   "ev_best": -2.46,
+   "shop_gain": 0.0255,
+   "hedge_price": -205,
+   "hedge_book": "williamhill_us",
+   "combined_hold": 0.017,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "espnbet",
-     "price": 195,
+     "price": 190,
      "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": 190,
+     "price": 185,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 170,
      "best": false,
      "bettable": true
     }
@@ -3787,10 +3781,10 @@
    "best_price": 235,
    "best_book": "espnbet",
    "worst_price": 225,
-   "n_books": 2,
-   "fair_p": 0.2907,
+   "n_books": 3,
+   "fair_p": 0.2914,
    "mkt_p": 0.2985,
-   "ev_best": -2.61,
+   "ev_best": -2.38,
    "shop_gain": 0.0092,
    "hedge_price": -278,
    "hedge_book": "draftkings",
@@ -3802,6 +3796,12 @@
      "book": "espnbet",
      "price": 235,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 230,
+     "best": false,
      "bettable": true
     },
     {
