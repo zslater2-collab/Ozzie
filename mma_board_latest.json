@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-11 01:00Z",
+  "generated": "2026-12-11 06:39Z",
   "n_rows": 80,
   "n_fights": 40,
   "n_cards": 10,
@@ -12,7 +12,7 @@
    "fanduel",
    "williamhill_us"
   ],
-  "credits_left": "92191",
+  "credits_left": "92019",
   "sports": [
    "Boxing",
    "MMA"
@@ -20,90 +20,6 @@
   "note": "moneyline line-shopping board; no fight model and no claimed edge. ev_best = best book's price vs the books' own no-vig consensus, i.e. the SHOPPING gain, not an independent edge."
  },
  "rows": [
-  {
-   "sport": "Boxing",
-   "fighter": "Alan Abel Chaves",
-   "opponent": "Christopher Diaz-Velez",
-   "card": "2026-12-11 - Michael Essomba vs Damazion Vanhouter",
-   "card_date": "2026-12-11",
-   "commence": "2026-12-11T03:00:00Z",
-   "is_main": false,
-   "best_price": -165,
-   "best_book": "draftkings",
-   "worst_price": -200,
-   "n_books": 3,
-   "fair_p": 0.5888,
-   "mkt_p": 0.6226,
-   "ev_best": -5.43,
-   "shop_gain": 0.044,
-   "hedge_price": 142,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0359,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": -165,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -175,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -200,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Christopher Diaz-Velez",
-   "opponent": "Alan Abel Chaves",
-   "card": "2026-12-11 - Michael Essomba vs Damazion Vanhouter",
-   "card_date": "2026-12-11",
-   "commence": "2026-12-11T03:00:00Z",
-   "is_main": false,
-   "best_price": 142,
-   "best_book": "fanduel",
-   "worst_price": 125,
-   "n_books": 3,
-   "fair_p": 0.4112,
-   "mkt_p": 0.4132,
-   "ev_best": -0.5,
-   "shop_gain": 0.0312,
-   "hedge_price": -165,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0359,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 142,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 130,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 125,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
   {
    "sport": "Boxing",
    "fighter": "Mohammed Alakel",
@@ -1113,6 +1029,66 @@
    ]
   },
   {
+   "sport": "MMA",
+   "fighter": "Dwight Joseph",
+   "opponent": "Raphael Uchegbu",
+   "card": "2026-12-12 - Michelle Montague vs Jacqueline Cavalcanti",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T20:20:00Z",
+   "is_main": false,
+   "best_price": -114,
+   "best_book": "fanduel",
+   "worst_price": -114,
+   "n_books": 1,
+   "fair_p": 0.5098,
+   "mkt_p": 0.5327,
+   "ev_best": -4.3,
+   "shop_gain": 0.0,
+   "hedge_price": -105,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0449,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -114,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Raphael Uchegbu",
+   "opponent": "Dwight Joseph",
+   "card": "2026-12-12 - Michelle Montague vs Jacqueline Cavalcanti",
+   "card_date": "2026-12-12",
+   "commence": "2026-12-12T20:20:00Z",
+   "is_main": false,
+   "best_price": -105,
+   "best_book": "fanduel",
+   "worst_price": -105,
+   "n_books": 1,
+   "fair_p": 0.4902,
+   "mkt_p": 0.5122,
+   "ev_best": -4.3,
+   "shop_gain": 0.0,
+   "hedge_price": -114,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0449,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -105,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
    "sport": "Boxing",
    "fighter": "George Liddard",
    "opponent": "Michel Soro",
@@ -1638,15 +1614,15 @@
    "is_main": false,
    "best_price": -335,
    "best_book": "ballybet",
-   "worst_price": -360,
+   "worst_price": -370,
    "n_books": 5,
-   "fair_p": 0.7421,
+   "fair_p": 0.7484,
    "mkt_p": 0.7701,
-   "ev_best": -3.64,
-   "shop_gain": 0.0125,
-   "hedge_price": 280,
+   "ev_best": -2.83,
+   "shop_gain": 0.0171,
+   "hedge_price": 285,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0333,
+   "combined_hold": 0.0299,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -1663,20 +1639,20 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -350,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
-     "price": -355,
+     "price": -360,
      "best": false,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": -360,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -370,
      "best": false,
      "bettable": true
     }
@@ -1692,12 +1668,12 @@
    "is_main": false,
    "best_price": -185,
    "best_book": "espnbet",
-   "worst_price": -194,
+   "worst_price": -188,
    "n_books": 5,
-   "fair_p": 0.6226,
+   "fair_p": 0.6225,
    "mkt_p": 0.6491,
-   "ev_best": -4.09,
-   "shop_gain": 0.0107,
+   "ev_best": -4.11,
+   "shop_gain": 0.0037,
    "hedge_price": 155,
    "hedge_book": "espnbet",
    "combined_hold": 0.0413,
@@ -1730,7 +1706,7 @@
     },
     {
      "book": "fanduel",
-     "price": -194,
+     "price": -188,
      "best": false,
      "bettable": true
     }
@@ -1748,9 +1724,9 @@
    "best_book": "espnbet",
    "worst_price": 150,
    "n_books": 5,
-   "fair_p": 0.3774,
+   "fair_p": 0.3775,
    "mkt_p": 0.3922,
-   "ev_best": -3.76,
+   "ev_best": -3.73,
    "shop_gain": 0.0078,
    "hedge_price": -185,
    "hedge_book": "espnbet",
@@ -1777,13 +1753,13 @@
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 150,
+     "book": "fanduel",
+     "price": 152,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "ballybet",
      "price": 150,
      "best": false,
      "bettable": true
@@ -1798,35 +1774,35 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T00:00:00Z",
    "is_main": false,
-   "best_price": 280,
+   "best_price": 285,
    "best_book": "draftkings",
    "worst_price": 255,
    "n_books": 5,
-   "fair_p": 0.2579,
-   "mkt_p": 0.2632,
-   "ev_best": -2.01,
-   "shop_gain": 0.0185,
+   "fair_p": 0.2516,
+   "mkt_p": 0.2597,
+   "ev_best": -3.12,
+   "shop_gain": 0.0219,
    "hedge_price": -335,
    "hedge_book": "ballybet",
-   "combined_hold": 0.0333,
+   "combined_hold": 0.0299,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 280,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 280,
+     "price": 285,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": 270,
+     "price": 280,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 280,
      "best": false,
      "bettable": true
     },
@@ -1960,24 +1936,30 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T01:45:00Z",
    "is_main": false,
-   "best_price": -278,
-   "best_book": "ballybet",
+   "best_price": -265,
+   "best_book": "fanduel",
    "worst_price": -290,
    "n_books": 5,
    "fair_p": 0.7086,
-   "mkt_p": 0.7354,
-   "ev_best": -3.65,
-   "shop_gain": 0.0081,
+   "mkt_p": 0.726,
+   "ev_best": -2.4,
+   "shop_gain": 0.0176,
    "hedge_price": 235,
    "hedge_book": "espnbet",
-   "combined_hold": 0.034,
+   "combined_hold": 0.0245,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "fanduel",
+     "price": -265,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": -278,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -1997,12 +1979,6 @@
      "price": -290,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -290,
-     "best": false,
-     "bettable": true
     }
    ]
   },
@@ -2018,13 +1994,13 @@
    "best_book": "espnbet",
    "worst_price": -200,
    "n_books": 2,
-   "fair_p": 0.6162,
+   "fair_p": 0.6143,
    "mkt_p": 0.6552,
-   "ev_best": -5.94,
+   "ev_best": -6.24,
    "shop_gain": 0.0115,
-   "hedge_price": 146,
+   "hedge_price": 142,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0617,
+   "combined_hold": 0.0684,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2050,23 +2026,23 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T01:45:00Z",
    "is_main": false,
-   "best_price": 146,
+   "best_price": 142,
    "best_book": "fanduel",
    "worst_price": 140,
    "n_books": 2,
-   "fair_p": 0.3838,
-   "mkt_p": 0.4065,
-   "ev_best": -5.59,
-   "shop_gain": 0.0102,
+   "fair_p": 0.3857,
+   "mkt_p": 0.4132,
+   "ev_best": -6.66,
+   "shop_gain": 0.0034,
    "hedge_price": -190,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0617,
+   "combined_hold": 0.0684,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 146,
+     "price": 142,
      "best": true,
      "bettable": true
     },
@@ -2088,15 +2064,15 @@
    "is_main": false,
    "best_price": 235,
    "best_book": "espnbet",
-   "worst_price": 215,
+   "worst_price": 210,
    "n_books": 5,
    "fair_p": 0.2914,
    "mkt_p": 0.2985,
    "ev_best": -2.38,
-   "shop_gain": 0.019,
-   "hedge_price": -278,
-   "hedge_book": "ballybet",
-   "combined_hold": 0.034,
+   "shop_gain": 0.0241,
+   "hedge_price": -265,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0245,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2126,7 +2102,7 @@
     },
     {
      "book": "fanduel",
-     "price": 215,
+     "price": 210,
      "best": false,
      "bettable": true
     }
@@ -2140,35 +2116,35 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T02:15:00Z",
    "is_main": false,
-   "best_price": -1000,
+   "best_price": -950,
    "best_book": "fanduel",
    "worst_price": -2500,
    "n_books": 5,
    "fair_p": 0.8882,
-   "mkt_p": 0.9091,
-   "ev_best": -2.3,
-   "shop_gain": 0.0524,
+   "mkt_p": 0.9048,
+   "ev_best": -1.83,
+   "shop_gain": 0.0568,
    "hedge_price": 900,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0091,
+   "combined_hold": 0.0048,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -1000,
+     "price": -950,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -1200,
-     "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": -1350,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -1400,
      "best": false,
      "bettable": true
     },
@@ -2196,15 +2172,15 @@
    "is_main": false,
    "best_price": 900,
    "best_book": "espnbet",
-   "worst_price": 560,
+   "worst_price": 590,
    "n_books": 5,
    "fair_p": 0.1118,
    "mkt_p": 0.1,
    "ev_best": 11.8,
-   "shop_gain": 0.0515,
-   "hedge_price": -1000,
+   "shop_gain": 0.0449,
+   "hedge_price": -950,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0091,
+   "combined_hold": 0.0048,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -2228,13 +2204,13 @@
     },
     {
      "book": "williamhill_us",
-     "price": 700,
+     "price": 750,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 560,
+     "price": 590,
      "best": false,
      "bettable": true
     }
@@ -2292,12 +2268,12 @@
    "is_main": false,
    "best_price": 550,
    "best_book": "draftkings",
-   "worst_price": 520,
+   "worst_price": 480,
    "n_books": 3,
    "fair_p": 0.146,
    "mkt_p": 0.1538,
    "ev_best": -5.11,
-   "shop_gain": 0.0074,
+   "shop_gain": 0.0186,
    "hedge_price": -900,
    "hedge_book": "draftkings",
    "combined_hold": 0.0538,
@@ -2318,7 +2294,7 @@
     },
     {
      "book": "fanduel",
-     "price": 520,
+     "price": 480,
      "best": false,
      "bettable": true
     }
@@ -2334,15 +2310,15 @@
    "is_main": false,
    "best_price": -230,
    "best_book": "draftkings",
-   "worst_price": -265,
+   "worst_price": -260,
    "n_books": 5,
    "fair_p": 0.6756,
    "mkt_p": 0.697,
    "ev_best": -3.07,
-   "shop_gain": 0.0291,
-   "hedge_price": 200,
+   "shop_gain": 0.0253,
+   "hedge_price": 205,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0303,
+   "combined_hold": 0.0248,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2372,7 +2348,7 @@
     },
     {
      "book": "fanduel",
-     "price": -265,
+     "price": -260,
      "best": false,
      "bettable": true
     }
@@ -2386,30 +2362,30 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T02:45:00Z",
    "is_main": false,
-   "best_price": 200,
+   "best_price": 205,
    "best_book": "fanduel",
    "worst_price": 188,
    "n_books": 5,
    "fair_p": 0.3244,
-   "mkt_p": 0.3333,
-   "ev_best": -2.67,
-   "shop_gain": 0.0139,
+   "mkt_p": 0.3279,
+   "ev_best": -1.05,
+   "shop_gain": 0.0194,
    "hedge_price": -230,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0303,
+   "combined_hold": 0.0248,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 200,
+     "price": 205,
      "best": true,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": 200,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -2442,15 +2418,15 @@
    "is_main": false,
    "best_price": -110,
    "best_book": "draftkings",
-   "worst_price": -118,
+   "worst_price": -115,
    "n_books": 3,
    "fair_p": 0.5,
    "mkt_p": 0.5238,
    "ev_best": -4.55,
-   "shop_gain": 0.0175,
-   "hedge_price": -108,
+   "shop_gain": 0.0111,
+   "hedge_price": -104,
    "hedge_book": "fanduel",
-   "combined_hold": 0.043,
+   "combined_hold": 0.0336,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2461,14 +2437,14 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -115,
+     "book": "fanduel",
+     "price": -114,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -118,
+     "book": "espnbet",
+     "price": -115,
      "best": false,
      "bettable": true
     }
@@ -2482,23 +2458,23 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T03:00:00Z",
    "is_main": false,
-   "best_price": -108,
+   "best_price": -104,
    "best_book": "fanduel",
    "worst_price": -115,
    "n_books": 3,
    "fair_p": 0.5,
-   "mkt_p": 0.5192,
-   "ev_best": -3.7,
-   "shop_gain": 0.0157,
+   "mkt_p": 0.5098,
+   "ev_best": -1.92,
+   "shop_gain": 0.0251,
    "hedge_price": -110,
    "hedge_book": "draftkings",
-   "combined_hold": 0.043,
+   "combined_hold": 0.0336,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -108,
+     "price": -104,
      "best": true,
      "bettable": true
     },
@@ -2526,12 +2502,12 @@
    "is_main": false,
    "best_price": -238,
    "best_book": "draftkings",
-   "worst_price": -250,
+   "worst_price": -245,
    "n_books": 5,
-   "fair_p": 0.675,
+   "fair_p": 0.6756,
    "mkt_p": 0.7041,
-   "ev_best": -4.13,
-   "shop_gain": 0.0101,
+   "ev_best": -4.06,
+   "shop_gain": 0.006,
    "hedge_price": 200,
    "hedge_book": "williamhill_us",
    "combined_hold": 0.0375,
@@ -2564,7 +2540,7 @@
     },
     {
      "book": "fanduel",
-     "price": -250,
+     "price": -245,
      "best": false,
      "bettable": true
     }
@@ -2582,9 +2558,9 @@
    "best_book": "williamhill_us",
    "worst_price": 188,
    "n_books": 5,
-   "fair_p": 0.325,
+   "fair_p": 0.3244,
    "mkt_p": 0.3333,
-   "ev_best": -2.51,
+   "ev_best": -2.67,
    "shop_gain": 0.0139,
    "hedge_price": -238,
    "hedge_book": "draftkings",
@@ -2612,7 +2588,7 @@
     },
     {
      "book": "fanduel",
-     "price": 190,
+     "price": 194,
      "best": false,
      "bettable": true
     },
@@ -2634,12 +2610,12 @@
    "is_main": false,
    "best_price": -180,
    "best_book": "williamhill_us",
-   "worst_price": -194,
+   "worst_price": -188,
    "n_books": 5,
    "fair_p": 0.6164,
    "mkt_p": 0.6429,
    "ev_best": -4.11,
-   "shop_gain": 0.017,
+   "shop_gain": 0.0099,
    "hedge_price": 154,
    "hedge_book": "draftkings",
    "combined_hold": 0.0366,
@@ -2672,7 +2648,7 @@
     },
     {
      "book": "fanduel",
-     "price": -194,
+     "price": -188,
      "best": false,
      "bettable": true
     }
@@ -2707,13 +2683,13 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 150,
+     "book": "fanduel",
+     "price": 152,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "williamhill_us",
      "price": 150,
      "best": false,
      "bettable": true
@@ -2740,23 +2716,23 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T04:15:00Z",
    "is_main": true,
-   "best_price": -154,
+   "best_price": -148,
    "best_book": "fanduel",
    "worst_price": -165,
    "n_books": 5,
    "fair_p": 0.583,
-   "mkt_p": 0.6063,
-   "ev_best": -3.84,
-   "shop_gain": 0.0163,
+   "mkt_p": 0.5968,
+   "ev_best": -2.31,
+   "shop_gain": 0.0259,
    "hedge_price": 135,
    "hedge_book": "williamhill_us",
-   "combined_hold": 0.0318,
+   "combined_hold": 0.0223,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -154,
+     "price": -148,
      "best": true,
      "bettable": true
     },
@@ -2802,9 +2778,9 @@
    "mkt_p": 0.4255,
    "ev_best": -2.0,
    "shop_gain": 0.029,
-   "hedge_price": -154,
+   "hedge_price": -148,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0318,
+   "combined_hold": 0.0223,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -2848,23 +2824,23 @@
    "card_date": "2026-12-13",
    "commence": "2026-12-13T05:00:00Z",
    "is_main": true,
-   "best_price": -102,
+   "best_price": 102,
    "best_book": "fanduel",
    "worst_price": -125,
    "n_books": 3,
    "fair_p": 0.5147,
-   "mkt_p": 0.505,
-   "ev_best": 1.93,
-   "shop_gain": 0.0506,
+   "mkt_p": 0.495,
+   "ev_best": 3.97,
+   "shop_gain": 0.0605,
    "hedge_price": -105,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0171,
+   "combined_hold": 0.0072,
    "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -102,
+     "price": 102,
      "best": true,
      "bettable": true
     },
@@ -2892,15 +2868,15 @@
    "is_main": true,
    "best_price": -105,
    "best_book": "draftkings",
-   "worst_price": -126,
+   "worst_price": -120,
    "n_books": 3,
    "fair_p": 0.4853,
    "mkt_p": 0.5122,
    "ev_best": -5.25,
-   "shop_gain": 0.0453,
-   "hedge_price": -102,
+   "shop_gain": 0.0333,
+   "hedge_price": 102,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0171,
+   "combined_hold": 0.0072,
    "low_hold": true,
    "arb": false,
    "book_prices": [
@@ -2918,7 +2894,7 @@
     },
     {
      "book": "fanduel",
-     "price": -126,
+     "price": -120,
      "best": false,
      "bettable": true
     }
