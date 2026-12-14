@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated": "2026-12-13 08:44Z",
-  "n_rows": 18,
-  "n_fights": 9,
+  "generated": "2026-12-14 04:26Z",
+  "n_rows": 20,
+  "n_fights": 10,
   "n_cards": 5,
   "books": [
    "draftkings",
    "espnbet",
    "fanduel"
   ],
-  "credits_left": "90016",
+  "credits_left": "89836",
   "sports": [
    "Boxing"
   ],
@@ -108,35 +108,35 @@
    "card_date": "2026-12-19",
    "commence": "2026-12-19T22:00:00Z",
    "is_main": true,
-   "best_price": -190,
-   "best_book": "espnbet",
-   "worst_price": -250,
+   "best_price": -180,
+   "best_book": "fanduel",
+   "worst_price": -205,
    "n_books": 3,
-   "fair_p": 0.636,
-   "mkt_p": 0.6552,
-   "ev_best": -2.92,
-   "shop_gain": 0.0591,
-   "hedge_price": 190,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0,
-   "low_hold": true,
+   "fair_p": 0.6209,
+   "mkt_p": 0.6429,
+   "ev_best": -3.41,
+   "shop_gain": 0.0293,
+   "hedge_price": 160,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0275,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "fanduel",
+     "price": -180,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
      "price": -190,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": -205,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -250,
      "best": false,
      "bettable": true
     }
@@ -150,35 +150,107 @@
    "card_date": "2026-12-19",
    "commence": "2026-12-19T22:00:00Z",
    "is_main": true,
-   "best_price": 190,
-   "best_book": "fanduel",
-   "worst_price": 150,
+   "best_price": 160,
+   "best_book": "draftkings",
+   "worst_price": 140,
    "n_books": 3,
-   "fair_p": 0.364,
-   "mkt_p": 0.3448,
-   "ev_best": 5.55,
-   "shop_gain": 0.0552,
-   "hedge_price": -190,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0,
-   "low_hold": true,
+   "fair_p": 0.3791,
+   "mkt_p": 0.3846,
+   "ev_best": -1.44,
+   "shop_gain": 0.0321,
+   "hedge_price": -180,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0275,
+   "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 190,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 160,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 150,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 140,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Delante Johnson",
+   "opponent": "Julio Luna Avila",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
+   "card_date": "2026-12-20",
+   "commence": "2026-12-20T01:05:00Z",
+   "is_main": false,
+   "best_price": -1150,
+   "best_book": "fanduel",
+   "worst_price": -1400,
+   "n_books": 2,
+   "fair_p": 0.8649,
+   "mkt_p": 0.92,
+   "ev_best": -5.99,
+   "shop_gain": 0.0133,
+   "hedge_price": 650,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0533,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -1150,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -1400,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Julio Luna Avila",
+   "opponent": "Delante Johnson",
+   "card": "2026-12-20 - Charlie Edwards vs Theophilous Allotey",
+   "card_date": "2026-12-20",
+   "commence": "2026-12-20T01:05:00Z",
+   "is_main": false,
+   "best_price": 650,
+   "best_book": "espnbet",
+   "worst_price": 540,
+   "n_books": 2,
+   "fair_p": 0.1351,
+   "mkt_p": 0.1333,
+   "ev_best": 1.32,
+   "shop_gain": 0.0229,
+   "hedge_price": -1150,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0533,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 650,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 540,
      "best": false,
      "bettable": true
     }
