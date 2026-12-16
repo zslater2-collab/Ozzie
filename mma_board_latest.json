@@ -1,21 +1,515 @@
 {
  "meta": {
-  "generated": "2026-12-16 09:14Z",
-  "n_rows": 32,
-  "n_fights": 16,
+  "generated": "2026-12-16 21:48Z",
+  "n_rows": 46,
+  "n_fights": 23,
   "n_cards": 7,
   "books": [
+   "betmgm",
    "draftkings",
    "espnbet",
    "fanduel"
   ],
-  "credits_left": "88127",
+  "credits_left": "87855",
   "sports": [
-   "Boxing"
+   "Boxing",
+   "MMA"
   ],
   "note": "moneyline line-shopping board; no fight model and no claimed edge. ev_best = best book's price vs the books' own no-vig consensus, i.e. the SHOPPING gain, not an independent edge."
  },
  "rows": [
+  {
+   "sport": "MMA",
+   "fighter": "Abdoul Abdouraguimov",
+   "opponent": "Andreeas Binder",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": true,
+   "best_price": -400,
+   "best_book": "betmgm",
+   "worst_price": -430,
+   "n_books": 2,
+   "fair_p": 0.7654,
+   "mkt_p": 0.8,
+   "ev_best": -4.33,
+   "shop_gain": 0.0113,
+   "hedge_price": 310,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0439,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -400,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -430,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Bryce Meredith",
+   "opponent": "Dean Garnett",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -250,
+   "best_book": "betmgm",
+   "worst_price": -265,
+   "n_books": 2,
+   "fair_p": 0.6836,
+   "mkt_p": 0.7143,
+   "ev_best": -4.3,
+   "shop_gain": 0.0117,
+   "hedge_price": 200,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0476,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -250,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -265,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Fabian Edwards",
+   "opponent": "Ilian Bouafia",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -245,
+   "best_book": "fanduel",
+   "worst_price": -250,
+   "n_books": 2,
+   "fair_p": 0.6759,
+   "mkt_p": 0.7101,
+   "ev_best": -4.82,
+   "shop_gain": 0.0041,
+   "hedge_price": 200,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0435,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -245,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": -250,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Boris Mbarga Atangana",
+   "opponent": "Bryan Battle",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -250,
+   "best_book": "fanduel",
+   "worst_price": -250,
+   "n_books": 1,
+   "fair_p": 0.6744,
+   "mkt_p": 0.7143,
+   "ev_best": -5.58,
+   "shop_gain": 0.0,
+   "hedge_price": 190,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0591,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": -250,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Oualy Tandia",
+   "opponent": "Alex Lohore",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -225,
+   "best_book": "betmgm",
+   "worst_price": -250,
+   "n_books": 2,
+   "fair_p": 0.669,
+   "mkt_p": 0.6923,
+   "ev_best": -3.36,
+   "shop_gain": 0.022,
+   "hedge_price": 190,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0371,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -225,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -250,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Lorenzo Parente",
+   "opponent": "Stiven Shehu",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -185,
+   "best_book": "betmgm",
+   "worst_price": -188,
+   "n_books": 2,
+   "fair_p": 0.6175,
+   "mkt_p": 0.6491,
+   "ev_best": -4.87,
+   "shop_gain": 0.0037,
+   "hedge_price": 150,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0491,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -185,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -188,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Gocha Shainidze",
+   "opponent": "Ciaran Clarke",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": -165,
+   "best_book": "betmgm",
+   "worst_price": -170,
+   "n_books": 2,
+   "fair_p": 0.5938,
+   "mkt_p": 0.6226,
+   "ev_best": -4.63,
+   "shop_gain": 0.007,
+   "hedge_price": 135,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0482,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -165,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -170,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Ciaran Clarke",
+   "opponent": "Gocha Shainidze",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 135,
+   "best_book": "betmgm",
+   "worst_price": 132,
+   "n_books": 2,
+   "fair_p": 0.4062,
+   "mkt_p": 0.4255,
+   "ev_best": -4.55,
+   "shop_gain": 0.0055,
+   "hedge_price": -165,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0482,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 135,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 132,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Stiven Shehu",
+   "opponent": "Lorenzo Parente",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 150,
+   "best_book": "betmgm",
+   "worst_price": 146,
+   "n_books": 2,
+   "fair_p": 0.3825,
+   "mkt_p": 0.4,
+   "ev_best": -4.37,
+   "shop_gain": 0.0065,
+   "hedge_price": -185,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0491,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 150,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 146,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Alex Lohore",
+   "opponent": "Oualy Tandia",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 190,
+   "best_book": "fanduel",
+   "worst_price": 185,
+   "n_books": 2,
+   "fair_p": 0.331,
+   "mkt_p": 0.3448,
+   "ev_best": -4.02,
+   "shop_gain": 0.006,
+   "hedge_price": -225,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0371,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 190,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 185,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Bryan Battle",
+   "opponent": "Boris Mbarga Atangana",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 190,
+   "best_book": "fanduel",
+   "worst_price": 190,
+   "n_books": 1,
+   "fair_p": 0.3256,
+   "mkt_p": 0.3448,
+   "ev_best": -5.58,
+   "shop_gain": 0.0,
+   "hedge_price": -250,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0591,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 190,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Ilian Bouafia",
+   "opponent": "Fabian Edwards",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 200,
+   "best_book": "betmgm",
+   "worst_price": 186,
+   "n_books": 2,
+   "fair_p": 0.3241,
+   "mkt_p": 0.3333,
+   "ev_best": -2.78,
+   "shop_gain": 0.0163,
+   "hedge_price": -245,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0435,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 186,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Dean Garnett",
+   "opponent": "Bryce Meredith",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": false,
+   "best_price": 200,
+   "best_book": "fanduel",
+   "worst_price": 200,
+   "n_books": 2,
+   "fair_p": 0.3164,
+   "mkt_p": 0.3333,
+   "ev_best": -5.07,
+   "shop_gain": 0.0,
+   "hedge_price": -250,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0476,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 200,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Andreeas Binder",
+   "opponent": "Abdoul Abdouraguimov",
+   "card": "2026-12-19 - Andreeas Binder vs Abdoul Abdouraguimov",
+   "card_date": "2026-12-19",
+   "commence": "2026-12-19T15:00:00Z",
+   "is_main": true,
+   "best_price": 310,
+   "best_book": "betmgm",
+   "worst_price": 300,
+   "n_books": 2,
+   "fair_p": 0.2346,
+   "mkt_p": 0.2439,
+   "ev_best": -3.81,
+   "shop_gain": 0.0061,
+   "hedge_price": -400,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0439,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 310,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 300,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
   {
    "sport": "Boxing",
    "fighter": "Steven Cairns",
@@ -27,10 +521,10 @@
    "best_price": -1200,
    "best_book": "draftkings",
    "worst_price": -2000,
-   "n_books": 2,
-   "fair_p": 0.8819,
+   "n_books": 3,
+   "fair_p": 0.8753,
    "mkt_p": 0.9231,
-   "ev_best": -4.46,
+   "ev_best": -5.18,
    "shop_gain": 0.0293,
    "hedge_price": 750,
    "hedge_book": "espnbet",
@@ -42,6 +536,12 @@
      "book": "draftkings",
      "price": -1200,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -1450,
+     "best": false,
      "bettable": true
     },
     {
@@ -63,10 +563,10 @@
    "best_price": 750,
    "best_book": "espnbet",
    "worst_price": 650,
-   "n_books": 2,
-   "fair_p": 0.1181,
+   "n_books": 3,
+   "fair_p": 0.1247,
    "mkt_p": 0.1176,
-   "ev_best": 0.37,
+   "ev_best": 6.04,
    "shop_gain": 0.0157,
    "hedge_price": -1200,
    "hedge_book": "draftkings",
@@ -85,6 +585,12 @@
      "price": 650,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 650,
+     "best": false,
+     "bettable": true
     }
    ]
   },
@@ -98,12 +604,12 @@
    "is_main": false,
    "best_price": -1000,
    "best_book": "draftkings",
-   "worst_price": -1000,
-   "n_books": 2,
-   "fair_p": 0.8597,
+   "worst_price": -1300,
+   "n_books": 3,
+   "fair_p": 0.8633,
    "mkt_p": 0.9091,
-   "ev_best": -5.43,
-   "shop_gain": 0.0,
+   "ev_best": -5.04,
+   "shop_gain": 0.0195,
    "hedge_price": 600,
    "hedge_book": "draftkings",
    "combined_hold": 0.0519,
@@ -121,6 +627,12 @@
      "price": -1000,
      "best": true,
      "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -1300,
+     "best": false,
+     "bettable": true
     }
    ]
   },
@@ -135,10 +647,10 @@
    "best_price": 600,
    "best_book": "draftkings",
    "worst_price": 550,
-   "n_books": 2,
-   "fair_p": 0.1403,
+   "n_books": 3,
+   "fair_p": 0.1367,
    "mkt_p": 0.1429,
-   "ev_best": -1.81,
+   "ev_best": -4.3,
    "shop_gain": 0.011,
    "hedge_price": -1000,
    "hedge_book": "draftkings",
@@ -150,6 +662,12 @@
      "book": "draftkings",
      "price": 600,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 580,
+     "best": false,
      "bettable": true
     },
     {
@@ -252,36 +770,36 @@
    "card_date": "2026-12-19",
    "commence": "2026-12-19T22:00:00Z",
    "is_main": true,
-   "best_price": -186,
+   "best_price": -190,
    "best_book": "fanduel",
-   "worst_price": -195,
+   "worst_price": -190,
    "n_books": 3,
    "fair_p": 0.6209,
-   "mkt_p": 0.6503,
-   "ev_best": -4.53,
-   "shop_gain": 0.0107,
+   "mkt_p": 0.6552,
+   "ev_best": -5.23,
+   "shop_gain": 0.0,
    "hedge_price": 150,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0503,
+   "combined_hold": 0.0552,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -186,
+     "price": -190,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -190,
      "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -190,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -195,
-     "best": false,
+     "best": true,
      "bettable": true
     }
    ]
@@ -296,15 +814,15 @@
    "is_main": true,
    "best_price": 150,
    "best_book": "draftkings",
-   "worst_price": 144,
+   "worst_price": 146,
    "n_books": 3,
    "fair_p": 0.3791,
    "mkt_p": 0.4,
    "ev_best": -5.23,
-   "shop_gain": 0.0098,
-   "hedge_price": -186,
+   "shop_gain": 0.0065,
+   "hedge_price": -190,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0503,
+   "combined_hold": 0.0552,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -322,7 +840,7 @@
     },
     {
      "book": "fanduel",
-     "price": 144,
+     "price": 146,
      "best": false,
      "bettable": true
     }
@@ -336,23 +854,23 @@
    "card_date": "2026-12-20",
    "commence": "2026-12-20T01:05:00Z",
    "is_main": false,
-   "best_price": -1150,
+   "best_price": -1450,
    "best_book": "fanduel",
    "worst_price": -2000,
    "n_books": 3,
    "fair_p": 0.8828,
-   "mkt_p": 0.92,
-   "ev_best": -4.05,
-   "shop_gain": 0.0324,
+   "mkt_p": 0.9355,
+   "ev_best": -5.64,
+   "shop_gain": 0.0169,
    "hedge_price": 900,
    "hedge_book": "draftkings",
-   "combined_hold": 0.02,
+   "combined_hold": 0.0355,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -1150,
+     "price": -1450,
      "best": true,
      "bettable": true
     },
@@ -380,15 +898,15 @@
    "is_main": false,
    "best_price": 900,
    "best_book": "draftkings",
-   "worst_price": 540,
+   "worst_price": 660,
    "n_books": 3,
    "fair_p": 0.1172,
    "mkt_p": 0.1,
    "ev_best": 17.24,
-   "shop_gain": 0.0562,
-   "hedge_price": -1150,
+   "shop_gain": 0.0316,
+   "hedge_price": -1450,
    "hedge_book": "fanduel",
-   "combined_hold": 0.02,
+   "combined_hold": 0.0355,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -406,7 +924,7 @@
     },
     {
      "book": "fanduel",
-     "price": 540,
+     "price": 660,
      "best": false,
      "bettable": true
     }
@@ -422,15 +940,15 @@
    "is_main": false,
    "best_price": -900,
    "best_book": "draftkings",
-   "worst_price": -950,
+   "worst_price": -1100,
    "n_books": 3,
    "fair_p": 0.854,
    "mkt_p": 0.9,
    "ev_best": -5.11,
-   "shop_gain": 0.0048,
-   "hedge_price": 550,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0538,
+   "shop_gain": 0.0167,
+   "hedge_price": 620,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0389,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -448,7 +966,7 @@
     },
     {
      "book": "fanduel",
-     "price": -950,
+     "price": -1100,
      "best": false,
      "bettable": true
     }
@@ -462,35 +980,35 @@
    "card_date": "2026-12-20",
    "commence": "2026-12-20T03:00:00Z",
    "is_main": false,
-   "best_price": 550,
-   "best_book": "draftkings",
-   "worst_price": 530,
+   "best_price": 620,
+   "best_book": "fanduel",
+   "worst_price": 550,
    "n_books": 3,
    "fair_p": 0.146,
-   "mkt_p": 0.1538,
-   "ev_best": -5.11,
-   "shop_gain": 0.0049,
+   "mkt_p": 0.1389,
+   "ev_best": 5.11,
+   "shop_gain": 0.015,
    "hedge_price": -900,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0538,
+   "combined_hold": 0.0389,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
+     "book": "fanduel",
+     "price": 620,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 550,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 550,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 530,
      "best": false,
      "bettable": true
     }
@@ -618,23 +1136,23 @@
    "card_date": "2026-12-20",
    "commence": "2026-12-20T15:00:00Z",
    "is_main": true,
-   "best_price": -320,
+   "best_price": -350,
    "best_book": "fanduel",
-   "worst_price": -320,
+   "worst_price": -350,
    "n_books": 1,
-   "fair_p": 0.7123,
-   "mkt_p": 0.7619,
-   "ev_best": -6.51,
+   "fair_p": 0.7285,
+   "mkt_p": 0.7778,
+   "ev_best": -6.33,
    "shop_gain": 0.0,
-   "hedge_price": 225,
+   "hedge_price": 245,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0696,
+   "combined_hold": 0.0676,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": -320,
+     "price": -350,
      "best": true,
      "bettable": true
     }
@@ -648,23 +1166,23 @@
    "card_date": "2026-12-20",
    "commence": "2026-12-20T15:00:00Z",
    "is_main": true,
-   "best_price": 225,
+   "best_price": 245,
    "best_book": "fanduel",
-   "worst_price": 225,
+   "worst_price": 245,
    "n_books": 1,
-   "fair_p": 0.2877,
-   "mkt_p": 0.3077,
-   "ev_best": -6.51,
+   "fair_p": 0.2715,
+   "mkt_p": 0.2899,
+   "ev_best": -6.33,
    "shop_gain": 0.0,
-   "hedge_price": -320,
+   "hedge_price": -350,
    "hedge_book": "fanduel",
-   "combined_hold": 0.0696,
+   "combined_hold": 0.0676,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "fanduel",
-     "price": 225,
+     "price": 245,
      "best": true,
      "bettable": true
     }
@@ -998,15 +1516,15 @@
    "is_main": false,
    "best_price": -5000,
    "best_book": "draftkings",
-   "worst_price": -8000,
-   "n_books": 2,
-   "fair_p": 0.9379,
+   "worst_price": -5000,
+   "n_books": 1,
+   "fair_p": 0.9321,
    "mkt_p": 0.9804,
-   "ev_best": -4.33,
-   "shop_gain": 0.0073,
-   "hedge_price": 1600,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0392,
+   "ev_best": -4.93,
+   "shop_gain": 0.0,
+   "hedge_price": 1300,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0518,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -1014,12 +1532,6 @@
      "book": "draftkings",
      "price": -5000,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -8000,
-     "best": false,
      "bettable": true
     }
    ]
@@ -1188,30 +1700,24 @@
    "card_date": "2026-12-24",
    "commence": "2026-12-24T22:00:00Z",
    "is_main": false,
-   "best_price": 1600,
-   "best_book": "fanduel",
+   "best_price": 1300,
+   "best_book": "draftkings",
    "worst_price": 1300,
-   "n_books": 2,
-   "fair_p": 0.0621,
-   "mkt_p": 0.0588,
-   "ev_best": 5.5,
-   "shop_gain": 0.0126,
+   "n_books": 1,
+   "fair_p": 0.0679,
+   "mkt_p": 0.0714,
+   "ev_best": -4.93,
+   "shop_gain": 0.0,
    "hedge_price": -5000,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0392,
+   "combined_hold": 0.0518,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 1600,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 1300,
-     "best": false,
+     "best": true,
      "bettable": true
     }
    ]
