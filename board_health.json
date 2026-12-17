@@ -1,29 +1,29 @@
 {
- "checked_at": "2026-12-17 13:49Z",
- "n_stale": 0,
+ "checked_at": "2026-12-17 19:23Z",
+ "n_stale": 1,
  "boards": [
   {
    "name": "MLB HR",
    "file": "hr_board_latest.json",
    "workflow": "hr_board.yml",
    "max_age_h": 10,
-   "age_h": 12.64,
+   "age_h": 18.21,
    "source": "generated_at",
    "rows": 0,
    "stamp": "2026-12-17 01:11Z",
    "status": "idle",
    "note": "no upcoming events -- offseason/empty slate, not an outage",
-   "consecutive_stale": 1
+   "consecutive_stale": 2
   },
   {
    "name": "NFL TD",
    "file": "td_board_latest.json",
    "workflow": "td_board.yml",
    "max_age_h": 22,
-   "age_h": 18.84,
+   "age_h": 4.22,
    "source": "meta.generated",
-   "rows": 524,
-   "stamp": "2026-12-16 18:59Z",
+   "rows": 558,
+   "stamp": "2026-12-17 15:10Z",
    "status": "ok",
    "consecutive_stale": 0
   },
@@ -32,22 +32,22 @@
    "file": "nhl_board_latest.json",
    "workflow": "nhl_board.yml",
    "max_age_h": 16,
-   "age_h": 10.49,
+   "age_h": 16.06,
    "source": "meta.generated",
    "rows": 284,
    "stamp": "2026-12-17 03:20Z",
-   "status": "ok",
-   "consecutive_stale": 0
+   "status": "stale",
+   "consecutive_stale": 1
   },
   {
    "name": "Combat",
    "file": "mma_board_latest.json",
    "workflow": "mma_board.yml",
    "max_age_h": 16,
-   "age_h": 12.38,
+   "age_h": 0.91,
    "source": "meta.generated",
-   "rows": 46,
-   "stamp": "2026-12-17 01:27Z",
+   "rows": 52,
+   "stamp": "2026-12-17 18:29Z",
    "status": "ok",
    "consecutive_stale": 0
   }
