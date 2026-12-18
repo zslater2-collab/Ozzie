@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18 13:25Z",
+ "checked_at": "2026-12-18 19:18Z",
  "n_stale": 1,
  "boards": [
   {
@@ -7,23 +7,23 @@
    "file": "hr_board_latest.json",
    "workflow": "hr_board.yml",
    "max_age_h": 10,
-   "age_h": 10.86,
+   "age_h": 16.74,
    "source": "generated_at",
    "rows": 0,
    "stamp": "2026-12-18 02:34Z",
    "status": "idle",
    "note": "no upcoming events -- offseason/empty slate, not an outage",
-   "consecutive_stale": 1
+   "consecutive_stale": 2
   },
   {
    "name": "NFL TD",
    "file": "td_board_latest.json",
    "workflow": "td_board.yml",
    "max_age_h": 22,
-   "age_h": 10.99,
+   "age_h": 4.23,
    "source": "meta.generated",
    "rows": 524,
-   "stamp": "2026-12-18 02:26Z",
+   "stamp": "2026-12-18 15:05Z",
    "status": "ok",
    "consecutive_stale": 0
   },
@@ -32,12 +32,12 @@
    "file": "nhl_board_latest.json",
    "workflow": "nhl_board.yml",
    "max_age_h": 16,
-   "age_h": 34.09,
+   "age_h": 39.98,
    "source": "meta.generated",
    "rows": 284,
    "stamp": "2026-12-17 03:20Z",
    "status": "stale",
-   "consecutive_stale": 4,
+   "consecutive_stale": 5,
    "escalate": true
   },
   {
@@ -45,10 +45,10 @@
    "file": "mma_board_latest.json",
    "workflow": "mma_board.yml",
    "max_age_h": 16,
-   "age_h": 13.72,
+   "age_h": 1.14,
    "source": "meta.generated",
-   "rows": 52,
-   "stamp": "2026-12-17 23:42Z",
+   "rows": 56,
+   "stamp": "2026-12-18 18:10Z",
    "status": "ok",
    "consecutive_stale": 0
   }
