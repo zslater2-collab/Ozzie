@@ -19,6 +19,7 @@ REPO   = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOARD  = os.path.join(REPO, "td_board_latest.json")
 LOG    = os.path.join(REPO, "nfl_watchlist_log.csv")
 PERF   = os.path.join(REPO, "td_watchlist_perf.json")   # graded record incl. the validated focus slice
+QUOTES = os.path.join(REPO, "nfl_recv_quotes.csv")      # raw per-book receptions quotes (see log_recv_quotes)
 # The validated slice = established-role WR/TE anytime-TD longshots priced <= ~7% implied (~+1400),
 # H1-only, forward-track. focus_slice(row) tags exactly that so it can be graded on its own instead
 # of pooled with RB/QB longshots and +40000 deep-tail noise (which swamps the ROI either way).
@@ -341,28 +342,65 @@ def pull_recv(events):
                 if mk["key"]!="player_receptions": continue
                 for o in mk["outcomes"]:
                     rows.append({"book":bk["key"],"player":o.get("description"),"side":o.get("name"),
-                                 "line":o.get("point"),"price":o.get("price")})
+                                 "line":o.get("point"),"price":o.get("price"),
+                                 "commence":e.get("commence_time"),
+                                 "game":f'{e.get("away_team")} @ {e.get("home_team")}'})
         time.sleep(0.25)
     return pl.DataFrame(rows) if rows else pl.DataFrame()
 
 def read_log(): return pl.read_csv(LOG) if os.path.exists(LOG) else None
 
+def _snap_index(seasons):
+    """(season, week, nkey) for every player who took an offensive snap -- the difference between
+    'did not produce' and 'did not play'. nflverse player_stats only carries players who recorded
+    a stat, so a WR who dressed, ran routes and was never targeted has NO row there. Grading used
+    to skip those rows forever, which quietly deleted losses from the ATD log (114 of 300 wk4-9
+    rows in 2026) and inflated every longshot hit rate. Snap counts let us tell the two apart."""
+    try:
+        sn=nfl.load_snap_counts(seasons).with_columns(pl.col("week").cast(pl.Int64),
+             pl.col("player").map_elements(norm,return_dtype=pl.Utf8).alias("nkey"))
+        sn=sn.filter(pl.col("offense_snaps").fill_null(0)>0)
+        return set((r["season"],r["week"],r["nkey"])
+                   for r in sn.select(["season","week","nkey"]).unique().iter_rows(named=True))
+    except Exception as ex:
+        print(f"[grade] snap counts unavailable ({ex}) -- falling back to skip-on-missing")
+        return None
+
+# Weeks whose logged PRICES are known bad and must never reach the performance numbers. The
+# 2026-09-20 run quoted established starters at deep-longshot prices (Jalen Hurts +2500, Bijan
+# Robinson +4000, Tee Higgins +3500; implied as low as 0.5%), the <7% flag then selected those
+# players, and they scored at starter rates -- the cohort graded 23% hit at 3.2% implied, +1013%
+# ROI. Root cause never identified; every run from wk4 on quotes sanely (median +2200, max +6000)
+# and price_sanity() below now rejects the pattern at log time. The cohort stays in the CSV as a
+# record, excluded from the grade.
+CONTAMINATED = {(2026, 3)}
+
 def tracker_grade():
     log=read_log()
     if log is None: return
-    if not log.filter(pl.col("won").is_null()).height: print("[grade] nothing ungraded"); return
-    ps=nfl.load_player_stats(log["season"].unique().to_list()).with_columns(pl.col("week").cast(pl.Int64),
+    if "void" not in log.columns:
+        log=log.with_columns(pl.lit(False).alias("void"))
+    seasons=log["season"].unique().to_list()
+    ps=nfl.load_player_stats(seasons).with_columns(pl.col("week").cast(pl.Int64),
         pl.col("player_display_name").map_elements(norm,return_dtype=pl.Utf8).alias("nkey"),
         (pl.col("rushing_tds").fill_null(0)+pl.col("receiving_tds").fill_null(0)).alias("td"),
         pl.col("receptions").fill_null(0).alias("rec"))
+    played=_snap_index(seasons)
     done=set((r["season"],r["week"]) for r in ps.select(["season","week"]).unique().iter_rows(named=True))
-    rows=log.to_dicts(); n=0
+    rows=log.to_dicts(); n=v=0
     for r in rows:
-        if r["won"] is not None or (r["season"],r["week"]) not in done: continue
-        st=ps.filter((pl.col("season")==r["season"])&(pl.col("week")==r["week"])&(pl.col("nkey")==norm(r["player"])))
-        if not st.height: continue
-        s=st.row(0,named=True)
-        won=(1 if s["td"]>=1 else 0) if r["market"]=="ATD_longshot" else (1 if s["rec"]<r["line"] else 0)
+        if r["won"] is not None or r.get("void") or (r["season"],r["week"]) not in done: continue
+        key=(r["season"],r["week"],norm(r["player"]))
+        st=ps.filter((pl.col("season")==r["season"])&(pl.col("week")==r["week"])&(pl.col("nkey")==key[2]))
+        if st.height:
+            s=st.row(0,named=True); td,rec=s["td"],s["rec"]
+        elif played is not None and key in played:
+            td,rec=0,0          # dressed, played offensive snaps, recorded nothing: a real result
+        elif played is not None:
+            r["void"]=True; v+=1; continue   # inactive / DNP -> the book voids the bet, so do we
+        else:
+            continue            # snap data unavailable; leave it for the next run
+        won=(1 if td>=1 else 0) if r["market"]=="ATD_longshot" else (1 if rec<r["line"] else 0)
         r["won"]=won; r["profit"]=win_prof(int(r["price"])) if won else -1.0; n+=1
     out=pl.DataFrame(rows)
     # older logs predate the focus_slice column -> derive it so the grade is always available
@@ -371,10 +409,15 @@ def tracker_grade():
             lambda s: is_focus(s["market"],s["position"],s["thin"],s["mkt_p"]),
             return_dtype=pl.Boolean).alias("focus_slice"))
     out.write_csv(LOG)
-    print(f"[grade] settled +{n}")
+    print(f"[grade] settled +{n}, voided +{v} (inactive)")
     graded=out.filter(pl.col("won").is_not_null())
-    perf={"updated":dt.date.today().isoformat(),"note":"H1-only forward track; focus_slice = validated pattern",
-          "markets":{},"focus_slice":{},"focus_by_price_band":{}}
+    for sea,wkno in CONTAMINATED:
+        graded=graded.filter(~((pl.col("season")==sea)&(pl.col("week")==wkno)))
+    perf={"updated":dt.date.today().isoformat(),
+          "note":"played-but-no-stat graded as a result; inactive voided; "
+                 f"excluded weeks {sorted(CONTAMINATED)} (bad logged prices)",
+          "excluded_weeks":sorted(list(w) for w in CONTAMINATED),
+          "markets":{},"focus_slice":{},"focus_by_price_band":{},"recv_by_line":{}}
     for r in graded.group_by("market").agg(pl.len().alias("n"),pl.col("won").mean().alias("hit"),
             pl.col("profit").mean().alias("roi")).iter_rows(named=True):
         perf["markets"][r["market"]]={"n":r["n"],"hit":round(r["hit"],4),"roi":round(r["roi"],4)}
@@ -395,13 +438,68 @@ def tracker_grade():
             perf["focus_by_price_band"][r["band"]]={"n":r["n"],"hit":round(r["hit"],4),"roi":round(r["roi"],4)}
             print(f"        {r['band']:<16} n={r['n']:<3} hit={r['hit']:.1%} ROI={r['roi']:+.1%}")
     else:
-        print("   >> FOCUS SLICE: nothing settled yet (Week 3 is the first cohort)")
+        print("   >> FOCUS SLICE: nothing settled yet")
+    # receptions unders split by LINE: the >=4.5 band is the one that replicated across 2024 H1/H2,
+    # 2025 H1/H2 and 2026 live (+5.9pp vs implied, ROI +12.5%, bootstrap 95% CI +6.0%..+19.2%).
+    # The <=3.5 lines are efficient, so pooling them dilutes the only live lean we have.
+    rv=graded.filter(pl.col("market")=="RECV_under_combo")
+    if rv.height:
+        rb=rv.with_columns(pl.when(pl.col("line")>=4.5).then(pl.lit("line >=4.5"))
+                             .otherwise(pl.lit("line <=3.5")).alias("band"))
+        for r in rb.group_by("band").agg(pl.len().alias("n"),pl.col("won").mean().alias("hit"),
+                pl.col("mkt_p").mean().alias("impl"),pl.col("profit").mean().alias("roi")).iter_rows(named=True):
+            perf["recv_by_line"][r["band"]]={"n":r["n"],"hit":round(r["hit"],4),
+                                             "impl":round(r["impl"],4),"roi":round(r["roi"],4)}
+            print(f"   RECV {r['band']:<12} n={r['n']:<4} hit={r['hit']:.1%} impl={r['impl']:.1%} ROI={r['roi']:+.1%}")
     json.dump(perf, open(PERF,"w"), indent=2)
+
+SANITY_MIN_SNAP, SANITY_MAX_RATIO = 0.50, 3.5
+def price_sanity(player, snap_share, model_p, mkt_p, price):
+    """Reject the 2026-wk3 failure mode: an established starter quoted at longshot odds.
+    That run priced Jalen Hurts +2500 and Bijan Robinson +4000; the <7% flag selected them and
+    they scored at starter rates, booking a fake +1013% ROI for the cohort.
+
+    The tell is NOT the price alone -- a real +2200 longshot and a corrupt Bijan quote sit in the
+    same band. It is the CONJUNCTION of a starter's snap share with a model/market ratio that only
+    a bad quote produces. The model legitimately over-rates bench players (Charlie Jones, 7% snaps,
+    ratio 9x is a known over-concentration, not a bad price), so the snap gate is what keeps those
+    bets alive. On the logged season this pair catches 45% of wk3 at 1 false positive in 439 wk4+
+    rows -- it does not catch every corrupt row, it catches the signature at near-zero cost.
+    Returns None if the row is fine, else the reason to print and skip."""
+    if None in (snap_share, model_p, mkt_p) or mkt_p <= 0: return None
+    if snap_share >= SANITY_MIN_SNAP and model_p/mkt_p >= SANITY_MAX_RATIO:
+        return (f"{player}: snap_share {snap_share:.0%} but priced {price:+d} ({mkt_p:.1%}) "
+                f"vs model {model_p:.0%} -- {model_p/mkt_p:.1f}x, reads as a bad quote")
+    return None
+
+def log_recv_quotes(od, wk):
+    """Append every raw per-book receptions quote. WHY: the cron has only ever stored the
+    consensus median and the single best price, which makes cross-book DISPERSION impossible to
+    reconstruct after the fact. On 2024+2025 history, tight consensus (bottom half of hi-lo spread
+    within a line) on >=4.5 unders ran +5.9pp vs implied / +12.5% ROI while the wide half was flat
+    (-1.3pp) -- but the 2026 forward test can only be run on a one-sided proxy without this file,
+    so the filter is unconfirmed live. These rows are what settle it. Append-only, deduped on
+    (season, week, player, line, side, book, pulled_at)."""
+    if od is None or not od.height: return
+    stamp=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    q=od.select(["player","side","line","price","book","commence","game"]).with_columns(
+        pl.lit(SEASON).alias("season"), pl.lit(wk).alias("week"), pl.lit(stamp).alias("pulled_at"))
+    cols=["season","week","player","side","line","price","book","game","commence","pulled_at"]
+    q=q.select(cols)
+    if os.path.exists(QUOTES):
+        old=pl.read_csv(QUOTES)
+        q=pl.concat([old,q.cast(old.schema,strict=False)],how="diagonal_relaxed").unique(
+            subset=["season","week","player","line","side","book","pulled_at"],keep="first")
+    q.write_csv(QUOTES)
+    print(f"[quotes] wk{wk}: receptions quote log now {q.height} rows -> {os.path.basename(QUOTES)}")
 
 def tracker_log(board, events, wk):
     picks=[]
     for r in board.filter(pl.col("flag")=="H1-longshot-watch").iter_rows(named=True):
         if r["best_price"] is None: continue
+        bad=price_sanity(r["player"], r.get("snap_share"), r.get("model_p_cal"),
+                         r["mkt_p_consensus"], int(r["best_price"]))
+        if bad: print(f"[log] SKIP bad quote -- {bad}"); continue
         # log position + role signal (snap_share / thin) so the flagged longshots can be filtered to
         # the VALIDATED slice -- established-role WR/TE -- instead of grading all longshots pooled.
         picks.append({"season":SEASON,"week":wk,"market":"ATD_longshot","side":"Yes","player":r["player"],
@@ -411,6 +509,7 @@ def tracker_log(board, events, wk):
                       "line":0.5,"price":r["best_price"],"book":r["best_book"],
                       "model_p":r["model_p_cal"],"mkt_p":r["mkt_p_consensus"]})
     od=pull_recv(events)
+    log_recv_quotes(od, wk)
     if od.height:
         od=od.with_columns(pl.col("player").map_elements(norm,return_dtype=pl.Utf8).alias("nkey"),
                            pl.col("price").map_elements(a2p,return_dtype=pl.Float64).alias("imp_p"))
