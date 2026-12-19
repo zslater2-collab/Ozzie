@@ -318,6 +318,10 @@ def _apiweb(path, tries=4):
             r = requests.get("https://api-web.nhle.com/v1/" + path, timeout=30)
             if r.status_code == 200:
                 return r.json()
+            if r.status_code == 429:
+                time.sleep(max(delay, 30))      # global throttle -- see nhl_points_track._apiweb
+                delay = min(delay * 2, 120)
+                continue
         except Exception as e:
             print("  ! apiweb %s: %s" % (path, str(e)[:60]))
         time.sleep(delay)

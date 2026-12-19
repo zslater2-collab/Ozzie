@@ -176,7 +176,7 @@ def capture(log):
 GRADE_WINDOW_D = 14          # see grade(): bounds the re-pulled range, voids age out naturally
 
 
-def _apiweb(path, tries=4):
+def _apiweb(path, tries=6):
     """GET api-web JSON or None, with backoff (it 429s when a board run overlaps a top-up)."""
     delay = 2.0
     for _ in range(tries):
@@ -184,10 +184,19 @@ def _apiweb(path, tries=4):
             r = requests.get("https://api-web.nhle.com/v1/" + path, timeout=45)
             if r.status_code == 200:
                 return r.json()
+            if r.status_code == 429:
+                # A GLOBAL throttle, so a short retry just deepens it. Grading bursts ~130
+                # requests in a run and four games came back "no play-by-play" on the first live
+                # run purely from this -- they all have full play-by-play on a calm retry. Those
+                # rows would then age out of the grading window and be silently abandoned as
+                # voids, which is exactly the kind of quiet loss this file was just fixed for.
+                time.sleep(max(delay, 30))
+                delay = min(delay * 2, 120)
+                continue
         except Exception as e:
             print("[pts]   ! apiweb %s: %s" % (path, str(e)[:60]))
         time.sleep(delay)
-        delay = min(delay * 2, 20)
+        delay = min(delay * 2, 30)
     return None
 
 
