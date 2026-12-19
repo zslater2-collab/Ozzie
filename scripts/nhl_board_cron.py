@@ -362,8 +362,12 @@ def context_layer(prev_season):
         for g in js.get("goalies", []):
             nm = "%s %s" % ((g.get("firstName") or {}).get("default", ""),
                             (g.get("lastName") or {}).get("default", ""))
-            if (g.get("gamesPlayed") or 0) >= 10 and g.get("savePctg"):
-                sv[_ikey(nm)] = round(float(g["savePctg"]), 4)
+            # club-stats posts savePctg as null for EVERY goalie (checked both seasons), so it is
+            # computed from the shot counts it does post. Reading savePctg directly is what left
+            # this column empty on the first run after the migration ("0 prior-season goalies").
+            sa, ga = g.get("shotsAgainst") or 0, g.get("goalsAgainst")
+            if (g.get("gamesPlayed") or 0) >= 10 and sa > 0 and ga is not None:
+                sv[_ikey(nm)] = round(1.0 - float(ga) / float(sa), 4)
         sk = js.get("skaters", [])
         gp = max((x.get("gamesPlayed") or 0) for x in sk) if sk else 0
         if gp:
