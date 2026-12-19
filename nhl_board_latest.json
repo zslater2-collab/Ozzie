@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-19 15:24Z",
+  "generated": "2026-12-19 15:28Z",
   "season": "20262027",
   "features_through": "2026-12-18",
   "n_rows": 368,
@@ -16,7 +16,7 @@
    "Elias Pettersson (2004)",
    "Elias Pettersson"
   ],
-  "credits_left": "86374"
+  "credits_left": "86253"
  },
  "rows": [
   {
@@ -72,18 +72,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 3.9,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.4,
+   "model_p": 0.4017,
    "mkt_p": 0.5122,
-   "edge": -0.1122,
-   "model_pt": 0.7686,
+   "edge": -0.1105,
+   "model_pt": 0.7706,
    "pt_price": -400,
    "pt_book": "espnbet",
    "pt_mkt_p": 0.8178,
    "pt_fair": 0.7467,
    "pt_books": 6,
-   "pt_edge": 0.0219,
+   "pt_edge": 0.0239,
    "pt_book_prices": [
     {
      "book": "espnbet",
@@ -132,7 +132,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 89
+   "env": 87
   },
   {
    "book_prices": [
@@ -175,34 +175,34 @@
    "mkt_p": 0.4357,
    "edge": -0.0636,
    "model_pt": 0.6787,
-   "pt_price": -185,
-   "pt_book": "williamhill_us",
+   "pt_price": -200,
+   "pt_book": "draftkings",
    "pt_mkt_p": 0.6667,
    "pt_fair": 0.625,
    "pt_books": 4,
    "pt_edge": 0.0537,
    "pt_book_prices": [
     {
-     "book": "williamhill_us",
-     "price": -185,
+     "book": "draftkings",
+     "price": -200,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "williamhill_us",
      "price": -200,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": -200,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "fanatics",
-     "price": -205,
+     "price": -215,
      "best": false,
      "bettable": true
     }
@@ -217,7 +217,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 56
+   "env": 57
   },
   {
    "book_prices": [
@@ -234,12 +234,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
      "price": 148,
      "best": false,
@@ -248,6 +242,12 @@
     {
      "book": "williamhill_us",
      "price": 143,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 140,
      "best": false,
      "bettable": true
     },
@@ -269,26 +269,26 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.3599,
-   "mkt_p": 0.4016,
-   "edge": -0.0417,
+   "mkt_p": 0.4074,
+   "edge": -0.0475,
    "model_pt": 0.7186,
-   "pt_price": -215,
-   "pt_book": "fanatics",
+   "pt_price": -220,
+   "pt_book": "draftkings",
    "pt_mkt_p": 0.7012,
    "pt_fair": 0.6492,
    "pt_books": 6,
    "pt_edge": 0.0694,
    "pt_book_prices": [
     {
-     "book": "fanatics",
-     "price": -215,
+     "book": "draftkings",
+     "price": -220,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": -220,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -320,13 +320,13 @@
    "best_book": "fanduel",
    "worst_price": 135,
    "n_books": 6,
-   "shop_gain": 0.0132,
+   "shop_gain": 0.016,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 87
+   "env": 82
   },
   {
    "book_prices": [
@@ -439,9 +439,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 92
+   "env": 100
   },
   {
    "book_prices": [
@@ -562,7 +562,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 91
+   "env": 90
   },
   {
    "book_prices": [
@@ -617,18 +617,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 3.8,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.3456,
+   "model_p": 0.3471,
    "mkt_p": 0.4651,
-   "edge": -0.1195,
-   "model_pt": 0.8265,
+   "edge": -0.118,
+   "model_pt": 0.8283,
    "pt_price": -450,
    "pt_book": "espnbet",
    "pt_mkt_p": 0.8406,
    "pt_fair": 0.7794,
    "pt_books": 6,
-   "pt_edge": 0.0471,
+   "pt_edge": 0.0488,
    "pt_book_prices": [
     {
      "book": "espnbet",
@@ -677,7 +677,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 87
+   "env": 86
   },
   {
    "book_prices": [
@@ -798,7 +798,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 96
+   "env": 94
   },
   {
    "book_prices": [
@@ -815,12 +815,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 130,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 130,
      "best": false,
@@ -829,6 +823,12 @@
     {
      "book": "williamhill_us",
      "price": 127,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 125,
      "best": false,
      "bettable": true
     },
@@ -856,25 +856,25 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.3322,
-   "mkt_p": 0.4348,
-   "edge": -0.1026,
+   "mkt_p": 0.4405,
+   "edge": -0.1083,
    "model_pt": 0.7896,
-   "pt_price": -325,
-   "pt_book": "espnbet",
+   "pt_price": -320,
+   "pt_book": "draftkings",
    "pt_mkt_p": 0.7777,
    "pt_fair": 0.7423,
    "pt_books": 6,
    "pt_edge": 0.0473,
    "pt_book_prices": [
     {
-     "book": "espnbet",
-     "price": -325,
+     "book": "draftkings",
+     "price": -320,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -330,
+     "book": "espnbet",
+     "price": -325,
      "best": false,
      "bettable": true
     },
@@ -907,13 +907,13 @@
    "best_book": "draftkings",
    "worst_price": 110,
    "n_books": 7,
-   "shop_gain": 0.0153,
+   "shop_gain": 0.0167,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 89
+   "env": 91
   },
   {
    "book_prices": [
@@ -1034,7 +1034,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 48
+   "env": 50
   },
   {
    "book_prices": [
@@ -1105,12 +1105,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 165,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
      "price": 163,
      "best": false,
@@ -1118,6 +1112,12 @@
     },
     {
      "book": "draftkings",
+     "price": 160,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
      "price": 160,
      "best": false,
      "bettable": true
@@ -1140,12 +1140,12 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.3228,
-   "mkt_p": 0.3774,
-   "edge": -0.0546,
+   "mkt_p": 0.3802,
+   "edge": -0.0574,
    "model_pt": 0.649,
    "pt_price": -155,
    "pt_book": "betmgm",
-   "pt_mkt_p": 0.6416,
+   "pt_mkt_p": 0.6429,
    "pt_fair": 0.5941,
    "pt_books": 7,
    "pt_edge": 0.0549,
@@ -1157,12 +1157,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": -170,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": -175,
      "best": false,
@@ -1171,6 +1165,12 @@
     {
      "book": "williamhill_us",
      "price": -179,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": -180,
      "best": false,
      "bettable": true
     },
@@ -1197,13 +1197,13 @@
    "best_book": "betmgm",
    "worst_price": 145,
    "n_books": 7,
-   "shop_gain": 0.0412,
+   "shop_gain": 0.0423,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 87
+   "env": 89
   },
   {
    "book_prices": [
@@ -1214,14 +1214,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "ballybet",
      "price": 160,
      "best": false,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 160,
+     "book": "fanatics",
+     "price": 155,
      "best": false,
      "bettable": true
     },
@@ -1255,31 +1255,31 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.3188,
-   "mkt_p": 0.3892,
-   "edge": -0.0704,
+   "mkt_p": 0.3929,
+   "edge": -0.0742,
    "model_pt": 0.6704,
-   "pt_price": -170,
-   "pt_book": "fanatics",
-   "pt_mkt_p": 0.6503,
+   "pt_price": -180,
+   "pt_book": "draftkings",
+   "pt_mkt_p": 0.6521,
    "pt_fair": 0.6029,
    "pt_books": 6,
    "pt_edge": 0.0676,
    "pt_book_prices": [
     {
-     "book": "fanatics",
-     "price": -170,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": -180,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": -182,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": -185,
      "best": false,
      "bettable": true
     },
@@ -1306,43 +1306,43 @@
    "best_book": "fanduel",
    "worst_price": 135,
    "n_books": 6,
-   "shop_gain": 0.0183,
+   "shop_gain": 0.0196,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 86
+   "env": 80
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 185,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 180,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": 180,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": 180,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": 172,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 170,
      "best": false,
      "bettable": true
     },
@@ -1364,12 +1364,12 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.3183,
-   "mkt_p": 0.3571,
-   "edge": -0.0389,
+   "mkt_p": 0.3624,
+   "edge": -0.0441,
    "model_pt": 0.7206,
    "pt_price": -230,
    "pt_book": "ballybet",
-   "pt_mkt_p": 0.7101,
+   "pt_mkt_p": 0.7122,
    "pt_fair": 0.6533,
    "pt_books": 6,
    "pt_edge": 0.0673,
@@ -1387,14 +1387,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "williamhill_us",
      "price": -245,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -245,
+     "book": "fanatics",
+     "price": -250,
      "best": false,
      "bettable": true
     },
@@ -1411,17 +1411,17 @@
      "bettable": true
     }
    ],
-   "best_price": 185,
-   "best_book": "fanatics",
+   "best_price": 180,
+   "best_book": "draftkings",
    "worst_price": 150,
    "n_books": 6,
-   "shop_gain": 0.0141,
-   "soft_best": false,
+   "shop_gain": 0.0111,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 88
+   "env": 84
   },
   {
    "book_prices": [
@@ -1542,7 +1542,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 22
+   "env": 20
   },
   {
    "book_prices": [
@@ -1606,9 +1606,9 @@
    "pt_price": -165,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.6454,
-   "pt_fair": 0.5915,
+   "pt_fair": 0.5878,
    "pt_books": 7,
-   "pt_edge": 0.0382,
+   "pt_edge": 0.0419,
    "pt_book_prices": [
     {
      "book": "betmgm",
@@ -1784,7 +1784,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 87
+   "env": 88
   },
   {
    "book_prices": [
@@ -1905,7 +1905,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 93
+   "env": 92
   },
   {
    "book_prices": [
@@ -2020,7 +2020,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 86
+   "env": 85
   },
   {
    "book_prices": [
@@ -2135,7 +2135,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 75
+   "env": 72
   },
   {
    "book_prices": [
@@ -2254,9 +2254,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 84
+   "env": 100
   },
   {
    "book_prices": [
@@ -2279,12 +2279,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 155,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 155,
      "best": false,
@@ -2301,6 +2295,12 @@
      "price": 150,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 140,
+     "best": false,
+     "bettable": true
     }
    ],
    "player": "Artemi Panarin",
@@ -2313,16 +2313,16 @@
    "pp_min": 3.7,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.294,
+   "model_p": 0.2938,
    "mkt_p": 0.3922,
-   "edge": -0.0982,
-   "model_pt": 0.7062,
+   "edge": -0.0983,
+   "model_pt": 0.7059,
    "pt_price": -215,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.697,
    "pt_fair": 0.653,
    "pt_books": 7,
-   "pt_edge": 0.0532,
+   "pt_edge": 0.0529,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -2349,14 +2349,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": -235,
+     "book": "williamhill_us",
+     "price": -240,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": -240,
+     "book": "fanatics",
+     "price": -250,
      "best": false,
      "bettable": true
     },
@@ -2369,15 +2369,15 @@
    ],
    "best_price": 180,
    "best_book": "betmgm",
-   "worst_price": 150,
+   "worst_price": 140,
    "n_books": 7,
-   "shop_gain": 0.0279,
+   "shop_gain": 0.0314,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 92
+   "env": 87
   },
   {
    "book_prices": [
@@ -2540,7 +2540,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 96
+   "env": 93
   },
   {
    "book_prices": [
@@ -2782,7 +2782,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 27
+   "env": 25
   },
   {
    "book_prices": [
@@ -2903,7 +2903,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 97
+   "env": 98
   },
   {
    "book_prices": [
@@ -3036,8 +3036,8 @@
     },
     {
      "book": "fanatics",
-     "price": 200,
-     "best": true,
+     "price": 190,
+     "best": false,
      "bettable": true
     }
    ],
@@ -3052,8 +3052,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.2751,
-   "mkt_p": 0.3333,
-   "edge": -0.0582,
+   "mkt_p": 0.3391,
+   "edge": -0.0639,
    "model_pt": 0.5251,
    "pt_price": null,
    "pt_book": null,
@@ -3064,9 +3064,9 @@
    "pt_book_prices": [],
    "best_price": 200,
    "best_book": "fanduel",
-   "worst_price": 200,
+   "worst_price": 190,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0057,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
@@ -3193,7 +3193,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 59
+   "env": 58
   },
   {
    "book_prices": [
@@ -3296,7 +3296,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 72
+   "env": 71
   },
   {
    "book_prices": [
@@ -3319,14 +3319,14 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 171,
+     "book": "fanatics",
+     "price": 175,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 170,
+     "book": "williamhill_us",
+     "price": 171,
      "best": false,
      "bettable": true
     },
@@ -3354,8 +3354,8 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.2692,
-   "mkt_p": 0.369,
-   "edge": -0.0998,
+   "mkt_p": 0.3636,
+   "edge": -0.0945,
    "model_pt": 0.5382,
    "pt_price": -157,
    "pt_book": "ballybet",
@@ -3411,7 +3411,7 @@
    "best_book": "draftkings",
    "worst_price": 155,
    "n_books": 7,
-   "shop_gain": 0.0136,
+   "shop_gain": 0.0126,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
@@ -3440,12 +3440,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 275,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "betmgm",
      "price": 275,
      "best": false,
@@ -3454,6 +3448,12 @@
     {
      "book": "williamhill_us",
      "price": 270,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 250,
      "best": false,
      "bettable": true
     }
@@ -3505,7 +3505,7 @@
     },
     {
      "book": "fanatics",
-     "price": -110,
+     "price": -115,
      "best": false,
      "bettable": true
     },
@@ -3518,9 +3518,9 @@
    ],
    "best_price": 280,
    "best_book": "draftkings",
-   "worst_price": 270,
+   "worst_price": 250,
    "n_books": 6,
-   "shop_gain": 0.0024,
+   "shop_gain": 0.0055,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
@@ -3556,7 +3556,7 @@
     },
     {
      "book": "fanatics",
-     "price": 170,
+     "price": 165,
      "best": false,
      "bettable": true
     },
@@ -3583,7 +3583,7 @@
    "model_pt": 0.6735,
    "pt_price": -200,
    "pt_book": "ballybet",
-   "pt_mkt_p": 0.6898,
+   "pt_mkt_p": 0.692,
    "pt_fair": 0.6404,
    "pt_books": 6,
    "pt_edge": 0.0331,
@@ -3608,7 +3608,7 @@
     },
     {
      "book": "fanatics",
-     "price": -230,
+     "price": -235,
      "best": false,
      "bettable": true
     },
@@ -3629,13 +3629,13 @@
    "best_book": "ballybet",
    "worst_price": 155,
    "n_books": 6,
-   "shop_gain": 0.0292,
+   "shop_gain": 0.0303,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 56
+   "env": 57
   },
   {
    "book_prices": [
@@ -3699,9 +3699,9 @@
    "pt_price": -160,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.6491,
-   "pt_fair": 0.5951,
+   "pt_fair": 0.5939,
    "pt_books": 7,
-   "pt_edge": -0.0011,
+   "pt_edge": 0.0001,
    "pt_book_prices": [
     {
      "book": "betmgm",
@@ -3754,9 +3754,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 78
+   "env": 99
   },
   {
    "book_prices": [
@@ -3779,12 +3779,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 180,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 180,
      "best": false,
@@ -3793,6 +3787,12 @@
     {
      "book": "williamhill_us",
      "price": 177,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 170,
      "best": false,
      "bettable": true
     },
@@ -3813,16 +3813,16 @@
    "pp_min": 3.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.2595,
+   "model_p": 0.2593,
    "mkt_p": 0.3571,
-   "edge": -0.0977,
-   "model_pt": 0.5866,
+   "edge": -0.0978,
+   "model_pt": 0.5863,
    "pt_price": -135,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.6109,
    "pt_fair": 0.57,
    "pt_books": 7,
-   "pt_edge": 0.0165,
+   "pt_edge": 0.0163,
    "pt_book_prices": [
     {
      "book": "betmgm",
@@ -3855,14 +3855,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "draftkings",
      "price": -160,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -165,
+     "book": "fanatics",
+     "price": -160,
      "best": false,
      "bettable": true
     }
@@ -3871,13 +3871,13 @@
    "best_book": "betmgm",
    "worst_price": 165,
    "n_books": 7,
-   "shop_gain": 0.0281,
+   "shop_gain": 0.03,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 88
+   "env": 83
   },
   {
    "book_prices": [
@@ -3941,9 +3941,9 @@
    "pt_price": -145,
    "pt_book": "fanatics",
    "pt_mkt_p": 0.6,
-   "pt_fair": 0.5575,
+   "pt_fair": 0.5541,
    "pt_books": 7,
-   "pt_edge": -0.0111,
+   "pt_edge": -0.0077,
    "pt_book_prices": [
     {
      "book": "fanatics",
@@ -3998,7 +3998,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 92
+   "env": 93
   },
   {
    "book_prices": [
@@ -4064,7 +4064,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 96
+   "env": 94
   },
   {
    "book_prices": [
@@ -4185,7 +4185,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 24
+   "env": 22
   },
   {
    "book_prices": [
@@ -4202,6 +4202,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 230,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "williamhill_us",
      "price": 230,
      "best": false,
@@ -4210,12 +4216,6 @@
     {
      "book": "fanduel",
      "price": 230,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 220,
      "best": false,
      "bettable": true
     },
@@ -4300,13 +4300,13 @@
    "best_book": "ballybet",
    "worst_price": 210,
    "n_books": 7,
-   "shop_gain": 0.0314,
+   "shop_gain": 0.0301,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 69
+   "env": 63
   },
   {
    "book_prices": [
@@ -4320,12 +4320,6 @@
      "book": "ballybet",
      "price": 380,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 350,
-     "best": false,
      "bettable": true
     },
     {
@@ -4347,6 +4341,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 325,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
      "price": 325,
      "best": false,
@@ -4364,12 +4364,12 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.2504,
-   "mkt_p": 0.2222,
-   "edge": 0.0281,
+   "mkt_p": 0.2273,
+   "edge": 0.0231,
    "model_pt": 0.5084,
    "pt_price": -137,
    "pt_book": "ballybet",
-   "pt_mkt_p": 0.6,
+   "pt_mkt_p": 0.6078,
    "pt_fair": 0.5599,
    "pt_books": 7,
    "pt_edge": -0.0514,
@@ -4383,12 +4383,6 @@
     {
      "book": "betmgm",
      "price": -140,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": -150,
      "best": false,
      "bettable": true
     },
@@ -4411,6 +4405,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": -160,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "fanduel",
      "price": -164,
      "best": false,
@@ -4421,13 +4421,13 @@
    "best_book": "betmgm",
    "worst_price": 325,
    "n_books": 7,
-   "shop_gain": 0.0132,
+   "shop_gain": 0.0151,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 85
+   "env": 87
   },
   {
    "book_prices": [
@@ -4548,8 +4548,8 @@
     },
     {
      "book": "fanatics",
-     "price": 200,
-     "best": true,
+     "price": 190,
+     "best": false,
      "bettable": true
     }
    ],
@@ -4564,8 +4564,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.2486,
-   "mkt_p": 0.3333,
-   "edge": -0.0847,
+   "mkt_p": 0.3391,
+   "edge": -0.0905,
    "model_pt": 0.5444,
    "pt_price": null,
    "pt_book": null,
@@ -4576,15 +4576,15 @@
    "pt_book_prices": [],
    "best_price": 200,
    "best_book": "fanduel",
-   "worst_price": 200,
+   "worst_price": 190,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0057,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 78
+   "env": 79
   },
   {
    "book_prices": [
@@ -4602,7 +4602,7 @@
     },
     {
      "book": "fanatics",
-     "price": 170,
+     "price": 165,
      "best": false,
      "bettable": true
     },
@@ -4648,9 +4648,9 @@
    "pt_price": -200,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.6825,
-   "pt_fair": 0.6344,
+   "pt_fair": 0.6407,
    "pt_books": 7,
-   "pt_edge": 0.0448,
+   "pt_edge": 0.0386,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -4699,13 +4699,13 @@
    "best_book": "ballybet",
    "worst_price": 155,
    "n_books": 7,
-   "shop_gain": 0.0278,
+   "shop_gain": 0.0288,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 74
+   "env": 69
   },
   {
    "book_prices": [
@@ -4826,7 +4826,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 60
+   "env": 59
   },
   {
    "book_prices": [
@@ -4901,6 +4901,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": -125,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "fanduel",
      "price": -128,
      "best": false,
@@ -4908,12 +4914,6 @@
     },
     {
      "book": "draftkings",
-     "price": -130,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
      "price": -130,
      "best": false,
      "bettable": true
@@ -4947,7 +4947,128 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 75
+   "env": 68
+  },
+  {
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 300,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 270,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 260,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 260,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 260,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 235,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 225,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Vasily Podkolzin",
+   "pos": "R",
+   "team": "EDM",
+   "opp": "UTA",
+   "game": "UTA@EDM",
+   "commence": "2026-12-19T20:40:00Z",
+   "gp": 37,
+   "pp_min": 1.9,
+   "implied_total": 3.07,
+   "tt_source": "posted",
+   "model_p": 0.246,
+   "mkt_p": 0.2778,
+   "edge": -0.0318,
+   "model_pt": 0.4756,
+   "pt_price": 110,
+   "pt_book": "fanatics",
+   "pt_mkt_p": 0.4878,
+   "pt_fair": 0.4554,
+   "pt_books": 7,
+   "pt_edge": 0.0202,
+   "pt_book_prices": [
+    {
+     "book": "fanatics",
+     "price": 110,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 105,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 105,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 105,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 102,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 100,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -106,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "best_price": 300,
+   "best_book": "betmgm",
+   "worst_price": 225,
+   "n_books": 7,
+   "shop_gain": 0.03,
+   "soft_best": false,
+   "thin": false,
+   "opp_goalie": "K. Vejmelka",
+   "opp_goalie_sv": 0.8961,
+   "opp_pen60": 9.22,
+   "env": 62
   },
   {
    "book_prices": [
@@ -5062,127 +5183,6 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 71
-  },
-  {
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 300,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 270,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 260,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 260,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 260,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 235,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 225,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Vasily Podkolzin",
-   "pos": "R",
-   "team": "EDM",
-   "opp": "UTA",
-   "game": "UTA@EDM",
-   "commence": "2026-12-19T20:40:00Z",
-   "gp": 37,
-   "pp_min": 1.9,
-   "implied_total": 3.05,
-   "tt_source": "posted",
-   "model_p": 0.2448,
-   "mkt_p": 0.2778,
-   "edge": -0.033,
-   "model_pt": 0.4737,
-   "pt_price": 110,
-   "pt_book": "fanatics",
-   "pt_mkt_p": 0.4878,
-   "pt_fair": 0.4554,
-   "pt_books": 7,
-   "pt_edge": 0.0183,
-   "pt_book_prices": [
-    {
-     "book": "fanatics",
-     "price": 110,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 105,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 105,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 105,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 102,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -106,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "best_price": 300,
-   "best_book": "betmgm",
-   "worst_price": 225,
-   "n_books": 7,
-   "shop_gain": 0.03,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "K. Vejmelka",
-   "opp_goalie_sv": 0.8961,
-   "opp_pen60": 9.22,
    "env": 68
   },
   {
@@ -5442,6 +5442,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 275,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": 275,
      "best": false,
@@ -5450,12 +5456,6 @@
     {
      "book": "williamhill_us",
      "price": 265,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 260,
      "best": false,
      "bettable": true
     },
@@ -5483,8 +5483,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.2399,
-   "mkt_p": 0.274,
-   "edge": -0.0341,
+   "mkt_p": 0.2667,
+   "edge": -0.0268,
    "model_pt": 0.6013,
    "pt_price": -175,
    "pt_book": "betmgm",
@@ -5540,13 +5540,13 @@
    "best_book": "betmgm",
    "worst_price": 260,
    "n_books": 7,
-   "shop_gain": 0.0182,
+   "shop_gain": 0.0166,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 77
+   "env": 72
   },
   {
    "book_prices": [
@@ -5667,7 +5667,7 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 72
+   "env": 65
   },
   {
    "book_prices": [
@@ -5788,7 +5788,7 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 73
+   "env": 66
   },
   {
    "book_prices": [
@@ -5909,7 +5909,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 98
+   "env": 96
   },
   {
    "book_prices": [
@@ -5966,27 +5966,21 @@
    "pp_min": 2.9,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.2306,
+   "model_p": 0.2304,
    "mkt_p": 0.3125,
-   "edge": -0.0819,
-   "model_pt": 0.5578,
+   "edge": -0.0821,
+   "model_pt": 0.5575,
    "pt_price": -115,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.5763,
    "pt_fair": 0.5417,
    "pt_books": 7,
-   "pt_edge": 0.0161,
+   "pt_edge": 0.0159,
    "pt_book_prices": [
     {
      "book": "betmgm",
      "price": -115,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": -130,
-     "best": false,
      "bettable": true
     },
     {
@@ -6014,6 +6008,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": -140,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": -141,
      "best": false,
@@ -6030,7 +6030,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 84
+   "env": 78
   },
   {
    "book_prices": [
@@ -6078,7 +6078,7 @@
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 14
+   "env": 12
   },
   {
    "book_prices": [
@@ -6095,6 +6095,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 250,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 240,
      "best": false,
@@ -6103,12 +6109,6 @@
     {
      "book": "fanduel",
      "price": 240,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 230,
      "best": false,
      "bettable": true
     },
@@ -6135,16 +6135,16 @@
    "pp_min": 3.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.2294,
+   "model_p": 0.2293,
    "mkt_p": 0.2941,
-   "edge": -0.0647,
-   "model_pt": 0.4502,
+   "edge": -0.0648,
+   "model_pt": 0.45,
    "pt_price": -102,
    "pt_book": "fanduel",
    "pt_mkt_p": 0.5122,
    "pt_fair": 0.4773,
    "pt_books": 7,
-   "pt_edge": -0.0271,
+   "pt_edge": -0.0274,
    "pt_book_prices": [
     {
      "book": "fanduel",
@@ -6193,13 +6193,13 @@
    "best_book": "ballybet",
    "worst_price": 210,
    "n_books": 7,
-   "shop_gain": 0.0215,
+   "shop_gain": 0.0191,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 88
+   "env": 83
   },
   {
    "book_prices": [
@@ -6314,7 +6314,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 28
+   "env": 34
   },
   {
    "book_prices": [
@@ -6411,7 +6411,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 59
+   "env": 58
   },
   {
    "book_prices": [
@@ -6526,7 +6526,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 82
+   "env": 86
   },
   {
    "book_prices": [
@@ -6645,9 +6645,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 71
+   "env": 99
   },
   {
    "book_prices": [
@@ -6702,18 +6702,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 3.9,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.2223,
+   "model_p": 0.2234,
    "mkt_p": 0.2353,
-   "edge": -0.013,
-   "model_pt": 0.6447,
+   "edge": -0.0119,
+   "model_pt": 0.6469,
    "pt_price": -200,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.7222,
    "pt_fair": 0.6384,
    "pt_books": 7,
-   "pt_edge": 0.0063,
+   "pt_edge": 0.0085,
    "pt_book_prices": [
     {
      "book": "betmgm",
@@ -6768,7 +6768,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 89
+   "env": 87
   },
   {
    "book_prices": [
@@ -6877,7 +6877,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 79
+   "env": 72
   },
   {
    "book_prices": [
@@ -6992,7 +6992,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 41
+   "env": 46
   },
   {
    "book_prices": [
@@ -7113,7 +7113,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 60
+   "env": 59
   },
   {
    "book_prices": [
@@ -7232,9 +7232,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 65
+   "env": 97
   },
   {
    "book_prices": [
@@ -7257,12 +7257,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 250,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "williamhill_us",
      "price": 245,
      "best": false,
@@ -7271,6 +7265,12 @@
     {
      "book": "fanduel",
      "price": 240,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 230,
      "best": false,
      "bettable": true
     },
@@ -7292,8 +7292,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.2118,
-   "mkt_p": 0.2857,
-   "edge": -0.0739,
+   "mkt_p": 0.2899,
+   "edge": -0.0781,
    "model_pt": 0.5599,
    "pt_price": -115,
    "pt_book": "draftkings",
@@ -7349,13 +7349,13 @@
    "best_book": "betmgm",
    "worst_price": 225,
    "n_books": 7,
-   "shop_gain": 0.0179,
+   "shop_gain": 0.0204,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 73
+   "env": 66
   },
   {
    "book_prices": [
@@ -7476,7 +7476,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 97
+   "env": 96
   },
   {
    "book_prices": [
@@ -7597,7 +7597,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 25
+   "env": 22
   },
   {
    "book_prices": [
@@ -7718,7 +7718,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 22
+   "env": 20
   },
   {
    "book_prices": [
@@ -7839,7 +7839,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 97
+   "env": 98
   },
   {
    "book_prices": [
@@ -7960,7 +7960,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 96
+   "env": 92
   },
   {
    "book_prices": [
@@ -8081,7 +8081,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 51
+   "env": 45
   },
   {
    "book_prices": [
@@ -8202,7 +8202,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 90
+   "env": 85
   },
   {
    "book_prices": [
@@ -8317,7 +8317,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 67
+   "env": 61
   },
   {
    "book_prices": [
@@ -8329,7 +8329,7 @@
     },
     {
      "book": "ballybet",
-     "price": 205,
+     "price": 210,
      "best": false,
      "bettable": true
     },
@@ -8432,13 +8432,13 @@
    "best_book": "betmgm",
    "worst_price": 165,
    "n_books": 7,
-   "shop_gain": 0.0416,
+   "shop_gain": 0.0409,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 89
+   "env": 83
   },
   {
    "book_prices": [
@@ -8450,8 +8450,8 @@
     },
     {
      "book": "fanatics",
-     "price": 230,
-     "best": false,
+     "price": 250,
+     "best": true,
      "bettable": true
     }
    ],
@@ -8466,8 +8466,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.2035,
-   "mkt_p": 0.2944,
-   "edge": -0.0909,
+   "mkt_p": 0.2857,
+   "edge": -0.0822,
    "model_pt": 0.4222,
    "pt_price": null,
    "pt_book": null,
@@ -8478,15 +8478,15 @@
    "pt_book_prices": [],
    "best_price": 250,
    "best_book": "fanduel",
-   "worst_price": 230,
+   "worst_price": 250,
    "n_books": 2,
-   "shop_gain": 0.0087,
+   "shop_gain": 0.0,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 100
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 84
   },
   {
    "book_prices": [
@@ -8607,7 +8607,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 77
+   "env": 75
   },
   {
    "book_prices": [
@@ -8692,7 +8692,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 43
+   "env": 36
   },
   {
    "book_prices": [
@@ -8715,14 +8715,14 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "fanatics",
      "price": 210,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 200,
+     "book": "williamhill_us",
+     "price": 210,
      "best": false,
      "bettable": true
     },
@@ -8795,7 +8795,7 @@
    "best_book": "ballybet",
    "worst_price": 200,
    "n_books": 6,
-   "shop_gain": 0.0283,
+   "shop_gain": 0.0265,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
@@ -8933,14 +8933,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "espnbet",
      "price": 260,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 260,
+     "book": "fanatics",
+     "price": 250,
      "best": false,
      "bettable": true
     }
@@ -8961,7 +8961,7 @@
    "model_pt": 0.5264,
    "pt_price": -107,
    "pt_book": "ballybet",
-   "pt_mkt_p": 0.5556,
+   "pt_mkt_p": 0.5652,
    "pt_fair": 0.5052,
    "pt_books": 7,
    "pt_edge": 0.0212,
@@ -8985,13 +8985,13 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": -125,
+     "book": "draftkings",
+     "price": -130,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": -130,
      "best": false,
      "bettable": true
@@ -9011,15 +9011,15 @@
    ],
    "best_price": 320,
    "best_book": "betmgm",
-   "worst_price": 260,
+   "worst_price": 250,
    "n_books": 7,
-   "shop_gain": 0.0274,
+   "shop_gain": 0.0285,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 66
+   "env": 61
   },
   {
    "book_prices": [
@@ -9134,7 +9134,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 27
+   "env": 25
   },
   {
    "book_prices": [
@@ -9163,13 +9163,13 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 310,
+     "book": "draftkings",
+     "price": 300,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": 300,
      "best": false,
      "bettable": true
@@ -9197,7 +9197,7 @@
    "model_pt": 0.6051,
    "pt_price": -115,
    "pt_book": "betmgm",
-   "pt_mkt_p": 0.5465,
+   "pt_mkt_p": 0.5515,
    "pt_fair": 0.5147,
    "pt_books": 6,
    "pt_edge": 0.0903,
@@ -9206,12 +9206,6 @@
      "book": "betmgm",
      "price": -115,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": -120,
-     "best": false,
      "bettable": true
     },
     {
@@ -9233,6 +9227,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": -125,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": -125,
      "best": false,
@@ -9243,13 +9243,13 @@
    "best_book": "fanduel",
    "worst_price": 300,
    "n_books": 7,
-   "shop_gain": 0.0127,
+   "shop_gain": 0.0136,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 78
+   "env": 80
   },
   {
    "book_prices": [
@@ -9267,7 +9267,7 @@
     },
     {
      "book": "fanatics",
-     "price": 390,
+     "price": 360,
      "best": false,
      "bettable": true
     },
@@ -9310,7 +9310,7 @@
    "mkt_p": 0.2174,
    "edge": -0.0276,
    "model_pt": 0.3998,
-   "pt_price": 150,
+   "pt_price": 145,
    "pt_book": "fanatics",
    "pt_mkt_p": 0.4082,
    "pt_fair": 0.3867,
@@ -9319,20 +9319,20 @@
    "pt_book_prices": [
     {
      "book": "fanatics",
-     "price": 150,
+     "price": 145,
      "best": true,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": 145,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 145,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -9352,13 +9352,13 @@
    "best_book": "betmgm",
    "worst_price": 340,
    "n_books": 7,
-   "shop_gain": 0.0288,
+   "shop_gain": 0.0307,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 31
+   "env": 24
   },
   {
    "book_prices": [
@@ -9479,7 +9479,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 99
+   "env": 97
   },
   {
    "book_prices": [
@@ -9509,7 +9509,7 @@
     },
     {
      "book": "fanatics",
-     "price": 230,
+     "price": 220,
      "best": false,
      "bettable": true
     },
@@ -9576,13 +9576,13 @@
    "best_book": "ballybet",
    "worst_price": 210,
    "n_books": 6,
-   "shop_gain": 0.0159,
+   "shop_gain": 0.0175,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 55
+   "env": 54
   },
   {
    "book_prices": [
@@ -9646,9 +9646,9 @@
    "pt_price": -185,
    "pt_book": "betmgm",
    "pt_mkt_p": 0.6721,
-   "pt_fair": 0.6269,
+   "pt_fair": 0.625,
    "pt_books": 7,
-   "pt_edge": 0.0231,
+   "pt_edge": 0.025,
    "pt_book_prices": [
     {
      "book": "betmgm",
@@ -9720,12 +9720,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 300,
      "best": false,
@@ -9740,6 +9734,12 @@
     {
      "book": "draftkings",
      "price": 290,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 285,
      "best": false,
      "bettable": true
     },
@@ -9760,16 +9760,16 @@
    "pp_min": 2.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1851,
-   "mkt_p": 0.25,
-   "edge": -0.0649,
-   "model_pt": 0.4564,
+   "model_p": 0.1849,
+   "mkt_p": 0.2532,
+   "edge": -0.0682,
+   "model_pt": 0.4561,
    "pt_price": 114,
    "pt_book": "fanduel",
    "pt_mkt_p": 0.4762,
    "pt_fair": 0.4498,
    "pt_books": 7,
-   "pt_edge": 0.0066,
+   "pt_edge": 0.0064,
    "pt_book_prices": [
     {
      "book": "fanduel",
@@ -9818,13 +9818,13 @@
    "best_book": "betmgm",
    "worst_price": 275,
    "n_books": 7,
-   "shop_gain": 0.0259,
+   "shop_gain": 0.0272,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 77
+   "env": 70
   },
   {
    "book_prices": [
@@ -9939,7 +9939,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 21
+   "env": 19
   },
   {
    "book_prices": [
@@ -10060,7 +10060,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 41
+   "env": 46
   },
   {
    "book_prices": [
@@ -10106,9 +10106,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 97
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 80
   },
   {
    "book_prices": [
@@ -10227,9 +10227,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 49
+   "env": 93
   },
   {
    "book_prices": [
@@ -10275,9 +10275,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 98
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 82
   },
   {
    "book_prices": [
@@ -10392,7 +10392,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 92
+   "env": 89
   },
   {
    "book_prices": [
@@ -10477,7 +10477,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 58
+   "env": 57
   },
   {
    "book_prices": [
@@ -10598,7 +10598,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 74
+   "env": 64
   },
   {
    "book_prices": [
@@ -10655,16 +10655,16 @@
    "pp_min": 2.2,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1767,
+   "model_p": 0.1766,
    "mkt_p": 0.1961,
-   "edge": -0.0194,
-   "model_pt": 0.4448,
+   "edge": -0.0195,
+   "model_pt": 0.4445,
    "pt_price": 138,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.4386,
    "pt_fair": 0.4114,
    "pt_books": 5,
-   "pt_edge": 0.0334,
+   "pt_edge": 0.0331,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -10674,7 +10674,7 @@
     },
     {
      "book": "fanatics",
-     "price": 130,
+     "price": 135,
      "best": false,
      "bettable": true
     },
@@ -10707,7 +10707,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 76
+   "env": 68
   },
   {
    "book_prices": [
@@ -10719,7 +10719,7 @@
     },
     {
      "book": "fanatics",
-     "price": 430,
+     "price": 450,
      "best": false,
      "bettable": true
     },
@@ -10768,17 +10768,35 @@
    "mkt_p": 0.1923,
    "edge": -0.0162,
    "model_pt": 0.4182,
-   "pt_price": 155,
-   "pt_book": "ballybet",
-   "pt_mkt_p": 0.3922,
-   "pt_fair": 0.3602,
-   "pt_books": 1,
-   "pt_edge": 0.058,
+   "pt_price": 170,
+   "pt_book": "fanatics",
+   "pt_mkt_p": 0.3876,
+   "pt_fair": 0.361,
+   "pt_books": 4,
+   "pt_edge": 0.0572,
    "pt_book_prices": [
+    {
+     "book": "fanatics",
+     "price": 170,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 160,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 156,
+     "best": false,
+     "bettable": true
+    },
     {
      "book": "ballybet",
      "price": 155,
-     "best": true,
+     "best": false,
      "bettable": true
     }
    ],
@@ -10786,13 +10804,13 @@
    "best_book": "fanduel",
    "worst_price": 390,
    "n_books": 7,
-   "shop_gain": 0.0176,
+   "shop_gain": 0.0166,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 69
+   "env": 67
   },
   {
    "book_prices": [
@@ -10905,9 +10923,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 38
+   "env": 92
   },
   {
    "book_prices": [
@@ -10962,7 +10980,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 28
+   "env": 34
   },
   {
    "book_prices": [
@@ -11071,7 +11089,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 95
+   "env": 90
   },
   {
    "book_prices": [
@@ -11082,12 +11100,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 500,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 500,
      "best": false,
@@ -11095,6 +11107,12 @@
     },
     {
      "book": "draftkings",
+     "price": 475,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
      "price": 475,
      "best": false,
      "bettable": true
@@ -11123,8 +11141,8 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.1738,
-   "mkt_p": 0.1703,
-   "edge": 0.0035,
+   "mkt_p": 0.1739,
+   "edge": -0.0001,
    "model_pt": 0.4856,
    "pt_price": -130,
    "pt_book": "fanatics",
@@ -11174,13 +11192,13 @@
    "best_book": "ballybet",
    "worst_price": 450,
    "n_books": 6,
-   "shop_gain": 0.0072,
+   "shop_gain": 0.0084,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 83
+   "env": 78
   },
   {
    "book_prices": [
@@ -11251,9 +11269,130 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 82
+   "env": 99
+  },
+  {
+   "book_prices": [
+    {
+     "book": "ballybet",
+     "price": 350,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 320,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 300,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 300,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 295,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 280,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 275,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Ryan Nugent-Hopkins",
+   "pos": "C",
+   "team": "EDM",
+   "opp": "UTA",
+   "game": "UTA@EDM",
+   "commence": "2026-12-19T20:40:00Z",
+   "gp": 23,
+   "pp_min": 3.5,
+   "implied_total": 3.07,
+   "tt_source": "posted",
+   "model_p": 0.1732,
+   "mkt_p": 0.25,
+   "edge": -0.0768,
+   "model_pt": 0.4895,
+   "pt_price": -105,
+   "pt_book": "fanatics",
+   "pt_mkt_p": 0.5392,
+   "pt_fair": 0.4918,
+   "pt_books": 7,
+   "pt_edge": -0.0023,
+   "pt_book_prices": [
+    {
+     "book": "fanatics",
+     "price": -105,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": -108,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -117,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -120,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": -125,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -128,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "best_price": 350,
+   "best_book": "ballybet",
+   "worst_price": 275,
+   "n_books": 7,
+   "shop_gain": 0.0268,
+   "soft_best": false,
+   "thin": false,
+   "opp_goalie": "K. Vejmelka",
+   "opp_goalie_sv": 0.8961,
+   "opp_pen60": 9.22,
+   "env": 83
   },
   {
    "book_prices": [
@@ -11374,128 +11513,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 99
-  },
-  {
-   "book_prices": [
-    {
-     "book": "ballybet",
-     "price": 350,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 320,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 295,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 280,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 275,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Ryan Nugent-Hopkins",
-   "pos": "C",
-   "team": "EDM",
-   "opp": "UTA",
-   "game": "UTA@EDM",
-   "commence": "2026-12-19T20:40:00Z",
-   "gp": 23,
-   "pp_min": 3.5,
-   "implied_total": 3.05,
-   "tt_source": "posted",
-   "model_p": 0.1723,
-   "mkt_p": 0.25,
-   "edge": -0.0777,
-   "model_pt": 0.4875,
-   "pt_price": -105,
-   "pt_book": "fanatics",
-   "pt_mkt_p": 0.5392,
-   "pt_fair": 0.4918,
-   "pt_books": 7,
-   "pt_edge": -0.0043,
-   "pt_book_prices": [
-    {
-     "book": "fanatics",
-     "price": -105,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -108,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -110,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -117,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -120,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -125,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -128,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "best_price": 350,
-   "best_book": "ballybet",
-   "worst_price": 275,
-   "n_books": 7,
-   "shop_gain": 0.0268,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "K. Vejmelka",
-   "opp_goalie_sv": 0.8961,
-   "opp_pen60": 9.22,
-   "env": 85
+   "env": 97
   },
   {
    "book_prices": [
@@ -11616,7 +11634,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 48
+   "env": 50
   },
   {
    "book_prices": [
@@ -11737,7 +11755,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 93
+   "env": 92
   },
   {
    "book_prices": [
@@ -11869,6 +11887,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 430,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 425,
      "best": false,
@@ -11883,12 +11907,6 @@
     {
      "book": "fanduel",
      "price": 400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 390,
      "best": false,
      "bettable": true
     },
@@ -11919,7 +11937,7 @@
    "mkt_p": 0.2,
    "edge": -0.0303,
    "model_pt": 0.4231,
-   "pt_price": 170,
+   "pt_price": 175,
    "pt_book": "fanatics",
    "pt_mkt_p": 0.3846,
    "pt_fair": 0.3587,
@@ -11928,7 +11946,7 @@
    "pt_book_prices": [
     {
      "book": "fanatics",
-     "price": 170,
+     "price": 175,
      "best": true,
      "bettable": true
     },
@@ -11961,13 +11979,13 @@
    "best_book": "betmgm",
    "worst_price": 375,
    "n_books": 7,
-   "shop_gain": 0.0175,
+   "shop_gain": 0.0153,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 37
+   "env": 31
   },
   {
    "book_prices": [
@@ -12088,7 +12106,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 57
+   "env": 55
   },
   {
    "book_prices": [
@@ -12203,7 +12221,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 68
+   "env": 62
   },
   {
    "book_prices": [
@@ -12318,7 +12336,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 61
+   "env": 59
   },
   {
    "book_prices": [
@@ -12330,8 +12348,8 @@
     },
     {
      "book": "fanatics",
-     "price": 340,
-     "best": false,
+     "price": 350,
+     "best": true,
      "bettable": true
     }
    ],
@@ -12346,8 +12364,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.1673,
-   "mkt_p": 0.2247,
-   "edge": -0.0575,
+   "mkt_p": 0.2222,
+   "edge": -0.0549,
    "model_pt": 0.4816,
    "pt_price": null,
    "pt_book": null,
@@ -12358,15 +12376,15 @@
    "pt_book_prices": [],
    "best_price": 350,
    "best_book": "fanduel",
-   "worst_price": 340,
+   "worst_price": 350,
    "n_books": 2,
-   "shop_gain": 0.0025,
+   "shop_gain": 0.0,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 67
+   "env": 64
   },
   {
    "book_prices": [
@@ -12414,7 +12432,7 @@
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 20
+   "env": 16
   },
   {
    "book_prices": [
@@ -12529,7 +12547,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 29
+   "env": 34
   },
   {
    "book_prices": [
@@ -12552,6 +12570,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 450,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "williamhill_us",
      "price": 450,
      "best": false,
@@ -12560,12 +12584,6 @@
     {
      "book": "espnbet",
      "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 430,
      "best": false,
      "bettable": true
     }
@@ -12587,9 +12605,9 @@
    "pt_price": 205,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3279,
-   "pt_fair": 0.331,
+   "pt_fair": 0.3288,
    "pt_books": 1,
-   "pt_edge": 0.038,
+   "pt_edge": 0.0401,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -12600,15 +12618,15 @@
    ],
    "best_price": 510,
    "best_book": "ballybet",
-   "worst_price": 430,
+   "worst_price": 450,
    "n_books": 6,
-   "shop_gain": 0.014,
+   "shop_gain": 0.0128,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 54
+   "env": 42
   },
   {
    "book_prices": [
@@ -12729,7 +12747,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 84
+   "env": 82
   },
   {
    "book_prices": [
@@ -12850,7 +12868,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 90
+   "env": 93
   },
   {
    "book_prices": [
@@ -12879,14 +12897,14 @@
      "bettable": true
     },
     {
-     "book": "ballybet",
+     "book": "fanatics",
      "price": 310,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 300,
+     "book": "ballybet",
+     "price": 310,
      "best": false,
      "bettable": true
     },
@@ -12965,13 +12983,13 @@
    "best_book": "fanduel",
    "worst_price": 300,
    "n_books": 7,
-   "shop_gain": 0.0098,
+   "shop_gain": 0.0089,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 85
+   "env": 87
   },
   {
    "book_prices": [
@@ -13062,7 +13080,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 75
+   "env": 65
   },
   {
    "book_prices": [
@@ -13122,7 +13140,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 7
+   "env": 4
   },
   {
    "book_prices": [
@@ -13237,7 +13255,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 77
+   "env": 81
   },
   {
    "book_prices": [
@@ -13352,7 +13370,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 1
+   "env": 0
   },
   {
    "book_prices": [
@@ -13437,7 +13455,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 57
+   "env": 55
   },
   {
    "book_prices": [
@@ -13522,7 +13540,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 23
+   "env": 19
   },
   {
    "book_prices": [
@@ -13722,7 +13740,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 23
+   "env": 19
   },
   {
    "book_prices": [
@@ -13800,7 +13818,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 6
+   "env": 2
   },
   {
    "book_prices": [
@@ -13921,7 +13939,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 34
+   "env": 40
   },
   {
    "book_prices": [
@@ -14036,7 +14054,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 99
+   "env": 96
   },
   {
    "book_prices": [
@@ -14151,7 +14169,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 40
+   "env": 33
   },
   {
    "book_prices": [
@@ -14168,14 +14186,14 @@
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "fanatics",
      "price": 475,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 450,
+     "book": "betmgm",
+     "price": 475,
      "best": false,
      "bettable": true
     },
@@ -14208,16 +14226,16 @@
    "pp_min": 0.6,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1542,
-   "mkt_p": 0.1818,
-   "edge": -0.0277,
-   "model_pt": 0.3287,
+   "model_p": 0.1541,
+   "mkt_p": 0.1739,
+   "edge": -0.0199,
+   "model_pt": 0.3285,
    "pt_price": 215,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3578,
    "pt_fair": 0.3381,
    "pt_books": 6,
-   "pt_edge": -0.0094,
+   "pt_edge": -0.0096,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -14260,13 +14278,13 @@
    "best_book": "ballybet",
    "worst_price": 425,
    "n_books": 7,
-   "shop_gain": 0.0179,
+   "shop_gain": 0.0168,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 56
+   "env": 44
   },
   {
    "book_prices": [
@@ -14380,6 +14398,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 350,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": 350,
      "best": false,
@@ -14404,12 +14428,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 325,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
      "price": 325,
      "best": false,
@@ -14427,8 +14445,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.1528,
-   "mkt_p": 0.2273,
-   "edge": -0.0745,
+   "mkt_p": 0.2222,
+   "edge": -0.0694,
    "model_pt": 0.4738,
    "pt_price": 125,
    "pt_book": "ballybet",
@@ -14441,6 +14459,12 @@
      "book": "ballybet",
      "price": 125,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 120,
+     "best": false,
      "bettable": true
     },
     {
@@ -14468,12 +14492,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 115,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 110,
      "best": false,
@@ -14484,13 +14502,13 @@
    "best_book": "betmgm",
    "worst_price": 325,
    "n_books": 7,
-   "shop_gain": 0.0101,
+   "shop_gain": 0.0082,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 52
+   "env": 44
   },
   {
    "book_prices": [
@@ -14501,14 +14519,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 575,
+     "book": "draftkings",
+     "price": 550,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 550,
+     "book": "fanatics",
+     "price": 525,
      "best": false,
      "bettable": true
     },
@@ -14562,13 +14580,13 @@
    "best_book": "betmgm",
    "worst_price": 460,
    "n_books": 7,
-   "shop_gain": 0.0258,
+   "shop_gain": 0.0275,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 45
+   "env": 48
   },
   {
    "book_prices": [
@@ -14653,7 +14671,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 22
+   "env": 19
   },
   {
    "book_prices": [
@@ -14666,6 +14684,12 @@
     {
      "book": "fanduel",
      "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
      "best": false,
      "bettable": true
     },
@@ -14690,12 +14714,6 @@
     {
      "book": "williamhill_us",
      "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 700,
      "best": false,
      "bettable": true
     }
@@ -14730,15 +14748,15 @@
    ],
    "best_price": 950,
    "best_book": "betmgm",
-   "worst_price": 700,
+   "worst_price": 750,
    "n_books": 7,
-   "shop_gain": 0.0166,
+   "shop_gain": 0.0146,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 35
+   "env": 27
   },
   {
    "book_prices": [
@@ -14823,7 +14841,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 43
+   "env": 39
   },
   {
    "book_prices": [
@@ -14944,7 +14962,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 99
+   "env": 96
   },
   {
    "book_prices": [
@@ -15029,7 +15047,7 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 44
+   "env": 35
   },
   {
    "book_prices": [
@@ -15120,7 +15138,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 61
+   "env": 59
   },
   {
    "book_prices": [
@@ -15131,14 +15149,14 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 625,
-     "best": false,
+     "book": "fanatics",
+     "price": 650,
+     "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 600,
+     "book": "fanduel",
+     "price": 625,
      "best": false,
      "bettable": true
     },
@@ -15199,13 +15217,13 @@
    "best_book": "draftkings",
    "worst_price": 500,
    "n_books": 7,
-   "shop_gain": 0.0133,
+   "shop_gain": 0.0119,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 29
+   "env": 21
   },
   {
    "book_prices": [
@@ -15324,9 +15342,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 60
+   "env": 95
   },
   {
    "book_prices": [
@@ -15423,7 +15441,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 64
+   "env": 55
   },
   {
    "book_prices": [
@@ -15538,7 +15556,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 20
+   "env": 16
   },
   {
    "book_prices": [
@@ -15555,13 +15573,13 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 525,
+     "book": "draftkings",
+     "price": 500,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": 500,
      "best": false,
      "bettable": true
@@ -15610,13 +15628,13 @@
    "best_book": "ballybet",
    "worst_price": 450,
    "n_books": 7,
-   "shop_gain": 0.0274,
+   "shop_gain": 0.0284,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 22
+   "env": 14
   },
   {
    "book_prices": [
@@ -15701,7 +15719,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 93
+   "env": 89
   },
   {
    "book_prices": [
@@ -15810,7 +15828,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 82
+   "env": 76
   },
   {
    "book_prices": [
@@ -15931,7 +15949,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 90
+   "env": 91
   },
   {
    "book_prices": [
@@ -15988,16 +16006,16 @@
    "pp_min": 1.2,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1432,
+   "model_p": 0.1431,
    "mkt_p": 0.1667,
-   "edge": -0.0234,
-   "model_pt": 0.3572,
+   "edge": -0.0235,
+   "model_pt": 0.3569,
    "pt_price": 200,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3333,
    "pt_fair": 0.3086,
    "pt_books": 1,
-   "pt_edge": 0.0486,
+   "pt_edge": 0.0483,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -16016,7 +16034,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 63
+   "env": 54
   },
   {
    "book_prices": [
@@ -16087,14 +16105,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 390,
+     "book": "williamhill_us",
+     "price": 375,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 375,
+     "book": "fanatics",
+     "price": 360,
      "best": false,
      "bettable": true
     },
@@ -16116,15 +16134,15 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.1425,
-   "mkt_p": 0.2041,
-   "edge": -0.0616,
+   "mkt_p": 0.2073,
+   "edge": -0.0648,
    "model_pt": 0.3798,
    "pt_price": 163,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3802,
-   "pt_fair": 0.3633,
+   "pt_fair": 0.3614,
    "pt_books": 1,
-   "pt_edge": 0.0166,
+   "pt_edge": 0.0185,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -16137,13 +16155,13 @@
    "best_book": "ballybet",
    "worst_price": 360,
    "n_books": 6,
-   "shop_gain": 0.0093,
+   "shop_gain": 0.0115,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 59
+   "env": 51
   },
   {
    "book_prices": [
@@ -16240,7 +16258,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 4
+   "env": 3
   },
   {
    "book_prices": [
@@ -16331,7 +16349,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 5
+   "env": 4
   },
   {
    "book_prices": [
@@ -16501,20 +16519,20 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 93
+   "env": 89
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 525,
+     "book": "fanduel",
+     "price": 500,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "fanatics",
      "price": 500,
-     "best": false,
+     "best": true,
      "bettable": true
     }
    ],
@@ -16529,8 +16547,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.1368,
-   "mkt_p": 0.1633,
-   "edge": -0.0266,
+   "mkt_p": 0.1667,
+   "edge": -0.0299,
    "model_pt": 0.4859,
    "pt_price": null,
    "pt_book": null,
@@ -16539,17 +16557,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 525,
-   "best_book": "fanatics",
+   "best_price": 500,
+   "best_book": "fanduel",
    "worst_price": 500,
    "n_books": 2,
-   "shop_gain": 0.0033,
-   "soft_best": false,
+   "shop_gain": 0.0,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 80
+   "env": 81
   },
   {
    "book_prices": [
@@ -16664,86 +16682,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 66
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 400,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 390,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 390,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 360,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 340,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 325,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Dawson Mercer",
-   "pos": "C",
-   "team": "WPG",
-   "opp": "DAL",
-   "game": "DAL@WPG",
-   "commence": "2026-12-20T00:10:00Z",
-   "gp": 36,
-   "pp_min": 1.1,
-   "implied_total": 2.63,
-   "tt_source": "posted",
-   "model_p": 0.1364,
-   "mkt_p": 0.2107,
-   "edge": -0.0744,
-   "model_pt": 0.3539,
-   "pt_price": 170,
-   "pt_book": "ballybet",
-   "pt_mkt_p": 0.3704,
-   "pt_fair": 0.3441,
-   "pt_books": 1,
-   "pt_edge": 0.0098,
-   "pt_book_prices": [
-    {
-     "book": "ballybet",
-     "price": 170,
-     "best": true,
-     "bettable": true
-    }
-   ],
-   "best_price": 400,
-   "best_book": "draftkings",
-   "worst_price": 325,
-   "n_books": 6,
-   "shop_gain": 0.0147,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "C. DeSmith",
-   "opp_goalie_sv": 0.9066,
-   "opp_pen60": 8.3,
-   "env": 19
+   "env": 63
   },
   {
    "book_prices": [
@@ -16798,18 +16737,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 30,
    "pp_min": 0.9,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.1358,
+   "model_p": 0.1365,
    "mkt_p": 0.16,
-   "edge": -0.0242,
-   "model_pt": 0.2646,
+   "edge": -0.0235,
+   "model_pt": 0.2659,
    "pt_price": 150,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.4,
    "pt_fair": 0.3695,
    "pt_books": 1,
-   "pt_edge": -0.1049,
+   "pt_edge": -0.1036,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -16828,7 +16767,86 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 51
+   "env": 47
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 400,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 390,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 360,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 340,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 340,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 325,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Dawson Mercer",
+   "pos": "C",
+   "team": "WPG",
+   "opp": "DAL",
+   "game": "DAL@WPG",
+   "commence": "2026-12-20T00:10:00Z",
+   "gp": 36,
+   "pp_min": 1.1,
+   "implied_total": 2.63,
+   "tt_source": "posted",
+   "model_p": 0.1364,
+   "mkt_p": 0.2223,
+   "edge": -0.086,
+   "model_pt": 0.3539,
+   "pt_price": 170,
+   "pt_book": "ballybet",
+   "pt_mkt_p": 0.3704,
+   "pt_fair": 0.3441,
+   "pt_books": 1,
+   "pt_edge": 0.0098,
+   "pt_book_prices": [
+    {
+     "book": "ballybet",
+     "price": 170,
+     "best": true,
+     "bettable": true
+    }
+   ],
+   "best_price": 400,
+   "best_book": "draftkings",
+   "worst_price": 325,
+   "n_books": 6,
+   "shop_gain": 0.0186,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "C. DeSmith",
+   "opp_goalie_sv": 0.9066,
+   "opp_pen60": 8.3,
+   "env": 15
   },
   {
    "book_prices": [
@@ -16883,18 +16901,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 10,
    "pp_min": 1.0,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.1347,
+   "model_p": 0.1354,
    "mkt_p": 0.2128,
-   "edge": -0.0781,
-   "model_pt": 0.287,
+   "edge": -0.0774,
+   "model_pt": 0.2884,
    "pt_price": 170,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3704,
    "pt_fair": 0.3428,
    "pt_books": 1,
-   "pt_edge": -0.0558,
+   "pt_edge": -0.0544,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -16913,7 +16931,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 54
+   "env": 49
   },
   {
    "book_prices": [
@@ -16959,9 +16977,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 86
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 75
   },
   {
    "book_prices": [
@@ -17052,7 +17070,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 16
+   "env": 13
   },
   {
    "book_prices": [
@@ -17107,18 +17125,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 2.3,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.1333,
+   "model_p": 0.134,
    "mkt_p": 0.1852,
-   "edge": -0.0519,
-   "model_pt": 0.3592,
+   "edge": -0.0512,
+   "model_pt": 0.3609,
    "pt_price": 170,
    "pt_book": "fanatics",
    "pt_mkt_p": 0.3876,
    "pt_fair": 0.357,
    "pt_books": 5,
-   "pt_edge": 0.0022,
+   "pt_edge": 0.0039,
    "pt_book_prices": [
     {
      "book": "fanatics",
@@ -17161,7 +17179,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 72
+   "env": 66
   },
   {
    "book_prices": [
@@ -17216,17 +17234,23 @@
    "mkt_p": 0.16,
    "edge": -0.0285,
    "model_pt": 0.2852,
-   "pt_price": 145,
-   "pt_book": "ballybet",
-   "pt_mkt_p": 0.4082,
-   "pt_fair": 0.3683,
-   "pt_books": 1,
-   "pt_edge": -0.0831,
+   "pt_price": 174,
+   "pt_book": "williamhill_us",
+   "pt_mkt_p": 0.3866,
+   "pt_fair": 0.3587,
+   "pt_books": 2,
+   "pt_edge": -0.0735,
    "pt_book_prices": [
+    {
+     "book": "williamhill_us",
+     "price": 174,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "ballybet",
      "price": 145,
-     "best": true,
+     "best": false,
      "bettable": true
     }
    ],
@@ -17240,7 +17264,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 15
+   "env": 9
   },
   {
    "book_prices": [
@@ -17300,7 +17324,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 53
+   "env": 50
   },
   {
    "book_prices": [
@@ -17311,13 +17335,13 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 525,
+     "book": "draftkings",
+     "price": 500,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": 500,
      "best": false,
      "bettable": true
@@ -17373,32 +17397,32 @@
    "best_book": "ballybet",
    "worst_price": 450,
    "n_books": 6,
-   "shop_gain": 0.0118,
+   "shop_gain": 0.0129,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 17
+   "env": 13
   },
   {
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 500,
+     "book": "fanatics",
+     "price": 525,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "draftkings",
      "price": 500,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "ballybet",
      "price": 500,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -17437,9 +17461,9 @@
    "pt_price": 185,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3509,
-   "pt_fair": 0.3474,
+   "pt_fair": 0.3493,
    "pt_books": 1,
-   "pt_edge": -0.0583,
+   "pt_edge": -0.0602,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -17448,17 +17472,17 @@
      "bettable": true
     }
    ],
-   "best_price": 500,
-   "best_book": "draftkings",
+   "best_price": 525,
+   "best_book": "fanatics",
    "worst_price": 450,
    "n_books": 6,
-   "shop_gain": 0.0042,
-   "soft_best": true,
+   "shop_gain": 0.0098,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 35
+   "env": 23
   },
   {
    "book_prices": [
@@ -17481,12 +17505,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "williamhill_us",
      "price": 950,
      "best": false,
@@ -17495,6 +17513,12 @@
     {
      "book": "fanduel",
      "price": 950,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 850,
      "best": false,
      "bettable": true
     },
@@ -17516,8 +17540,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.1297,
-   "mkt_p": 0.0909,
-   "edge": 0.0387,
+   "mkt_p": 0.0952,
+   "edge": 0.0344,
    "model_pt": 0.3535,
    "pt_price": 180,
    "pt_book": "ballybet",
@@ -17537,13 +17561,13 @@
    "best_book": "espnbet",
    "worst_price": 700,
    "n_books": 7,
-   "shop_gain": 0.012,
+   "shop_gain": 0.0141,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 35
+   "env": 27
   },
   {
    "book_prices": [
@@ -17600,16 +17624,16 @@
    "pp_min": 2.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1294,
+   "model_p": 0.1293,
    "mkt_p": 0.0909,
    "edge": 0.0384,
-   "model_pt": 0.3744,
+   "model_pt": 0.3742,
    "pt_price": 148,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.4032,
    "pt_fair": 0.3731,
    "pt_books": 1,
-   "pt_edge": 0.0013,
+   "pt_edge": 0.0011,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -17628,7 +17652,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 77
+   "env": 70
   },
   {
    "book_prices": [
@@ -17701,7 +17725,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 29
+   "env": 22
   },
   {
    "book_prices": [
@@ -17724,14 +17748,14 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "espnbet",
      "price": 550,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 550,
+     "book": "williamhill_us",
+     "price": 525,
      "best": false,
      "bettable": true
     },
@@ -17780,22 +17804,16 @@
    "best_book": "draftkings",
    "worst_price": 500,
    "n_books": 7,
-   "shop_gain": 0.0115,
+   "shop_gain": 0.0123,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 33
+   "env": 32
   },
   {
    "book_prices": [
-    {
-     "book": "fanatics",
-     "price": 575,
-     "best": true,
-     "bettable": true
-    },
     {
      "book": "fanduel",
      "price": 575,
@@ -17817,6 +17835,12 @@
     {
      "book": "ballybet",
      "price": 540,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 525,
      "best": false,
      "bettable": true
     },
@@ -17844,8 +17868,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.1243,
-   "mkt_p": 0.1538,
-   "edge": -0.0295,
+   "mkt_p": 0.1562,
+   "edge": -0.032,
    "model_pt": 0.3337,
    "pt_price": 195,
    "pt_book": "ballybet",
@@ -17862,16 +17886,16 @@
     }
    ],
    "best_price": 575,
-   "best_book": "fanatics",
+   "best_book": "fanduel",
    "worst_price": 450,
    "n_books": 7,
-   "shop_gain": 0.0093,
-   "soft_best": false,
+   "shop_gain": 0.011,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 44
+   "env": 35
   },
   {
    "book_prices": [
@@ -17956,86 +17980,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 80
-  },
-  {
-   "book_prices": [
-    {
-     "book": "fanatics",
-     "price": 525,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 500,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 500,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 480,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 475,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Justin Hryckowian",
-   "pos": "C",
-   "team": "DAL",
-   "opp": "WPG",
-   "game": "DAL@WPG",
-   "commence": "2026-12-20T00:10:00Z",
-   "gp": 33,
-   "pp_min": 1.2,
-   "implied_total": 3.02,
-   "tt_source": "posted",
-   "model_p": 0.1231,
-   "mkt_p": 0.1695,
-   "edge": -0.0464,
-   "model_pt": 0.3361,
-   "pt_price": 160,
-   "pt_book": "ballybet",
-   "pt_mkt_p": 0.3846,
-   "pt_fair": 0.3815,
-   "pt_books": 1,
-   "pt_edge": -0.0454,
-   "pt_book_prices": [
-    {
-     "book": "ballybet",
-     "price": 160,
-     "best": true,
-     "bettable": true
-    }
-   ],
-   "best_price": 525,
-   "best_book": "fanatics",
-   "worst_price": 450,
-   "n_books": 6,
-   "shop_gain": 0.0102,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "S. Skinner",
-   "opp_goalie_sv": 0.8852,
-   "opp_pen60": 7.7,
-   "env": 59
+   "env": 73
   },
   {
    "book_prices": [
@@ -18072,12 +18017,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 1,
    "pp_min": 0.9,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.1227,
+   "model_p": 0.1234,
    "mkt_p": 0.1569,
-   "edge": -0.0342,
-   "model_pt": 0.3025,
+   "edge": -0.0336,
+   "model_pt": 0.304,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -18095,6 +18040,85 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
+   "env": 47
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 500,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 500,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 480,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 475,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 475,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 450,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Justin Hryckowian",
+   "pos": "C",
+   "team": "DAL",
+   "opp": "WPG",
+   "game": "DAL@WPG",
+   "commence": "2026-12-20T00:10:00Z",
+   "gp": 33,
+   "pp_min": 1.2,
+   "implied_total": 3.02,
+   "tt_source": "posted",
+   "model_p": 0.1231,
+   "mkt_p": 0.1732,
+   "edge": -0.05,
+   "model_pt": 0.3361,
+   "pt_price": 160,
+   "pt_book": "ballybet",
+   "pt_mkt_p": 0.3846,
+   "pt_fair": 0.3815,
+   "pt_books": 1,
+   "pt_edge": -0.0454,
+   "pt_book_prices": [
+    {
+     "book": "ballybet",
+     "price": 160,
+     "best": true,
+     "bettable": true
+    }
+   ],
+   "best_price": 500,
+   "best_book": "draftkings",
+   "worst_price": 450,
+   "n_books": 6,
+   "shop_gain": 0.0059,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "S. Skinner",
+   "opp_goalie_sv": 0.8852,
+   "opp_pen60": 7.7,
    "env": 51
   },
   {
@@ -18216,7 +18240,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 60
+   "env": 59
   },
   {
    "book_prices": [
@@ -18228,8 +18252,8 @@
     },
     {
      "book": "fanatics",
-     "price": 340,
-     "best": true,
+     "price": 325,
+     "best": false,
      "bettable": true
     }
    ],
@@ -18244,8 +18268,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.1201,
-   "mkt_p": 0.2273,
-   "edge": -0.1072,
+   "mkt_p": 0.2313,
+   "edge": -0.1112,
    "model_pt": 0.3252,
    "pt_price": null,
    "pt_book": null,
@@ -18256,15 +18280,15 @@
    "pt_book_prices": [],
    "best_price": 340,
    "best_book": "fanduel",
-   "worst_price": 340,
+   "worst_price": 325,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.004,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 57
+   "env": 58
   },
   {
    "book_prices": [
@@ -18373,7 +18397,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 70
+   "env": 60
   },
   {
    "book_prices": [
@@ -18464,7 +18488,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 70
+   "env": 62
   },
   {
    "book_prices": [
@@ -18553,9 +18577,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 14
+   "env": 79
   },
   {
    "book_prices": [
@@ -18567,7 +18591,7 @@
     },
     {
      "book": "fanatics",
-     "price": 310,
+     "price": 325,
      "best": false,
      "bettable": true
     }
@@ -18583,8 +18607,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.1172,
-   "mkt_p": 0.2382,
-   "edge": -0.121,
+   "mkt_p": 0.2339,
+   "edge": -0.1167,
    "model_pt": 0.3607,
    "pt_price": null,
    "pt_book": null,
@@ -18595,15 +18619,15 @@
    "pt_book_prices": [],
    "best_price": 330,
    "best_book": "fanduel",
-   "worst_price": 310,
+   "worst_price": 325,
    "n_books": 2,
-   "shop_gain": 0.0057,
+   "shop_gain": 0.0014,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 26
+   "env": 22
   },
   {
    "book_prices": [
@@ -18615,7 +18639,7 @@
     },
     {
      "book": "fanatics",
-     "price": 430,
+     "price": 450,
      "best": false,
      "bettable": true
     }
@@ -18631,8 +18655,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.1162,
-   "mkt_p": 0.1836,
-   "edge": -0.0674,
+   "mkt_p": 0.1802,
+   "edge": -0.064,
    "model_pt": 0.3983,
    "pt_price": null,
    "pt_book": null,
@@ -18643,15 +18667,15 @@
    "pt_book_prices": [],
    "best_price": 460,
    "best_book": "fanduel",
-   "worst_price": 430,
+   "worst_price": 450,
    "n_books": 2,
-   "shop_gain": 0.0051,
+   "shop_gain": 0.0016,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 32
+   "env": 35
   },
   {
    "book_prices": [
@@ -18827,7 +18851,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 2
+   "env": 1
   },
   {
    "book_prices": [
@@ -18839,8 +18863,8 @@
     },
     {
      "book": "fanatics",
-     "price": 600,
-     "best": false,
+     "price": 650,
+     "best": true,
      "bettable": true
     },
     {
@@ -18884,13 +18908,19 @@
    "model_pt": 0.4107,
    "pt_price": -105,
    "pt_book": "draftkings",
-   "pt_mkt_p": 0.5282,
+   "pt_mkt_p": 0.5169,
    "pt_fair": 0.4754,
    "pt_books": 6,
    "pt_edge": -0.0647,
    "pt_book_prices": [
     {
      "book": "draftkings",
+     "price": -105,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
      "price": -105,
      "best": true,
      "bettable": true
@@ -18904,12 +18934,6 @@
     {
      "book": "williamhill_us",
      "price": -109,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": -115,
      "best": false,
      "bettable": true
     },
@@ -18930,13 +18954,13 @@
    "best_book": "draftkings",
    "worst_price": 550,
    "n_books": 6,
-   "shop_gain": 0.0143,
+   "shop_gain": 0.0127,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 47
+   "env": 49
   },
   {
    "book_prices": [
@@ -19051,7 +19075,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 63
+   "env": 59
   },
   {
    "book_prices": [
@@ -19129,7 +19153,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 82
+   "env": 76
   },
   {
    "book_prices": [
@@ -19232,7 +19256,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 32
+   "env": 35
   },
   {
    "book_prices": [
@@ -19278,9 +19302,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 66
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 65
   },
   {
    "book_prices": [
@@ -19395,7 +19419,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 74
+   "env": 68
   },
   {
    "book_prices": [
@@ -19484,9 +19508,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 23
+   "env": 85
   },
   {
    "book_prices": [
@@ -19601,7 +19625,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 25
+   "env": 26
   },
   {
    "book_prices": [
@@ -19679,7 +19703,7 @@
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 47
+   "env": 50
   },
   {
    "book_prices": [
@@ -19757,7 +19781,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 67
+   "env": 69
   },
   {
    "book_prices": [
@@ -19814,10 +19838,10 @@
    "pp_min": 0.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1094,
+   "model_p": 0.1093,
    "mkt_p": 0.1111,
-   "edge": -0.0017,
-   "model_pt": 0.2745,
+   "edge": -0.0018,
+   "model_pt": 0.2743,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -19835,7 +19859,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 50
+   "env": 37
   },
   {
    "book_prices": [
@@ -19901,7 +19925,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 76
+   "env": 80
   },
   {
    "book_prices": [
@@ -19949,7 +19973,7 @@
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 12
+   "env": 8
   },
   {
    "book_prices": [
@@ -19957,6 +19981,12 @@
      "book": "fanduel",
      "price": 900,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
+     "best": false,
      "bettable": true
     },
     {
@@ -19974,12 +20004,6 @@
     {
      "book": "williamhill_us",
      "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 700,
      "best": false,
      "bettable": true
     },
@@ -20006,16 +20030,16 @@
    "pp_min": 0.1,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.1074,
+   "model_p": 0.1073,
    "mkt_p": 0.1176,
-   "edge": -0.0102,
-   "model_pt": 0.2435,
+   "edge": -0.0103,
+   "model_pt": 0.2433,
    "pt_price": 285,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.2597,
    "pt_fair": 0.2406,
    "pt_books": 1,
-   "pt_edge": 0.0029,
+   "pt_edge": 0.0027,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -20028,13 +20052,13 @@
    "best_book": "fanduel",
    "worst_price": 540,
    "n_books": 7,
-   "shop_gain": 0.0244,
+   "shop_gain": 0.0224,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 46
+   "env": 32
   },
   {
    "book_prices": [
@@ -20042,12 +20066,6 @@
      "book": "betmgm",
      "price": 1800,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1600,
-     "best": false,
      "bettable": true
     },
     {
@@ -20064,6 +20082,12 @@
     },
     {
      "book": "draftkings",
+     "price": 1400,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
      "price": 1400,
      "best": false,
      "bettable": true
@@ -20092,8 +20116,8 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.107,
-   "mkt_p": 0.0625,
-   "edge": 0.0445,
+   "mkt_p": 0.0667,
+   "edge": 0.0404,
    "model_pt": 0.2329,
    "pt_price": null,
    "pt_book": null,
@@ -20106,13 +20130,13 @@
    "best_book": "betmgm",
    "worst_price": 750,
    "n_books": 7,
-   "shop_gain": 0.0165,
+   "shop_gain": 0.0176,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 45
+   "env": 48
   },
   {
    "book_prices": [
@@ -20197,7 +20221,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 47
+   "env": 49
   },
   {
    "book_prices": [
@@ -20263,7 +20287,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 27
+   "env": 26
   },
   {
    "book_prices": [
@@ -20335,7 +20359,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 4
+   "env": 3
   },
   {
    "book_prices": [
@@ -20420,7 +20444,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 13
+   "env": 12
   },
   {
    "book_prices": [
@@ -20541,7 +20565,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 95
+   "env": 90
   },
   {
    "book_prices": [
@@ -20662,7 +20686,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 98
+   "env": 99
   },
   {
    "book_prices": [
@@ -20765,7 +20789,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 93
+   "env": 88
   },
   {
    "book_prices": [
@@ -20858,14 +20882,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "espnbet",
      "price": -115,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -115,
+     "book": "fanatics",
+     "price": -120,
      "best": false,
      "bettable": true
     },
@@ -20886,7 +20910,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 69
+   "env": 63
   },
   {
    "book_prices": [
@@ -20964,7 +20988,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 67
+   "env": 69
   },
   {
    "book_prices": [
@@ -21036,7 +21060,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 54
+   "env": 41
   },
   {
    "book_prices": [
@@ -21114,7 +21138,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 52
+   "env": 50
   },
   {
    "book_prices": [
@@ -21131,6 +21155,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 700,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
      "price": 700,
      "best": false,
@@ -21139,12 +21169,6 @@
     {
      "book": "williamhill_us",
      "price": 675,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 650,
      "best": false,
      "bettable": true
     },
@@ -21166,8 +21190,8 @@
    "implied_total": 2.87,
    "tt_source": "posted",
    "model_p": 0.1016,
-   "mkt_p": 0.127,
-   "edge": -0.0255,
+   "mkt_p": 0.125,
+   "edge": -0.0234,
    "model_pt": 0.2911,
    "pt_price": null,
    "pt_book": null,
@@ -21180,13 +21204,13 @@
    "best_book": "fanduel",
    "worst_price": 650,
    "n_books": 6,
-   "shop_gain": 0.0096,
+   "shop_gain": 0.0082,
    "soft_best": true,
    "thin": true,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 25
+   "env": 18
   },
   {
    "book_prices": [
@@ -21264,7 +21288,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 91
+   "env": 86
   },
   {
    "book_prices": [
@@ -21294,7 +21318,7 @@
     },
     {
      "book": "fanatics",
-     "price": 900,
+     "price": 800,
      "best": false,
      "bettable": true
     },
@@ -21343,13 +21367,13 @@
    "best_book": "betmgm",
    "worst_price": 700,
    "n_books": 7,
-   "shop_gain": 0.0235,
+   "shop_gain": 0.0251,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 31
+   "env": 24
   },
   {
    "book_prices": [
@@ -21434,7 +21458,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 49
+   "env": 41
   },
   {
    "book_prices": [
@@ -21513,92 +21537,7 @@
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 51
-  },
-  {
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 575,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 575,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 510,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Joel Armia",
-   "pos": "R",
-   "team": "LAK",
-   "opp": "CBJ",
-   "game": "LAK@CBJ",
-   "commence": "2026-12-20T00:10:00Z",
-   "gp": 32,
-   "pp_min": 0.4,
-   "implied_total": 2.89,
-   "tt_source": "posted",
-   "model_p": 0.0977,
-   "mkt_p": 0.1481,
-   "edge": -0.0505,
-   "model_pt": 0.2913,
-   "pt_price": 265,
-   "pt_book": "ballybet",
-   "pt_mkt_p": 0.274,
-   "pt_fair": 0.2533,
-   "pt_books": 1,
-   "pt_edge": 0.038,
-   "pt_book_prices": [
-    {
-     "book": "ballybet",
-     "price": 265,
-     "best": true,
-     "bettable": true
-    }
-   ],
-   "best_price": 700,
-   "best_book": "betmgm",
-   "worst_price": 510,
-   "n_books": 7,
-   "shop_gain": 0.023,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "C. Talbot",
-   "opp_goalie_sv": 0.8833,
-   "opp_pen60": 7.77,
-   "env": 52
+   "env": 53
   },
   {
    "book_prices": [
@@ -21609,15 +21548,15 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "espnbet",
      "price": 1000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 1000,
-     "best": true,
+     "book": "fanatics",
+     "price": 900,
+     "best": false,
      "bettable": true
     },
     {
@@ -21677,13 +21616,13 @@
    "best_book": "draftkings",
    "worst_price": 600,
    "n_books": 7,
-   "shop_gain": 0.0134,
+   "shop_gain": 0.0147,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 48
+   "env": 39
   },
   {
    "book_prices": [
@@ -21774,7 +21713,92 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 18
+   "env": 16
+  },
+  {
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 700,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 600,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 575,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 575,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 550,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 550,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 510,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Joel Armia",
+   "pos": "R",
+   "team": "LAK",
+   "opp": "CBJ",
+   "game": "LAK@CBJ",
+   "commence": "2026-12-20T00:10:00Z",
+   "gp": 32,
+   "pp_min": 0.4,
+   "implied_total": 2.89,
+   "tt_source": "posted",
+   "model_p": 0.0976,
+   "mkt_p": 0.1481,
+   "edge": -0.0505,
+   "model_pt": 0.2911,
+   "pt_price": 265,
+   "pt_book": "ballybet",
+   "pt_mkt_p": 0.274,
+   "pt_fair": 0.2533,
+   "pt_books": 1,
+   "pt_edge": 0.0378,
+   "pt_book_prices": [
+    {
+     "book": "ballybet",
+     "price": 265,
+     "best": true,
+     "bettable": true
+    }
+   ],
+   "best_price": 700,
+   "best_book": "betmgm",
+   "worst_price": 510,
+   "n_books": 7,
+   "shop_gain": 0.023,
+   "soft_best": false,
+   "thin": false,
+   "opp_goalie": "C. Talbot",
+   "opp_goalie_sv": 0.8833,
+   "opp_pen60": 7.77,
+   "env": 39
   },
   {
    "book_prices": [
@@ -21853,128 +21877,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 7
-  },
-  {
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 850,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 575,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Brandt Clarke",
-   "pos": "D",
-   "team": "LAK",
-   "opp": "CBJ",
-   "game": "LAK@CBJ",
-   "commence": "2026-12-20T00:10:00Z",
-   "gp": 32,
-   "pp_min": 2.4,
-   "implied_total": 2.89,
-   "tt_source": "posted",
-   "model_p": 0.0965,
-   "mkt_p": 0.1176,
-   "edge": -0.0212,
-   "model_pt": 0.3844,
-   "pt_price": 120,
-   "pt_book": "betmgm",
-   "pt_mkt_p": 0.4608,
-   "pt_fair": 0.4412,
-   "pt_books": 7,
-   "pt_edge": -0.0568,
-   "pt_book_prices": [
-    {
-     "book": "betmgm",
-     "price": 120,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 120,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 118,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 117,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 115,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 110,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 110,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "best_price": 850,
-   "best_book": "betmgm",
-   "worst_price": 575,
-   "n_books": 7,
-   "shop_gain": 0.0171,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "C. Talbot",
-   "opp_goalie_sv": 0.8833,
-   "opp_pen60": 7.77,
-   "env": 79
+   "env": 4
   },
   {
    "book_prices": [
@@ -22052,7 +21955,128 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 62
+   "env": 54
+  },
+  {
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": 850,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 700,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 575,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Brandt Clarke",
+   "pos": "D",
+   "team": "LAK",
+   "opp": "CBJ",
+   "game": "LAK@CBJ",
+   "commence": "2026-12-20T00:10:00Z",
+   "gp": 32,
+   "pp_min": 2.4,
+   "implied_total": 2.89,
+   "tt_source": "posted",
+   "model_p": 0.0964,
+   "mkt_p": 0.1176,
+   "edge": -0.0212,
+   "model_pt": 0.3841,
+   "pt_price": 120,
+   "pt_book": "betmgm",
+   "pt_mkt_p": 0.4608,
+   "pt_fair": 0.4412,
+   "pt_books": 7,
+   "pt_edge": -0.057,
+   "pt_book_prices": [
+    {
+     "book": "betmgm",
+     "price": 120,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 120,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 118,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 117,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "best_price": 850,
+   "best_book": "betmgm",
+   "worst_price": 575,
+   "n_books": 7,
+   "shop_gain": 0.0151,
+   "soft_best": false,
+   "thin": false,
+   "opp_goalie": "C. Talbot",
+   "opp_goalie_sv": 0.8833,
+   "opp_pen60": 7.77,
+   "env": 71
   },
   {
    "book_prices": [
@@ -22101,7 +22125,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 75
+   "env": 79
   },
   {
    "book_prices": [
@@ -22113,7 +22137,7 @@
     },
     {
      "book": "fanatics",
-     "price": 430,
+     "price": 450,
      "best": false,
      "bettable": true
     }
@@ -22129,8 +22153,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0955,
-   "mkt_p": 0.1805,
-   "edge": -0.0851,
+   "mkt_p": 0.1771,
+   "edge": -0.0816,
    "model_pt": 0.2349,
    "pt_price": null,
    "pt_book": null,
@@ -22141,15 +22165,15 @@
    "pt_book_prices": [],
    "best_price": 480,
    "best_book": "fanduel",
-   "worst_price": 430,
+   "worst_price": 450,
    "n_books": 2,
-   "shop_gain": 0.0081,
+   "shop_gain": 0.0047,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 39
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 60
   },
   {
    "book_prices": [
@@ -22221,7 +22245,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 62
+   "env": 52
   },
   {
    "book_prices": [
@@ -22299,7 +22323,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 15
+   "env": 9
   },
   {
    "book_prices": [
@@ -22311,8 +22335,8 @@
     },
     {
      "book": "fanatics",
-     "price": 800,
-     "best": true,
+     "price": 700,
+     "best": false,
      "bettable": true
     }
    ],
@@ -22327,8 +22351,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0937,
-   "mkt_p": 0.1111,
-   "edge": -0.0174,
+   "mkt_p": 0.1181,
+   "edge": -0.0243,
    "model_pt": 0.2393,
    "pt_price": null,
    "pt_book": null,
@@ -22339,18 +22363,24 @@
    "pt_book_prices": [],
    "best_price": 800,
    "best_book": "fanduel",
-   "worst_price": 800,
+   "worst_price": 700,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0069,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 23
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 56
   },
   {
    "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 575,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "ballybet",
      "price": 575,
@@ -22366,12 +22396,6 @@
     {
      "book": "fanduel",
      "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 525,
      "best": false,
      "bettable": true
     },
@@ -22405,8 +22429,8 @@
    "implied_total": 3.86,
    "tt_source": "posted",
    "model_p": 0.0935,
-   "mkt_p": 0.16,
-   "edge": -0.0665,
+   "mkt_p": 0.1538,
+   "edge": -0.0603,
    "model_pt": 0.3704,
    "pt_price": 125,
    "pt_book": "draftkings",
@@ -22459,10 +22483,10 @@
     }
    ],
    "best_price": 575,
-   "best_book": "ballybet",
+   "best_book": "fanatics",
    "worst_price": 500,
    "n_books": 7,
-   "shop_gain": 0.0103,
+   "shop_gain": 0.0086,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "J. Swayman",
@@ -22553,7 +22577,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 10
+   "env": 11
   },
   {
    "book_prices": [
@@ -22668,7 +22692,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 79
+   "env": 84
   },
   {
    "book_prices": [
@@ -22753,7 +22777,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 62
+   "env": 52
   },
   {
    "book_prices": [
@@ -22868,7 +22892,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 2
+   "env": 1
   },
   {
    "book_prices": [
@@ -22946,7 +22970,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 64
+   "env": 66
   },
   {
    "book_prices": [
@@ -23109,7 +23133,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 18
+   "env": 14
   },
   {
    "book_prices": [
@@ -23187,7 +23211,7 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 26
+   "env": 17
   },
   {
    "book_prices": [
@@ -23199,8 +23223,8 @@
     },
     {
      "book": "fanatics",
-     "price": 800,
-     "best": true,
+     "price": 700,
+     "best": false,
      "bettable": true
     }
    ],
@@ -23215,8 +23239,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.0901,
-   "mkt_p": 0.1111,
-   "edge": -0.021,
+   "mkt_p": 0.1181,
+   "edge": -0.028,
    "model_pt": 0.4162,
    "pt_price": null,
    "pt_book": null,
@@ -23227,15 +23251,93 @@
    "pt_book_prices": [],
    "best_price": 800,
    "best_book": "fanduel",
-   "worst_price": 800,
+   "worst_price": 700,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0069,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 61
+   "env": 62
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 700,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Owen Michaels",
+   "pos": "R",
+   "team": "EDM",
+   "opp": "UTA",
+   "game": "UTA@EDM",
+   "commence": "2026-12-19T20:40:00Z",
+   "gp": 37,
+   "pp_min": 0.3,
+   "implied_total": 3.07,
+   "tt_source": "posted",
+   "model_p": 0.0896,
+   "mkt_p": 0.1053,
+   "edge": -0.0157,
+   "model_pt": 0.1963,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 1100,
+   "best_book": "draftkings",
+   "worst_price": 700,
+   "n_books": 7,
+   "shop_gain": 0.0209,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "K. Vejmelka",
+   "opp_goalie_sv": 0.8961,
+   "opp_pen60": 9.22,
+   "env": 34
   },
   {
    "book_prices": [
@@ -23304,12 +23406,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 135,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "williamhill_us",
      "price": 135,
      "best": true,
@@ -23319,6 +23415,12 @@
      "book": "espnbet",
      "price": 135,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 130,
+     "best": false,
      "bettable": true
     },
     {
@@ -23338,7 +23440,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 63
+   "env": 56
   },
   {
    "book_prices": [
@@ -23350,73 +23452,86 @@
     },
     {
      "book": "fanatics",
-     "price": 900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 900,
+     "price": 1000,
      "best": false,
      "bettable": true
     },
     {
      "book": "williamhill_us",
-     "price": 850,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 850,
+     "price": 1000,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 800,
+     "price": 1000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 950,
      "best": false,
      "bettable": true
     },
     {
      "book": "ballybet",
-     "price": 700,
+     "price": 650,
      "best": false,
      "bettable": true
     }
    ],
-   "player": "Owen Michaels",
-   "pos": "R",
+   "player": "Mattias Ekholm",
+   "pos": "D",
    "team": "EDM",
    "opp": "UTA",
    "game": "UTA@EDM",
    "commence": "2026-12-19T20:40:00Z",
-   "gp": 37,
-   "pp_min": 0.3,
-   "implied_total": 3.05,
+   "gp": 35,
+   "pp_min": 0.4,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.0891,
-   "mkt_p": 0.1053,
-   "edge": -0.0162,
-   "model_pt": 0.1952,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
+   "model_p": 0.089,
+   "mkt_p": 0.0909,
+   "edge": -0.0019,
+   "model_pt": 0.3105,
+   "pt_price": 200,
+   "pt_book": "betmgm",
+   "pt_mkt_p": 0.3627,
+   "pt_fair": 0.3379,
+   "pt_books": 2,
+   "pt_edge": -0.0274,
+   "pt_book_prices": [
+    {
+     "book": "betmgm",
+     "price": 200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 155,
+     "best": false,
+     "bettable": true
+    }
+   ],
    "best_price": 1100,
    "best_book": "draftkings",
-   "worst_price": 700,
+   "worst_price": 650,
    "n_books": 7,
-   "shop_gain": 0.0209,
+   "shop_gain": 0.0132,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 38
+   "env": 37
   },
   {
    "book_prices": [
@@ -23494,98 +23609,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 43
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1100,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 950,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 650,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Mattias Ekholm",
-   "pos": "D",
-   "team": "EDM",
-   "opp": "UTA",
-   "game": "UTA@EDM",
-   "commence": "2026-12-19T20:40:00Z",
-   "gp": 35,
-   "pp_min": 0.4,
-   "implied_total": 3.05,
-   "tt_source": "posted",
-   "model_p": 0.0885,
-   "mkt_p": 0.0909,
-   "edge": -0.0024,
-   "model_pt": 0.309,
-   "pt_price": 200,
-   "pt_book": "betmgm",
-   "pt_mkt_p": 0.3627,
-   "pt_fair": 0.3379,
-   "pt_books": 2,
-   "pt_edge": -0.0289,
-   "pt_book_prices": [
-    {
-     "book": "betmgm",
-     "price": 200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 155,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "best_price": 1100,
-   "best_book": "draftkings",
-   "worst_price": 650,
-   "n_books": 7,
-   "shop_gain": 0.0132,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "K. Vejmelka",
-   "opp_goalie_sv": 0.8961,
-   "opp_pen60": 9.22,
-   "env": 42
+   "env": 39
   },
   {
    "book_prices": [
@@ -23670,7 +23694,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 47
+   "env": 44
   },
   {
    "book_prices": [
@@ -23712,7 +23736,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 99
+   "env": 97
   },
   {
    "book_prices": [
@@ -23726,12 +23750,6 @@
      "book": "espnbet",
      "price": 1100,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1000,
-     "best": false,
      "bettable": true
     },
     {
@@ -23753,6 +23771,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "ballybet",
      "price": 600,
      "best": false,
@@ -23770,8 +23794,8 @@
    "implied_total": 2.93,
    "tt_source": "posted",
    "model_p": 0.0874,
-   "mkt_p": 0.0909,
-   "edge": -0.0035,
+   "mkt_p": 0.0952,
+   "edge": -0.0078,
    "model_pt": 0.2895,
    "pt_price": null,
    "pt_book": null,
@@ -23784,13 +23808,13 @@
    "best_book": "betmgm",
    "worst_price": 600,
    "n_books": 7,
-   "shop_gain": 0.0141,
+   "shop_gain": 0.0154,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 34
+   "env": 24
   },
   {
    "book_prices": [
@@ -23875,7 +23899,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 53
+   "env": 47
   },
   {
    "book_prices": [
@@ -23898,14 +23922,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "espnbet",
      "price": 900,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 900,
+     "book": "fanatics",
+     "price": 800,
      "best": false,
      "bettable": true
     },
@@ -23947,26 +23971,26 @@
    "best_book": "betmgm",
    "worst_price": 725,
    "n_books": 7,
-   "shop_gain": 0.0377,
+   "shop_gain": 0.0393,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 28
+   "env": 21
   },
   {
    "book_prices": [
     {
      "book": "fanatics",
-     "price": 525,
+     "price": 575,
      "best": true,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": 525,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -24003,17 +24027,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 525,
+   "best_price": 575,
    "best_book": "fanatics",
    "worst_price": 500,
    "n_books": 4,
-   "shop_gain": 0.0033,
+   "shop_gain": 0.0122,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 17
+   "env": 14
   },
   {
    "book_prices": [
@@ -24085,7 +24109,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 35
+   "env": 23
   },
   {
    "book_prices": [
@@ -24102,14 +24126,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 430,
+     "book": "williamhill_us",
+     "price": 425,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 425,
+     "book": "fanatics",
+     "price": 410,
      "best": false,
      "bettable": true
     },
@@ -24137,12 +24161,12 @@
    "implied_total": 2.63,
    "tt_source": "posted",
    "model_p": 0.0853,
-   "mkt_p": 0.1896,
-   "edge": -0.1043,
+   "mkt_p": 0.1933,
+   "edge": -0.108,
    "model_pt": 0.286,
    "pt_price": 152,
    "pt_book": "williamhill_us",
-   "pt_mkt_p": 0.4,
+   "pt_mkt_p": 0.4082,
    "pt_fair": 0.375,
    "pt_books": 5,
    "pt_edge": -0.089,
@@ -24161,7 +24185,7 @@
     },
     {
      "book": "fanatics",
-     "price": 150,
+     "price": 145,
      "best": false,
      "bettable": true
     },
@@ -24182,13 +24206,13 @@
    "best_book": "ballybet",
    "worst_price": 375,
    "n_books": 6,
-   "shop_gain": 0.0169,
+   "shop_gain": 0.0182,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 19
+   "env": 15
   },
   {
    "book_prices": [
@@ -24320,7 +24344,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 17
+   "env": 13
   },
   {
    "book_prices": [
@@ -24331,14 +24355,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 500,
-     "best": true,
+     "book": "fanduel",
+     "price": 460,
+     "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 460,
+     "book": "fanatics",
+     "price": 450,
      "best": false,
      "bettable": true
     },
@@ -24383,7 +24407,7 @@
    "model_pt": 0.3477,
    "pt_price": 155,
    "pt_book": "draftkings",
-   "pt_mkt_p": 0.3961,
+   "pt_mkt_p": 0.4,
    "pt_fair": 0.3759,
    "pt_books": 6,
    "pt_edge": -0.0283,
@@ -24395,15 +24419,15 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "ballybet",
      "price": 155,
      "best": true,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 155,
-     "best": true,
+     "book": "fanatics",
+     "price": 150,
+     "best": false,
      "bettable": true
     },
     {
@@ -24429,13 +24453,13 @@
    "best_book": "draftkings",
    "worst_price": 390,
    "n_books": 7,
-   "shop_gain": 0.0148,
+   "shop_gain": 0.0169,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 54
+   "env": 47
   },
   {
    "book_prices": [
@@ -24452,14 +24476,14 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "fanduel",
      "price": 850,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 850,
+     "book": "fanatics",
+     "price": 800,
      "best": false,
      "bettable": true
     },
@@ -24492,16 +24516,16 @@
    "pp_min": 0.3,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.0837,
-   "mkt_p": 0.1053,
-   "edge": -0.0216,
-   "model_pt": 0.2673,
+   "model_p": 0.0836,
+   "mkt_p": 0.1111,
+   "edge": -0.0275,
+   "model_pt": 0.2671,
    "pt_price": 255,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.2817,
    "pt_fair": 0.2604,
    "pt_books": 1,
-   "pt_edge": 0.0069,
+   "pt_edge": 0.0067,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -24514,13 +24538,13 @@
    "best_book": "draftkings",
    "worst_price": 540,
    "n_books": 7,
-   "shop_gain": 0.0212,
+   "shop_gain": 0.022,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 50
+   "env": 37
   },
   {
    "book_prices": [
@@ -24592,19 +24616,19 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 19
+   "env": 15
   },
   {
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 1500,
+     "book": "fanatics",
+     "price": 1600,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1400,
+     "book": "fanduel",
+     "price": 1500,
      "best": false,
      "bettable": true
     }
@@ -24620,8 +24644,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0816,
-   "mkt_p": 0.0646,
-   "edge": 0.017,
+   "mkt_p": 0.0607,
+   "edge": 0.0209,
    "model_pt": 0.2,
    "pt_price": null,
    "pt_book": null,
@@ -24630,17 +24654,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1500,
-   "best_book": "fanduel",
-   "worst_price": 1400,
+   "best_price": 1600,
+   "best_book": "fanatics",
+   "worst_price": 1500,
    "n_books": 2,
-   "shop_gain": 0.0021,
-   "soft_best": true,
+   "shop_gain": 0.0018,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 1
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 42
   },
   {
    "book_prices": [
@@ -24712,7 +24736,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 82
+   "env": 76
   },
   {
    "book_prices": [
@@ -24797,7 +24821,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 6
+   "env": 2
   },
   {
    "book_prices": [
@@ -24869,7 +24893,7 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 19
+   "env": 15
   },
   {
    "book_prices": [
@@ -24984,7 +25008,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 8
+   "env": 5
   },
   {
    "book_prices": [
@@ -24996,8 +25020,8 @@
     },
     {
      "book": "fanatics",
-     "price": 700,
-     "best": true,
+     "price": 650,
+     "best": false,
      "bettable": true
     }
    ],
@@ -25012,8 +25036,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.079,
-   "mkt_p": 0.125,
-   "edge": -0.046,
+   "mkt_p": 0.1292,
+   "edge": -0.0501,
    "model_pt": 0.2025,
    "pt_price": null,
    "pt_book": null,
@@ -25024,15 +25048,15 @@
    "pt_book_prices": [],
    "best_price": 700,
    "best_book": "fanduel",
-   "worst_price": 700,
+   "worst_price": 650,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0042,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 14
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 52
   },
   {
    "book_prices": [
@@ -25044,7 +25068,7 @@
     },
     {
      "book": "fanatics",
-     "price": 600,
+     "price": 650,
      "best": false,
      "bettable": true
     }
@@ -25060,8 +25084,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.079,
-   "mkt_p": 0.1339,
-   "edge": -0.0549,
+   "mkt_p": 0.1292,
+   "edge": -0.0501,
    "model_pt": 0.2081,
    "pt_price": null,
    "pt_book": null,
@@ -25072,15 +25096,15 @@
    "pt_book_prices": [],
    "best_price": 700,
    "best_book": "fanduel",
-   "worst_price": 600,
+   "worst_price": 650,
    "n_books": 2,
-   "shop_gain": 0.0089,
+   "shop_gain": 0.0042,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 23
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 56
   },
   {
    "book_prices": [
@@ -25236,7 +25260,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 35
+   "env": 38
   },
   {
    "book_prices": [
@@ -25321,7 +25345,85 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 24
+   "env": 20
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 950,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 600,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 550,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Alex Formenton",
+   "pos": "L",
+   "team": "EDM",
+   "opp": "UTA",
+   "game": "UTA@EDM",
+   "commence": "2026-12-19T20:40:00Z",
+   "gp": 37,
+   "pp_min": 0.2,
+   "implied_total": 3.07,
+   "tt_source": "posted",
+   "model_p": 0.0786,
+   "mkt_p": 0.1111,
+   "edge": -0.0325,
+   "model_pt": 0.2074,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 950,
+   "best_book": "draftkings",
+   "worst_price": 550,
+   "n_books": 7,
+   "shop_gain": 0.0234,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "K. Vejmelka",
+   "opp_goalie_sv": 0.8961,
+   "opp_pen60": 9.22,
+   "env": 31
   },
   {
    "book_prices": [
@@ -25406,7 +25508,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 37
+   "env": 30
   },
   {
    "book_prices": [
@@ -25418,7 +25520,7 @@
     },
     {
      "book": "fanatics",
-     "price": 1900,
+     "price": 1800,
      "best": false,
      "bettable": true
     }
@@ -25434,8 +25536,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.0783,
-   "mkt_p": 0.0488,
-   "edge": 0.0295,
+   "mkt_p": 0.0501,
+   "edge": 0.0282,
    "model_pt": 0.249,
    "pt_price": null,
    "pt_book": null,
@@ -25446,93 +25548,15 @@
    "pt_book_prices": [],
    "best_price": 2000,
    "best_book": "fanduel",
-   "worst_price": 1900,
+   "worst_price": 1800,
    "n_books": 2,
-   "shop_gain": 0.0012,
+   "shop_gain": 0.0025,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 12
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 950,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 850,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Alex Formenton",
-   "pos": "L",
-   "team": "EDM",
-   "opp": "UTA",
-   "game": "UTA@EDM",
-   "commence": "2026-12-19T20:40:00Z",
-   "gp": 37,
-   "pp_min": 0.2,
-   "implied_total": 3.05,
-   "tt_source": "posted",
-   "model_p": 0.0782,
-   "mkt_p": 0.1111,
-   "edge": -0.0329,
-   "model_pt": 0.2064,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
-   "best_price": 950,
-   "best_book": "draftkings",
-   "worst_price": 550,
-   "n_books": 7,
-   "shop_gain": 0.0234,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "K. Vejmelka",
-   "opp_goalie_sv": 0.8961,
-   "opp_pen60": 9.22,
-   "env": 34
+   "env": 8
   },
   {
    "book_prices": [
@@ -25610,7 +25634,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 9
+   "env": 5
   },
   {
    "book_prices": [
@@ -25689,7 +25713,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 39
+   "env": 26
   },
   {
    "book_prices": [
@@ -25755,26 +25779,26 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 13
+   "env": 9
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 2500,
+     "book": "draftkings",
+     "price": 2200,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": 2200,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": 2200,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -25817,17 +25841,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2500,
-   "best_book": "fanatics",
+   "best_price": 2200,
+   "best_book": "draftkings",
    "worst_price": 950,
    "n_books": 6,
-   "shop_gain": 0.0165,
-   "soft_best": false,
+   "shop_gain": 0.0123,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 46
+   "env": 35
   },
   {
    "book_prices": [
@@ -25946,9 +25970,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 65
+   "env": 97
   },
   {
    "book_prices": [
@@ -25990,7 +26014,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 4
+   "env": 5
   },
   {
    "book_prices": [
@@ -26002,8 +26026,8 @@
     },
     {
      "book": "fanatics",
-     "price": 2000,
-     "best": true,
+     "price": 1900,
+     "best": false,
      "bettable": true
     },
     {
@@ -26056,13 +26080,13 @@
    "best_book": "draftkings",
    "worst_price": 900,
    "n_books": 6,
-   "shop_gain": 0.0139,
+   "shop_gain": 0.0143,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 4
+   "env": 3
   },
   {
    "book_prices": [
@@ -26147,7 +26171,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 56
+   "env": 54
   },
   {
    "book_prices": [
@@ -26226,7 +26250,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 69
+   "env": 64
   },
   {
    "book_prices": [
@@ -26268,7 +26292,7 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 21
+   "env": 13
   },
   {
    "book_prices": [
@@ -26346,7 +26370,7 @@
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 29
+   "env": 21
   },
   {
    "book_prices": [
@@ -26424,7 +26448,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 81
+   "env": 75
   },
   {
    "book_prices": [
@@ -26539,7 +26563,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 24
+   "env": 20
   },
   {
    "book_prices": [
@@ -26624,7 +26648,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 13
+   "env": 9
   },
   {
    "book_prices": [
@@ -26702,7 +26726,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 37
+   "env": 30
   },
   {
    "book_prices": [
@@ -26778,9 +26802,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 10
+   "env": 77
   },
   {
    "book_prices": [
@@ -26858,7 +26882,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 33
+   "env": 32
   },
   {
    "book_prices": [
@@ -26870,8 +26894,8 @@
     },
     {
      "book": "fanatics",
-     "price": 700,
-     "best": false,
+     "price": 800,
+     "best": true,
      "bettable": true
     }
    ],
@@ -26886,8 +26910,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0692,
-   "mkt_p": 0.1181,
-   "edge": -0.0489,
+   "mkt_p": 0.1111,
+   "edge": -0.0419,
    "model_pt": 0.2897,
    "pt_price": null,
    "pt_book": null,
@@ -26898,15 +26922,15 @@
    "pt_book_prices": [],
    "best_price": 800,
    "best_book": "fanduel",
-   "worst_price": 700,
+   "worst_price": 800,
    "n_books": 2,
-   "shop_gain": 0.0069,
+   "shop_gain": 0.0,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 83
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 73
   },
   {
    "book_prices": [
@@ -26961,12 +26985,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 27,
    "pp_min": 0.1,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.0688,
+   "model_p": 0.0691,
    "mkt_p": 0.1111,
-   "edge": -0.0423,
-   "model_pt": 0.2101,
+   "edge": -0.042,
+   "model_pt": 0.2111,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -26984,7 +27008,85 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 32
+   "env": 28
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 950,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 700,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 600,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Mathieu Joseph",
+   "pos": "R",
+   "team": "EDM",
+   "opp": "UTA",
+   "game": "UTA@EDM",
+   "commence": "2026-12-19T20:40:00Z",
+   "gp": 37,
+   "pp_min": 0.0,
+   "implied_total": 3.07,
+   "tt_source": "posted",
+   "model_p": 0.069,
+   "mkt_p": 0.1,
+   "edge": -0.031,
+   "model_pt": 0.2348,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 1000,
+   "best_book": "draftkings",
+   "worst_price": 600,
+   "n_books": 7,
+   "shop_gain": 0.0155,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "K. Vejmelka",
+   "opp_goalie_sv": 0.8961,
+   "opp_pen60": 9.22,
+   "env": 25
   },
   {
    "book_prices": [
@@ -27056,85 +27158,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 54
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 950,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Mathieu Joseph",
-   "pos": "R",
-   "team": "EDM",
-   "opp": "UTA",
-   "game": "UTA@EDM",
-   "commence": "2026-12-19T20:40:00Z",
-   "gp": 37,
-   "pp_min": 0.0,
-   "implied_total": 3.05,
-   "tt_source": "posted",
-   "model_p": 0.0686,
-   "mkt_p": 0.1,
-   "edge": -0.0314,
-   "model_pt": 0.2336,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
-   "best_price": 1000,
-   "best_book": "draftkings",
-   "worst_price": 600,
-   "n_books": 7,
-   "shop_gain": 0.0155,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "K. Vejmelka",
-   "opp_goalie_sv": 0.8961,
-   "opp_pen60": 9.22,
-   "env": 30
+   "env": 41
   },
   {
    "book_prices": [
@@ -27212,25 +27236,25 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 58
+   "env": 57
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 1900,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 1800,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 1800,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1700,
      "best": false,
      "bettable": true
     },
@@ -27264,8 +27288,8 @@
    "implied_total": 2.63,
    "tt_source": "posted",
    "model_p": 0.0685,
-   "mkt_p": 0.0541,
-   "edge": 0.0144,
+   "mkt_p": 0.0556,
+   "edge": 0.013,
    "model_pt": 0.2673,
    "pt_price": null,
    "pt_book": null,
@@ -27274,36 +27298,36 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1900,
-   "best_book": "fanatics",
+   "best_price": 1800,
+   "best_book": "draftkings",
    "worst_price": 900,
    "n_books": 6,
-   "shop_gain": 0.0111,
-   "soft_best": false,
+   "shop_gain": 0.0094,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 9
+   "env": 7
   },
   {
    "book_prices": [
     {
      "book": "fanatics",
-     "price": 2000,
+     "price": 2200,
      "best": true,
      "bettable": true
     },
     {
      "book": "williamhill_us",
      "price": 2000,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 2000,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -27346,17 +27370,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2000,
+   "best_price": 2200,
    "best_book": "fanatics",
    "worst_price": 850,
    "n_books": 6,
-   "shop_gain": 0.0108,
+   "shop_gain": 0.0143,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 39
+   "env": 26
   },
   {
    "book_prices": [
@@ -27434,7 +27458,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 8
+   "env": 4
   },
   {
    "book_prices": [
@@ -27512,7 +27536,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 58
+   "env": 49
   },
   {
    "book_prices": [
@@ -27590,7 +27614,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 54
+   "env": 41
   },
   {
    "book_prices": [
@@ -27662,7 +27686,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 80
+   "env": 73
   },
   {
    "book_prices": [
@@ -27740,20 +27764,14 @@
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 15
+   "env": 9
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 2100,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -27765,6 +27783,12 @@
     {
      "book": "espnbet",
      "price": 2000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1900,
      "best": false,
      "bettable": true
     },
@@ -27792,8 +27816,8 @@
    "implied_total": 3.02,
    "tt_source": "posted",
    "model_p": 0.0646,
-   "mkt_p": 0.0476,
-   "edge": 0.017,
+   "mkt_p": 0.0488,
+   "edge": 0.0158,
    "model_pt": 0.1447,
    "pt_price": null,
    "pt_book": null,
@@ -27802,17 +27826,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2200,
-   "best_book": "fanatics",
+   "best_price": 2100,
+   "best_book": "fanduel",
    "worst_price": 750,
    "n_books": 6,
-   "shop_gain": 0.0152,
-   "soft_best": false,
+   "shop_gain": 0.0143,
+   "soft_best": true,
    "thin": true,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 42
+   "env": 28
   },
   {
    "book_prices": [
@@ -27895,9 +27919,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 17
+   "env": 81
   },
   {
    "book_prices": [
@@ -27939,20 +27963,20 @@
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 10
+   "env": 8
   },
   {
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 2500,
+     "book": "fanatics",
+     "price": 2800,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "draftkings",
      "price": 2500,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -28001,17 +28025,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2500,
-   "best_book": "draftkings",
+   "best_price": 2800,
+   "best_book": "fanatics",
    "worst_price": 800,
    "n_books": 6,
-   "shop_gain": 0.0153,
-   "soft_best": true,
+   "shop_gain": 0.0186,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 26
+   "env": 17
   },
   {
    "book_prices": [
@@ -28096,7 +28120,7 @@
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 49
+   "env": 51
   },
   {
    "book_prices": [
@@ -28142,21 +28166,21 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 1
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 42
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 1600,
+     "book": "fanduel",
+     "price": 1500,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 1500,
+     "book": "fanatics",
+     "price": 1400,
      "best": false,
      "bettable": true
     }
@@ -28172,8 +28196,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.0612,
-   "mkt_p": 0.0607,
-   "edge": 0.0006,
+   "mkt_p": 0.0646,
+   "edge": -0.0034,
    "model_pt": 0.2461,
    "pt_price": null,
    "pt_book": null,
@@ -28182,30 +28206,30 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1600,
-   "best_book": "fanatics",
-   "worst_price": 1500,
+   "best_price": 1500,
+   "best_book": "fanduel",
+   "worst_price": 1400,
    "n_books": 2,
-   "shop_gain": 0.0018,
-   "soft_best": false,
+   "shop_gain": 0.0021,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 21
+   "env": 18
   },
   {
    "book_prices": [
     {
-     "book": "fanduel",
+     "book": "fanatics",
      "price": 2200,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1800,
-     "best": false,
+     "book": "fanduel",
+     "price": 2200,
+     "best": true,
      "bettable": true
     },
     {
@@ -28249,10 +28273,10 @@
    "pp_min": 0.0,
    "implied_total": 2.89,
    "tt_source": "posted",
-   "model_p": 0.0609,
+   "model_p": 0.0608,
    "mkt_p": 0.0526,
    "edge": 0.0082,
-   "model_pt": 0.1781,
+   "model_pt": 0.178,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -28261,136 +28285,16 @@
    "pt_edge": null,
    "pt_book_prices": [],
    "best_price": 2200,
-   "best_book": "fanduel",
+   "best_book": "fanatics",
    "worst_price": 850,
    "n_books": 7,
-   "shop_gain": 0.0165,
-   "soft_best": true,
+   "shop_gain": 0.0151,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 44
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 650,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Tanner Jeannot",
-   "pos": "L",
-   "team": "BOS",
-   "opp": "NJD",
-   "game": "BOS@NJD",
-   "commence": "2026-12-19T17:10:00Z",
-   "gp": 33,
-   "pp_min": 0.1,
-   "implied_total": 2.87,
-   "tt_source": "posted",
-   "model_p": 0.059,
-   "mkt_p": 0.0909,
-   "edge": -0.0319,
-   "model_pt": 0.2153,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
-   "best_price": 1000,
-   "best_book": "draftkings",
-   "worst_price": 650,
-   "n_books": 7,
-   "shop_gain": 0.0112,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "C. Hellebuyck",
-   "opp_goalie_sv": 0.8953,
-   "opp_pen60": 7.28,
-   "env": 15
-  },
-  {
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": 1600,
-     "best": true,
-     "bettable": true
-    }
-   ],
-   "player": "Will Borgen",
-   "pos": "D",
-   "team": "BOS",
-   "opp": "NJD",
-   "game": "BOS@NJD",
-   "commence": "2026-12-19T17:10:00Z",
-   "gp": 33,
-   "pp_min": 0.1,
-   "implied_total": 2.87,
-   "tt_source": "posted",
-   "model_p": 0.059,
-   "mkt_p": 0.0588,
-   "edge": 0.0002,
-   "model_pt": 0.1633,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
-   "best_price": 1600,
-   "best_book": "espnbet",
-   "worst_price": 1600,
-   "n_books": 1,
-   "shop_gain": 0.0,
-   "soft_best": false,
-   "thin": false,
-   "opp_goalie": "C. Hellebuyck",
-   "opp_goalie_sv": 0.8953,
-   "opp_pen60": 7.28,
-   "env": 15
+   "env": 29
   },
   {
    "book_prices": [
@@ -28445,12 +28349,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 16,
    "pp_min": 0.8,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.059,
+   "model_p": 0.0593,
    "mkt_p": 0.0714,
-   "edge": -0.0124,
-   "model_pt": 0.1644,
+   "edge": -0.0121,
+   "model_pt": 0.1652,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -28468,7 +28372,127 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 50
+   "env": 45
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1000,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 950,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 650,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Tanner Jeannot",
+   "pos": "L",
+   "team": "BOS",
+   "opp": "NJD",
+   "game": "BOS@NJD",
+   "commence": "2026-12-19T17:10:00Z",
+   "gp": 33,
+   "pp_min": 0.1,
+   "implied_total": 2.87,
+   "tt_source": "posted",
+   "model_p": 0.059,
+   "mkt_p": 0.0909,
+   "edge": -0.0319,
+   "model_pt": 0.2153,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 1000,
+   "best_book": "draftkings",
+   "worst_price": 650,
+   "n_books": 7,
+   "shop_gain": 0.0105,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "C. Hellebuyck",
+   "opp_goalie_sv": 0.8953,
+   "opp_pen60": 7.28,
+   "env": 9
+  },
+  {
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 1600,
+     "best": true,
+     "bettable": true
+    }
+   ],
+   "player": "Will Borgen",
+   "pos": "D",
+   "team": "BOS",
+   "opp": "NJD",
+   "game": "BOS@NJD",
+   "commence": "2026-12-19T17:10:00Z",
+   "gp": 33,
+   "pp_min": 0.1,
+   "implied_total": 2.87,
+   "tt_source": "posted",
+   "model_p": 0.059,
+   "mkt_p": 0.0588,
+   "edge": 0.0002,
+   "model_pt": 0.1633,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 1600,
+   "best_book": "espnbet",
+   "worst_price": 1600,
+   "n_books": 1,
+   "shop_gain": 0.0,
+   "soft_best": false,
+   "thin": false,
+   "opp_goalie": "C. Hellebuyck",
+   "opp_goalie_sv": 0.8953,
+   "opp_pen60": 7.28,
+   "env": 9
   },
   {
    "book_prices": [
@@ -28547,7 +28571,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 49
+   "env": 37
   },
   {
    "book_prices": [
@@ -28625,7 +28649,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 30
+   "env": 29
   },
   {
    "book_prices": [
@@ -28644,12 +28668,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 16,
    "pp_min": 0.1,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.0575,
+   "model_p": 0.0578,
    "mkt_p": 0.05,
-   "edge": 0.0075,
-   "model_pt": 0.1317,
+   "edge": 0.0078,
+   "model_pt": 0.1324,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -28667,7 +28691,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 32
+   "env": 28
   },
   {
    "book_prices": [
@@ -28721,7 +28745,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 80
+   "env": 73
   },
   {
    "book_prices": [
@@ -28799,7 +28823,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 30
+   "env": 29
   },
   {
    "book_prices": [
@@ -28865,7 +28889,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 45
+   "env": 40
   },
   {
    "book_prices": [
@@ -28968,7 +28992,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 27
+   "env": 26
   },
   {
    "book_prices": [
@@ -29046,7 +29070,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 20
+   "env": 17
   },
   {
    "book_prices": [
@@ -29131,7 +29155,7 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 56
+   "env": 46
   },
   {
    "book_prices": [
@@ -29209,7 +29233,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 80
+   "env": 73
   },
   {
    "book_prices": [
@@ -29221,19 +29245,19 @@
     },
     {
      "book": "fanatics",
-     "price": 1800,
+     "price": 1900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 1750,
      "best": false,
      "bettable": true
     },
     {
      "book": "draftkings",
      "price": 1700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1600,
      "best": false,
      "bettable": true
     },
@@ -29261,9 +29285,9 @@
    "implied_total": 2.89,
    "tt_source": "posted",
    "model_p": 0.055,
-   "mkt_p": 0.0572,
-   "edge": -0.0021,
-   "model_pt": 0.2248,
+   "mkt_p": 0.0548,
+   "edge": 0.0002,
+   "model_pt": 0.2247,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -29275,13 +29299,13 @@
    "best_book": "betmgm",
    "worst_price": 900,
    "n_books": 6,
-   "shop_gain": 0.0159,
+   "shop_gain": 0.0147,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 46
+   "env": 32
   },
   {
    "book_prices": [
@@ -29359,7 +29383,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 37
+   "env": 30
   },
   {
    "book_prices": [
@@ -29442,9 +29466,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 10
+   "env": 77
   },
   {
    "book_prices": [
@@ -29492,7 +29516,7 @@
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 12
+   "env": 8
   },
   {
    "book_prices": [
@@ -29509,14 +29533,14 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "fanatics",
      "price": 1100,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1000,
+     "book": "espnbet",
+     "price": 1100,
      "best": false,
      "bettable": true
     },
@@ -29550,15 +29574,15 @@
    "implied_total": 2.89,
    "tt_source": "posted",
    "model_p": 0.0545,
-   "mkt_p": 0.0909,
-   "edge": -0.0364,
-   "model_pt": 0.2855,
+   "mkt_p": 0.0833,
+   "edge": -0.0288,
+   "model_pt": 0.2853,
    "pt_price": 210,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3226,
    "pt_fair": 0.2999,
    "pt_books": 1,
-   "pt_edge": -0.0144,
+   "pt_edge": -0.0146,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -29571,13 +29595,13 @@
    "best_book": "betmgm",
    "worst_price": 900,
    "n_books": 7,
-   "shop_gain": 0.0108,
+   "shop_gain": 0.0097,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 62
+   "env": 53
   },
   {
    "book_prices": [
@@ -29655,7 +29679,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 64
+   "env": 66
   },
   {
    "book_prices": [
@@ -29698,12 +29722,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 31,
    "pp_min": 0.1,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.052,
+   "model_p": 0.0522,
    "mkt_p": 0.0526,
-   "edge": -0.0007,
-   "model_pt": 0.1055,
+   "edge": -0.0004,
+   "model_pt": 0.1061,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -29721,7 +29745,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 32
+   "env": 28
   },
   {
    "book_prices": [
@@ -29738,12 +29762,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "williamhill_us",
      "price": 1800,
      "best": false,
@@ -29752,6 +29770,12 @@
     {
      "book": "espnbet",
      "price": 1800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1700,
      "best": false,
      "bettable": true
     },
@@ -29793,85 +29817,13 @@
    "best_book": "draftkings",
    "worst_price": 700,
    "n_books": 7,
-   "shop_gain": 0.0143,
+   "shop_gain": 0.0148,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 41
-  },
-  {
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1200,
-     "best": false,
-     "bettable": true
-    }
-   ],
-   "player": "Haydn Fleury",
-   "pos": "D",
-   "team": "WPG",
-   "opp": "DAL",
-   "game": "DAL@WPG",
-   "commence": "2026-12-20T00:10:00Z",
-   "gp": 16,
-   "pp_min": 0.5,
-   "implied_total": 2.63,
-   "tt_source": "posted",
-   "model_p": 0.0518,
-   "mkt_p": 0.0513,
-   "edge": 0.0005,
-   "model_pt": 0.1372,
-   "pt_price": null,
-   "pt_book": null,
-   "pt_mkt_p": null,
-   "pt_fair": null,
-   "pt_books": 0,
-   "pt_edge": null,
-   "pt_book_prices": [],
-   "best_price": 2200,
-   "best_book": "draftkings",
-   "worst_price": 1200,
-   "n_books": 6,
-   "shop_gain": 0.0121,
-   "soft_best": true,
-   "thin": false,
-   "opp_goalie": "C. DeSmith",
-   "opp_goalie_sv": 0.9066,
-   "opp_pen60": 8.3,
-   "env": 13
+   "env": 42
   },
   {
    "book_prices": [
@@ -29926,18 +29878,18 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 0.8,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.0516,
+   "model_p": 0.0518,
    "mkt_p": 0.0714,
-   "edge": -0.0199,
-   "model_pt": 0.2389,
+   "edge": -0.0196,
+   "model_pt": 0.2401,
    "pt_price": 163,
    "pt_book": "ballybet",
    "pt_mkt_p": 0.3802,
    "pt_fair": 0.3515,
    "pt_books": 1,
-   "pt_edge": -0.1126,
+   "pt_edge": -0.1114,
    "pt_book_prices": [
     {
      "book": "ballybet",
@@ -29956,7 +29908,79 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 50
+   "env": 45
+  },
+  {
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 2200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 2000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 1900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 1800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1400,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 1200,
+     "best": false,
+     "bettable": true
+    }
+   ],
+   "player": "Haydn Fleury",
+   "pos": "D",
+   "team": "WPG",
+   "opp": "DAL",
+   "game": "DAL@WPG",
+   "commence": "2026-12-20T00:10:00Z",
+   "gp": 16,
+   "pp_min": 0.5,
+   "implied_total": 2.63,
+   "tt_source": "posted",
+   "model_p": 0.0518,
+   "mkt_p": 0.0513,
+   "edge": 0.0005,
+   "model_pt": 0.1372,
+   "pt_price": null,
+   "pt_book": null,
+   "pt_mkt_p": null,
+   "pt_fair": null,
+   "pt_books": 0,
+   "pt_edge": null,
+   "pt_book_prices": [],
+   "best_price": 2200,
+   "best_book": "draftkings",
+   "worst_price": 1200,
+   "n_books": 6,
+   "shop_gain": 0.0127,
+   "soft_best": true,
+   "thin": false,
+   "opp_goalie": "C. DeSmith",
+   "opp_goalie_sv": 0.9066,
+   "opp_pen60": 8.3,
+   "env": 11
   },
   {
    "book_prices": [
@@ -30034,7 +30058,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 41
+   "env": 38
   },
   {
    "book_prices": [
@@ -30110,9 +30134,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 9
+   "env": 75
   },
   {
    "book_prices": [
@@ -30190,7 +30214,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 40
+   "env": 33
   },
   {
    "book_prices": [
@@ -30268,7 +30292,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 4
+   "env": 5
   },
   {
    "book_prices": [
@@ -30346,7 +30370,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 4
+   "env": 5
   },
   {
    "book_prices": [
@@ -30424,7 +30448,7 @@
    "opp_goalie": "D. Levi",
    "opp_goalie_sv": null,
    "opp_pen60": 8.95,
-   "env": 18
+   "env": 14
   },
   {
    "book_prices": [
@@ -30509,7 +30533,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 34
+   "env": 36
   },
   {
    "book_prices": [
@@ -30594,7 +30618,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 2
+   "env": 1
   },
   {
    "book_prices": [
@@ -30654,7 +30678,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 8
+   "env": 4
   },
   {
    "book_prices": [
@@ -30732,19 +30756,19 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 64
+   "env": 66
   },
   {
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": 1300,
+     "book": "fanatics",
+     "price": 1400,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1200,
+     "book": "fanduel",
+     "price": 1300,
      "best": false,
      "bettable": true
     }
@@ -30760,8 +30784,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0466,
-   "mkt_p": 0.0742,
-   "edge": -0.0276,
+   "mkt_p": 0.069,
+   "edge": -0.0224,
    "model_pt": 0.1571,
    "pt_price": null,
    "pt_book": null,
@@ -30770,17 +30794,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1300,
-   "best_book": "fanduel",
-   "worst_price": 1200,
+   "best_price": 1400,
+   "best_book": "fanatics",
+   "worst_price": 1300,
    "n_books": 2,
-   "shop_gain": 0.0027,
-   "soft_best": true,
+   "shop_gain": 0.0024,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 39
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 60
   },
   {
    "book_prices": [
@@ -30858,7 +30882,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 6
+   "env": 2
   },
   {
    "book_prices": [
@@ -30936,7 +30960,7 @@
    "opp_goalie": "J. Dobes",
    "opp_goalie_sv": 0.9014,
    "opp_pen60": 10.13,
-   "env": 30
+   "env": 29
   },
   {
    "book_prices": [
@@ -31002,25 +31026,25 @@
    "opp_goalie": "Y. Askarov",
    "opp_goalie_sv": 0.8829,
    "opp_pen60": 8.43,
-   "env": 64
+   "env": 55
   },
   {
    "book_prices": [
     {
+     "book": "fanatics",
+     "price": 1800,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "draftkings",
      "price": 1700,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
      "price": 1700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1600,
      "best": false,
      "bettable": true
     },
@@ -31054,8 +31078,8 @@
    "implied_total": 2.63,
    "tt_source": "posted",
    "model_p": 0.0449,
-   "mkt_p": 0.0588,
-   "edge": -0.0139,
+   "mkt_p": 0.0572,
+   "edge": -0.0123,
    "model_pt": 0.2096,
    "pt_price": null,
    "pt_book": null,
@@ -31064,23 +31088,23 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1700,
-   "best_book": "draftkings",
+   "best_price": 1800,
+   "best_book": "fanatics",
    "worst_price": 1050,
    "n_books": 6,
-   "shop_gain": 0.0075,
-   "soft_best": true,
+   "shop_gain": 0.0094,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "C. DeSmith",
    "opp_goalie_sv": 0.9066,
    "opp_pen60": 8.3,
-   "env": 14
+   "env": 12
   },
   {
    "book_prices": [
     {
      "book": "fanatics",
-     "price": 2200,
+     "price": 2000,
      "best": true,
      "bettable": true
     },
@@ -31136,20 +31160,26 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2200,
+   "best_price": 2000,
    "best_book": "fanatics",
    "worst_price": 800,
    "n_books": 6,
-   "shop_gain": 0.0201,
+   "shop_gain": 0.0166,
    "soft_best": false,
    "thin": false,
    "opp_goalie": "D. Kuemper",
    "opp_goalie_sv": 0.8914,
    "opp_pen60": 7.91,
-   "env": 26
+   "env": 17
   },
   {
    "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 1200,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "fanduel",
      "price": 1200,
@@ -31158,12 +31188,6 @@
     },
     {
      "book": "draftkings",
-     "price": 1100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
      "price": 1100,
      "best": false,
      "bettable": true
@@ -31209,16 +31233,16 @@
    "pt_edge": null,
    "pt_book_prices": [],
    "best_price": 1200,
-   "best_book": "fanduel",
+   "best_book": "fanatics",
    "worst_price": 600,
    "n_books": 6,
-   "shop_gain": 0.0165,
-   "soft_best": true,
+   "shop_gain": 0.0155,
+   "soft_best": false,
    "thin": false,
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 35
+   "env": 23
   },
   {
    "book_prices": [
@@ -31290,7 +31314,7 @@
    "opp_goalie": "S. Skinner",
    "opp_goalie_sv": 0.8852,
    "opp_pen60": 7.7,
-   "env": 35
+   "env": 23
   },
   {
    "book_prices": [
@@ -31368,7 +31392,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 67
+   "env": 69
   },
   {
    "book_prices": [
@@ -31446,7 +31470,7 @@
    "opp_goalie": "D. Hildeby",
    "opp_goalie_sv": 0.9124,
    "opp_pen60": 14.37,
-   "env": 74
+   "env": 78
   },
   {
    "book_prices": [
@@ -31458,8 +31482,8 @@
     },
     {
      "book": "fanatics",
-     "price": 1000,
-     "best": true,
+     "price": 900,
+     "best": false,
      "bettable": true
     }
    ],
@@ -31474,8 +31498,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0373,
-   "mkt_p": 0.0909,
-   "edge": -0.0536,
+   "mkt_p": 0.0955,
+   "edge": -0.0581,
    "model_pt": 0.128,
    "pt_price": null,
    "pt_book": null,
@@ -31486,15 +31510,15 @@
    "pt_book_prices": [],
    "best_price": 1000,
    "best_book": "fanduel",
-   "worst_price": 1000,
+   "worst_price": 900,
    "n_books": 2,
-   "shop_gain": 0.0,
+   "shop_gain": 0.0045,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 1
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 42
   },
   {
    "book_prices": [
@@ -31553,8 +31577,8 @@
    "tt_source": "posted",
    "model_p": 0.0367,
    "mkt_p": 0.0476,
-   "edge": -0.0109,
-   "model_pt": 0.1598,
+   "edge": -0.011,
+   "model_pt": 0.1597,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -31572,7 +31596,7 @@
    "opp_goalie": "C. Talbot",
    "opp_goalie_sv": 0.8833,
    "opp_pen60": 7.77,
-   "env": 44
+   "env": 29
   },
   {
    "book_prices": [
@@ -31584,8 +31608,8 @@
     },
     {
      "book": "fanatics",
-     "price": 1800,
-     "best": false,
+     "price": 1900,
+     "best": true,
      "bettable": true
     }
    ],
@@ -31600,8 +31624,8 @@
    "implied_total": 3.36,
    "tt_source": "derived",
    "model_p": 0.0357,
-   "mkt_p": 0.0513,
-   "edge": -0.0157,
+   "mkt_p": 0.05,
+   "edge": -0.0143,
    "model_pt": 0.1366,
    "pt_price": null,
    "pt_book": null,
@@ -31612,15 +31636,15 @@
    "pt_book_prices": [],
    "best_price": 1900,
    "best_book": "fanduel",
-   "worst_price": 1800,
+   "worst_price": 1900,
    "n_books": 2,
-   "shop_gain": 0.0013,
+   "shop_gain": 0.0,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "D. Commesso",
    "opp_goalie_sv": null,
    "opp_pen60": 8.41,
-   "env": 10
+   "env": 7
   },
   {
    "book_prices": [
@@ -31631,14 +31655,14 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "fanatics",
      "price": 2200,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 2000,
+     "book": "espnbet",
+     "price": 2200,
      "best": false,
      "bettable": true
     },
@@ -31692,13 +31716,13 @@
    "best_book": "draftkings",
    "worst_price": 750,
    "n_books": 7,
-   "shop_gain": 0.0196,
+   "shop_gain": 0.019,
    "soft_best": true,
    "thin": false,
    "opp_goalie": "J. Swayman",
    "opp_goalie_sv": 0.9071,
    "opp_pen60": 11.6,
-   "env": 43
+   "env": 46
   },
   {
    "book_prices": [
@@ -31783,7 +31807,7 @@
    "opp_goalie": "J. Hofer",
    "opp_goalie_sv": 0.9088,
    "opp_pen60": 7.6,
-   "env": 1
+   "env": 0
   },
   {
    "book_prices": [
@@ -31868,7 +31892,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 40
+   "env": 33
   },
   {
    "book_prices": [
@@ -31946,20 +31970,20 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 4
+   "env": 5
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 2500,
+     "book": "draftkings",
+     "price": 2000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanatics",
      "price": 2000,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
@@ -32008,17 +32032,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 2500,
-   "best_book": "fanatics",
+   "best_price": 2000,
+   "best_book": "draftkings",
    "worst_price": 850,
    "n_books": 6,
-   "shop_gain": 0.0193,
-   "soft_best": false,
+   "shop_gain": 0.0117,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "C. Hellebuyck",
    "opp_goalie_sv": 0.8953,
    "opp_pen60": 7.28,
-   "env": 15
+   "env": 9
   },
   {
    "book_prices": [
@@ -32166,9 +32190,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 10
+   "env": 77
   },
   {
    "book_prices": [
@@ -32240,7 +32264,7 @@
    "opp_goalie": "A. Stolarz",
    "opp_goalie_sv": 0.8927,
    "opp_pen60": 8.88,
-   "env": 37
+   "env": 30
   },
   {
    "book_prices": [
@@ -32318,7 +32342,7 @@
    "opp_goalie": "J. Markstrom",
    "opp_goalie_sv": 0.8832,
    "opp_pen60": 11.21,
-   "env": 80
+   "env": 73
   },
   {
    "book_prices": [
@@ -32396,7 +32420,7 @@
    "opp_goalie": "F. Gustavsson",
    "opp_goalie_sv": 0.9034,
    "opp_pen60": 7.78,
-   "env": 6
+   "env": 2
   },
   {
    "book_prices": [
@@ -32442,9 +32466,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 1
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 42
   },
   {
    "book_prices": [
@@ -32522,7 +32546,7 @@
    "opp_goalie": "L. Thompson",
    "opp_goalie_sv": 0.9118,
    "opp_pen60": 9.18,
-   "env": 20
+   "env": 18
   },
   {
    "book_prices": [
@@ -32592,9 +32616,9 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Meril\u00e4inen",
-   "opp_goalie_sv": null,
+   "opp_goalie_sv": 0.86,
    "opp_pen60": 8.35,
-   "env": 10
+   "env": 77
   },
   {
    "book_prices": [
@@ -32649,12 +32673,12 @@
    "commence": "2026-12-19T20:40:00Z",
    "gp": 37,
    "pp_min": 0.0,
-   "implied_total": 3.05,
+   "implied_total": 3.07,
    "tt_source": "posted",
-   "model_p": 0.0267,
+   "model_p": 0.0268,
    "mkt_p": 0.0625,
-   "edge": -0.0358,
-   "model_pt": 0.1164,
+   "edge": -0.0357,
+   "model_pt": 0.1171,
    "pt_price": null,
    "pt_book": null,
    "pt_mkt_p": null,
@@ -32672,7 +32696,7 @@
    "opp_goalie": "K. Vejmelka",
    "opp_goalie_sv": 0.8961,
    "opp_pen60": 9.22,
-   "env": 30
+   "env": 25
   },
   {
    "book_prices": [
@@ -32718,9 +32742,9 @@
    "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 0
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 40
   },
   {
    "book_prices": [
@@ -32798,7 +32822,7 @@
    "opp_goalie": "D. Wolf",
    "opp_goalie_sv": 0.8986,
    "opp_pen60": 10.16,
-   "env": 41
+   "env": 38
   },
   {
    "book_prices": [
@@ -32844,22 +32868,22 @@
    "soft_best": false,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 1
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 42
   },
   {
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 1800,
+     "book": "fanduel",
+     "price": 1700,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "fanatics",
      "price": 1700,
-     "best": false,
+     "best": true,
      "bettable": true
     }
    ],
@@ -32874,8 +32898,8 @@
    "implied_total": 2.14,
    "tt_source": "derived",
    "model_p": 0.0166,
-   "mkt_p": 0.0541,
-   "edge": -0.0375,
+   "mkt_p": 0.0556,
+   "edge": -0.039,
    "model_pt": 0.1626,
    "pt_price": null,
    "pt_book": null,
@@ -32884,17 +32908,17 @@
    "pt_books": 0,
    "pt_edge": null,
    "pt_book_prices": [],
-   "best_price": 1800,
-   "best_book": "fanatics",
+   "best_price": 1700,
+   "best_book": "fanduel",
    "worst_price": 1700,
    "n_books": 2,
-   "shop_gain": 0.0015,
-   "soft_best": false,
+   "shop_gain": 0.0,
+   "soft_best": true,
    "thin": false,
    "opp_goalie": "L. Ullmark",
-   "opp_goalie_sv": null,
-   "opp_pen60": null,
-   "env": 3
+   "opp_goalie_sv": 0.8907,
+   "opp_pen60": 9.37,
+   "env": 47
   }
  ]
 }
