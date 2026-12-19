@@ -123,8 +123,25 @@ def season_id(today=None):
     return "%d%d" % (y, y + 1)
 
 
+class UpstreamUnavailable(RuntimeError):
+    """The NHL stats REST API refused a well-formed query -- not a transient blip, not our bug.
+
+    Dec 17 2026: /stats/rest/en/{skater,goalie,team}/<report> began returning
+    400 {"message":"Unsupported request (SEASON)"} for the seasonId filter. It is upstream:
+      * it fails for EVERY season, settled historical ones included -- those cannot have changed;
+      * an unknown field name answers (UNSUPPORTED) while seasonId answers (SEASON), so the API
+        still recognises the field and is simply refusing to serve it;
+      * it is circular -- gameTypeId alone answers MISSING_RANGE, then it rejects both seasonId
+        and gameDate, the only two range fields its own /config advertises.
+    /season, /config and /shiftcharts on the same host, and all of api-web.nhle.com, stay 200.
+    Raised so main() can keep the last-good board instead of dying with a traceback."""
+
+
 def _nhl(report, cayenne, tries=6):
-    """Paged NHL stats REST call. limit caps at 100; backs off on 429."""
+    """Paged NHL stats REST call. limit caps at 100; backs off on 429.
+
+    A 4xx other than 429 is deterministic -- the identical query will be refused again -- so it
+    fails fast rather than burning the whole backoff ladder (~2 min of sleeping per doomed run)."""
     rows, start, delay = [], 0, 2.0
     while True:
         try:
@@ -134,8 +151,14 @@ def _nhl(report, cayenne, tries=6):
         except Exception:
             r = None
         if r is None or r.status_code != 200:
+            detail = ""
+            if r is not None:
+                detail = "HTTP %d %s" % (r.status_code, (r.text or "").strip()[:120])
+                if 400 <= r.status_code < 500 and r.status_code != 429:
+                    raise UpstreamUnavailable("NHL %s refused -- %s" % (report, detail))
             if tries <= 0:
-                raise RuntimeError("NHL %s failed" % report)
+                raise UpstreamUnavailable(
+                    "NHL %s unreachable after retries%s" % (report, (" -- " + detail) if detail else ""))
             tries -= 1
             time.sleep(delay)
             delay = min(delay * 2, 60)
@@ -645,6 +668,41 @@ def sog_props(ev):
 
 
 # -- build -------------------------------------------------------------------
+def _upstream_outage(err):
+    """Fail soft: keep the last-good board instead of exiting non-zero.
+
+    Every board page view self-heals a stale artifact (app._kick_async -> board_kick), so a hard
+    exit here turns ONE upstream outage into a doomed workflow run every BOARD_KICK_COOLDOWN_S,
+    indefinitely. Nothing is hidden by exiting 0: the board still carries the last numbers we
+    legitimately computed, the stamp below says why it stopped, and the watchdog keeps reporting
+    it stale in board_health.json (escalate=true once it has been stale 8 checks running).
+
+    Recovery needs no deploy -- the first scheduled run after the API serves seasonId again
+    rebuilds meta from scratch, which drops the stamp."""
+    print("[cron] UPSTREAM DOWN -- %s" % err)
+    print("[cron] keeping last-good %s and exiting 0 (no workflow failure)."
+          % os.path.basename(BOARD))
+    print("[cron] nothing to fix on our side; resumes by itself when the NHL API recovers.")
+    try:
+        with open(BOARD) as f:
+            payload = json.load(f)
+    except Exception as ex:
+        print("[cron] could not stamp the board (%s) -- leaving it exactly as-is." % ex)
+        return
+    meta = payload.get("meta") or {}
+    note = str(err)[:200]
+    if meta.get("upstream_outage") == note:
+        print("[cron] board already stamped with this outage -- writing nothing.")
+        return                              # idempotent: the workflow then commits no churn
+    meta["upstream_outage"] = note
+    meta.setdefault("upstream_outage_since",
+                    dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%MZ"))
+    payload["meta"] = meta
+    with open(BOARD, "w") as f:
+        json.dump(payload, f, indent=1)
+    print("[cron] stamped meta.upstream_outage on the last-good board.")
+
+
 def main():
     if not KEY:
         print("no ODDS_API_KEY -- cannot price the board")
@@ -655,8 +713,12 @@ def main():
     prev = "%d%d" % (int(sid[:4]) - 1, int(sid[4:]) - 1)
     print("[cron] season %s (anchor %s); features through %s" % (sid, prev, yday))
 
-    cur = skater_state(sid, yday)
-    anchor = skater_state(prev, "%d-08-01" % int(sid[:4]))
+    try:
+        cur = skater_state(sid, yday)
+        anchor = skater_state(prev, "%d-08-01" % int(sid[:4]))
+    except UpstreamUnavailable as e:
+        _upstream_outage(e)
+        sys.exit(0)
     team_of = rosters(sid)
     st = rates(cur, anchor, team_of)
     print("[cron] %d skaters (%d with games this season, %d anchored, %d on rosters)"
