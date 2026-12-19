@@ -31,6 +31,9 @@ from collections import defaultdict
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nhl_toi_store
+
 REPO  = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOARD = os.path.join(REPO, "nhl_board_latest.json")
 # Shots-on-goal LINE CAPTURE -- a separate artifact, deliberately not folded into the board
@@ -42,7 +45,6 @@ PTS   = os.path.join(REPO, "nhl_points_latest.json")
 
 KEY = os.environ.get("ODDS_API_KEY", "")
 OB, SPORT = "https://api.the-odds-api.com/v4", "icehockey_nhl"
-NB = "https://api.nhle.com/stats/rest/en/skater"
 MA_BOOKS = "draftkings,fanduel,betmgm,williamhill_us,fanatics,espnbet,ballybet"
 REGIONS = "us,us2"
 SOFT_BOOKS = {"draftkings", "fanduel"}      # the validated price leaders
@@ -137,62 +139,34 @@ class UpstreamUnavailable(RuntimeError):
     Raised so main() can keep the last-good board instead of dying with a traceback."""
 
 
-def _nhl(report, cayenne, tries=6):
-    """Paged NHL stats REST call. limit caps at 100; backs off on 429.
+def skater_state(season, upto, repo=None):
+    """Cumulative-through-`upto` per-skater totals, read from the point-in-time TOI store.
 
-    A 4xx other than 429 is deterministic -- the identical query will be refused again -- so it
-    fails fast rather than burning the whole backoff ladder (~2 min of sleeping per doomed run)."""
-    rows, start, delay = [], 0, 2.0
-    while True:
-        try:
-            r = requests.get(NB + "/" + report, timeout=60, params={
-                "isAggregate": "true", "isGame": "true", "start": start, "limit": 100,
-                "cayenneExp": cayenne})
-        except Exception:
-            r = None
-        if r is None or r.status_code != 200:
-            detail = ""
-            if r is not None:
-                detail = "HTTP %d %s" % (r.status_code, (r.text or "").strip()[:120])
-                if 400 <= r.status_code < 500 and r.status_code != 429:
-                    raise UpstreamUnavailable("NHL %s refused -- %s" % (report, detail))
-            if tries <= 0:
-                raise UpstreamUnavailable(
-                    "NHL %s unreachable after retries%s" % (report, (" -- " + detail) if detail else ""))
-            tries -= 1
-            time.sleep(delay)
-            delay = min(delay * 2, 60)
-            continue
-        d = r.json().get("data", [])
-        rows += d
-        if len(d) < 100:
-            return rows
-        start += 100
-        if start >= 10000:
-            return rows
-        time.sleep(0.3)
+    Was two stats-REST reports (summary + timeonice) until 2026-12-17, when that endpoint family
+    began refusing the seasonId filter outright (400 "Unsupported request (SEASON)", upstream --
+    it fails for settled historical seasons too). The store rebuilds the same quantities from the
+    NHL Event Summary report plus play-by-play; see scripts/nhl_toi_store.py.
 
-
-def skater_state(season, upto):
-    """Cumulative-through-`upto` per-skater totals. `upto` is YESTERDAY -> strictly point-in-time
-    for today's slate; this is why we do not use the plain season-summary endpoint."""
-    cay = 'gameTypeId=2 and seasonId=%s and gameDate<="%s"' % (season, upto)
-    summ = dict((r["playerId"], r) for r in _nhl("summary", cay))
-    toi = dict((r["playerId"], r) for r in _nhl("timeonice", cay))
+    The leak guarantee is unchanged, only relocated: the store ingests a game solely when its
+    gameDate is <= `upto`, which main() sets to YESTERDAY, so nothing from tonight can reach a
+    feature for tonight. `upto` stays in the signature because it IS the point-in-time boundary.
+    """
+    path = nhl_toi_store.store_path(repo or REPO, season)
+    st = nhl_toi_store.load(path)
+    through = st.get("through")
+    if through and through > upto:
+        # Never serve a store built past the boundary this call asked for -- that would be exactly
+        # the leak the old cayenne window existed to prevent.
+        raise UpstreamUnavailable(
+            "TOI store for %s is built through %s, past the requested %s" % (season, through, upto))
     out = {}
-    for pid, s in summ.items():
-        t = toi.get(pid, {})
-        g_pp = s.get("ppGoals") or 0
-        g_sh = s.get("shGoals") or 0
-        p_pp = s.get("ppPoints") or 0
-        p_sh = s.get("shPoints") or 0
+    for pid, p in st["players"].items():
         out[pid] = {
-            "pid": pid, "name": s.get("skaterFullName"), "pos": s.get("positionCode"),
-            "teams": (s.get("teamAbbrevs") or ""), "gp": s.get("gamesPlayed") or 0,
-            "g_ev": max((s.get("goals") or 0) - g_pp - g_sh, 0), "g_pp": g_pp,
-            # evPoints is posted directly but is derived the same way for symmetry with goals
-            "p_ev": max((s.get("points") or 0) - p_pp - p_sh, 0), "p_pp": p_pp,
-            "toi_ev": t.get("evTimeOnIce") or 0, "toi_pp": t.get("ppTimeOnIce") or 0,
+            "pid": pid, "name": p.get("name"), "pos": p.get("pos"),
+            "teams": p.get("team") or "", "gp": p.get("gp") or 0,
+            "g_ev": p.get("g_ev") or 0, "g_pp": p.get("g_pp") or 0,
+            "p_ev": p.get("p_ev") or 0, "p_pp": p.get("p_pp") or 0,
+            "toi_ev": p.get("ev") or 0, "toi_pp": p.get("pp") or 0,
         }
     return out
 
@@ -334,16 +308,21 @@ def split_total(total, p_home):
     return (total + m) / 2, (total - m) / 2
 
 
-def _rest(path, cayenne, limit=200):
-    """NHL stats REST (not the skater-only _nhl helper). Free -- no Odds API credits."""
-    try:
-        r = requests.get("https://api.nhle.com/stats/rest/en/" + path, timeout=45,
-                         params={"limit": limit, "cayenneExp": cayenne})
-        if r.status_code == 200:
-            return (r.json() or {}).get("data", []) or []
-    except Exception as e:
-        print("  ! rest %s: %s" % (path, e))
-    return []
+def _apiweb(path, tries=4):
+    """GET api-web JSON, or None. Free -- no Odds API credits. Light backoff: api-web answers 429
+    when a board run overlaps a TOI-store top-up, and these colour columns are not worth failing
+    a board over."""
+    delay = 2.0
+    for _ in range(tries):
+        try:
+            r = requests.get("https://api-web.nhle.com/v1/" + path, timeout=30)
+            if r.status_code == 200:
+                return r.json()
+        except Exception as e:
+            print("  ! apiweb %s: %s" % (path, str(e)[:60]))
+        time.sleep(delay)
+        delay = min(delay * 2, 20)
+    return None
 
 
 def _ikey(name):
@@ -367,15 +346,29 @@ def context_layer(prev_season):
 
     Returns {team_abbrev: {...}} describing what that team FACES.
     """
-    sv = {}
-    for g in _rest("goalie/summary", "seasonId=%s and gameTypeId=2" % prev_season):
-        if (g.get("gamesPlayed") or 0) >= 10 and g.get("savePct"):
-            sv[_ikey(g.get("goalieFullName"))] = round(float(g["savePct"]), 4)
-    pen = {}
-    for t in _rest("team/penalties", "seasonId=%s and gameTypeId=2" % prev_season, limit=50):
-        ab = TEAM_ABBR.get(t.get("teamFullName"))
-        if ab and t.get("penaltiesTakenPer60") is not None:
-            pen[ab] = round(float(t["penaltiesTakenPer60"]), 2)
+    # Both of these used to come from stats-REST reports (goalie/summary, team/penalties), which
+    # have refused every query since 2026-12-17. api-web club-stats carries the same prior-season
+    # material and is healthy. Still PRIOR season, so still nothing about tonight.
+    #
+    # One substitution to be aware of: the penalty column was penaltiesTakenPer60 and is now team
+    # PIM per game, which club-stats can actually produce. It feeds `env` only as a z-score
+    # (see the _pn block below), so the change of units is washed out; it stays monotone in
+    # "this opponent takes penalties", which is the only thing the column ever claimed.
+    sv, pen = {}, {}
+    for ab in sorted(set(TEAM_ABBR.values())):
+        js = _apiweb("club-stats/%s/%s/2" % (ab, prev_season))
+        if not js:
+            continue
+        for g in js.get("goalies", []):
+            nm = "%s %s" % ((g.get("firstName") or {}).get("default", ""),
+                            (g.get("lastName") or {}).get("default", ""))
+            if (g.get("gamesPlayed") or 0) >= 10 and g.get("savePctg"):
+                sv[_ikey(nm)] = round(float(g["savePctg"]), 4)
+        sk = js.get("skaters", [])
+        gp = max((x.get("gamesPlayed") or 0) for x in sk) if sk else 0
+        if gp:
+            pen[ab] = round(sum(x.get("penaltyMinutes") or 0 for x in sk) / float(gp), 2)
+        time.sleep(0.05)
     print("[cron] context: %d prior-season goalies, %d team penalty rates" % (len(sv), len(pen)))
 
     out = {}
@@ -713,11 +706,26 @@ def main():
     prev = "%d%d" % (int(sid[:4]) - 1, int(sid[4:]) - 1)
     print("[cron] season %s (anchor %s); features through %s" % (sid, prev, yday))
 
+    # Top up the point-in-time TOI store with any game finished since the last run, then read it.
+    # Incremental: a normal day adds ~10 games, so this is a handful of requests, not a rebuild.
+    anchor_upto = "%d-08-01" % int(sid[:4])
     try:
+        nhl_toi_store.update(sid, yday, nhl_toi_store.store_path(REPO, sid))
         cur = skater_state(sid, yday)
-        anchor = skater_state(prev, "%d-08-01" % int(sid[:4]))
+        anchor = skater_state(prev, anchor_upto)
     except UpstreamUnavailable as e:
         _upstream_outage(e)
+        sys.exit(0)
+    except Exception as e:
+        _upstream_outage(UpstreamUnavailable("TOI store update failed -- %s" % e))
+        sys.exit(0)
+    if len(anchor) < 200:
+        # The anchor is a FIXED full prior season, backfilled once and committed. The cron must
+        # never try to build it: 1,300 games is not a cron-sized job, and silently running with no
+        # anchor would swap every skater's prior-season rate for a league fallback.
+        _upstream_outage(UpstreamUnavailable(
+            "anchor store %s has only %d skaters -- backfill it with "
+            "`python scripts/nhl_toi_store.py %s %s`" % (prev, len(anchor), prev, anchor_upto)))
         sys.exit(0)
     team_of = rosters(sid)
     st = rates(cur, anchor, team_of)

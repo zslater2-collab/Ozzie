@@ -173,50 +173,101 @@ def capture(log):
     return log, added
 
 
+GRADE_WINDOW_D = 14          # see grade(): bounds the re-pulled range, voids age out naturally
+
+
+def _apiweb(path, tries=4):
+    """GET api-web JSON or None, with backoff (it 429s when a board run overlaps a top-up)."""
+    delay = 2.0
+    for _ in range(tries):
+        try:
+            r = requests.get("https://api-web.nhle.com/v1/" + path, timeout=45)
+            if r.status_code == 200:
+                return r.json()
+        except Exception as e:
+            print("[pts]   ! apiweb %s: %s" % (path, str(e)[:60]))
+        time.sleep(delay)
+        delay = min(delay * 2, 20)
+    return None
+
+
 def outcomes(d0, d1):
-    """Per-skater per-game results for a closed date range. Free NHL stats REST, with backoff."""
-    out, start = {}, 0
-    cay = "gameDate>='%s' and gameDate<='%s' and gameTypeId=2" % (d0, d1)
-    for _ in range(120):
-        got = None
-        for att in range(6):
-            try:
-                r = requests.get("https://api.nhle.com/stats/rest/en/skater/summary", timeout=60,
-                                 params={"isAggregate": "false", "isGame": "true", "limit": 100,
-                                         "start": start, "cayenneExp": cay})
-                if r.status_code == 200:
-                    got = (r.json() or {}).get("data", []) or []
-                    break
-                if r.status_code == 429:
-                    time.sleep(5 * (att + 1))
+    """{(norm(full name), gameDate): {"points": n, "goals": n}} for a closed date range.
+
+    Rebuilt on play-by-play. The stats REST report this used to read
+    (skater/summary, isGame=true) has refused every query since 2026-12-17 -- and because the old
+    code returned a partial dict on a non-200 instead of raising, grading silently settled NOTHING
+    from that day on while still reporting success.
+
+    One request per game. rosterSpots supplies FULL names, which matters: the boxscore only
+    carries "C. McDavid" and would not join to this log's full-name key at all. Goal events supply
+    every point, SHORTHANDED INCLUDED -- the bet is 1+ points at any strength, so this must not
+    reuse the board's EV/PP-only split.
+
+    Every DRESSED skater is emitted, with zeros when he did not score. That is load-bearing for
+    grade(): a skater missing from this dict is read as "never dressed", which voids the bet, so
+    omitting a scoreless skater would quietly delete real losses.
+    """
+    out = {}
+    try:
+        day = dt.date.fromisoformat(d0)
+        last = dt.date.fromisoformat(d1)
+    except Exception:
+        return out
+    while day <= last:
+        js = _apiweb("score/%s" % day.isoformat())
+        for g in ((js or {}).get("games") or []):
+            if g.get("gameType") != 2 or g.get("gameState") not in ("FINAL", "OFF"):
+                continue
+            gd = g.get("gameDate") or day.isoformat()
+            pbp = _apiweb("gamecenter/%s/play-by-play" % g["id"])
+            if not pbp:
+                print("[pts]   ! no play-by-play for game %s -- left ungraded" % g["id"])
+                continue
+            names = {}
+            for r in pbp.get("rosterSpots", []):
+                if r.get("positionCode") == "G":
                     continue
-                print("[pts]   ! outcomes status %s" % r.status_code)
-                return out
-            except Exception as e:
-                print("[pts]   ! %s" % e)
-                time.sleep(4 * (att + 1))
-        if not got:
-            return out
-        for x in got:
-            out[(norm(x.get("skaterFullName")), x.get("gameDate"))] = x
-        start += 100
-        if len(got) < 100:
-            break
-        time.sleep(0.8)
+                nm = "%s %s" % ((r.get("firstName") or {}).get("default", ""),
+                                (r.get("lastName") or {}).get("default", ""))
+                names[r["playerId"]] = nm.strip()
+            tally = dict((pid, {"points": 0, "goals": 0}) for pid in names)
+            for pl in pbp.get("plays", []):
+                if pl.get("typeDescKey") != "goal":
+                    continue
+                dd = pl.get("details") or {}
+                if dd.get("scoringPlayerId") in tally:
+                    tally[dd["scoringPlayerId"]]["goals"] += 1
+                for who in (dd.get("scoringPlayerId"), dd.get("assist1PlayerId"),
+                            dd.get("assist2PlayerId")):
+                    if who in tally:
+                        tally[who]["points"] += 1
+            for pid, nm in names.items():
+                out[(norm(nm), gd)] = tally[pid]
+            time.sleep(0.05)
+        day += dt.timedelta(days=1)
     return out
 
 
 def grade(log):
     """Fill y_point / y_goal for rows whose game date has closed. Ungraded rows stay ungraded:
     a skater who never dressed voids the bet and must not be counted as a loss."""
-    today = dt.date.today().isoformat()
+    today = dt.date.today()
+    # Only look back GRADE_WINDOW_D. A result is known within a day, so anything still ungraded
+    # after that is a skater who never dressed -- a VOID, which by design stays ungraded forever.
+    # Without this bound todo[0] is pinned to the oldest void in the log (2026-11-03) and the
+    # range re-pulled every run grows without limit; at one request per game that is now the
+    # difference between ~10 requests a run and ~450.
+    floor = (today - dt.timedelta(days=GRADE_WINDOW_D)).isoformat()
+    today = today.isoformat()
     todo = sorted({r["gameDate"] for r in log.values()
-                   if not str(r.get("y_point", "")).strip() and r["gameDate"] < today})
+                   if not str(r.get("y_point", "")).strip()
+                   and floor <= r["gameDate"] < today})
     if not todo:
         print("[pts] nothing to grade")
         return log, 0
     print("[pts] grading %d date(s): %s .. %s" % (len(todo), todo[0], todo[-1]))
-    o = outcomes(todo[0], todo[-1])
+    o = outcomes(todo[0], todo[-1])    # contiguous span of the window, not of the whole log
     print("[pts] pulled %d player-game outcomes" % len(o))
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%MZ")
     n = 0
