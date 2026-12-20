@@ -1,201 +1,21 @@
 {
  "meta": {
-  "generated": "2026-12-20 17:49Z",
-  "n_rows": 20,
-  "n_fights": 10,
-  "n_cards": 5,
+  "generated": "2026-12-20 23:41Z",
+  "n_rows": 14,
+  "n_fights": 7,
+  "n_cards": 4,
   "books": [
    "draftkings",
    "espnbet",
    "fanduel"
   ],
-  "credits_left": "85056",
+  "credits_left": "84673",
   "sports": [
    "Boxing"
   ],
   "note": "moneyline line-shopping board; no fight model and no claimed edge. ev_best = best book's price vs the books' own no-vig consensus, i.e. the SHOPPING gain, not an independent edge."
  },
  "rows": [
-  {
-   "sport": "Boxing",
-   "fighter": "Samuel Takyi",
-   "opponent": "Reece Bellotti",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T19:10:00Z",
-   "is_main": false,
-   "best_price": -300,
-   "best_book": "espnbet",
-   "worst_price": -300,
-   "n_books": 1,
-   "fair_p": 0.7091,
-   "mkt_p": 0.75,
-   "ev_best": -5.45,
-   "shop_gain": 0.0,
-   "hedge_price": 225,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0577,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": -300,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Reece Bellotti",
-   "opponent": "Samuel Takyi",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T19:10:00Z",
-   "is_main": false,
-   "best_price": 225,
-   "best_book": "espnbet",
-   "worst_price": 225,
-   "n_books": 1,
-   "fair_p": 0.2909,
-   "mkt_p": 0.3077,
-   "ev_best": -5.45,
-   "shop_gain": 0.0,
-   "hedge_price": -300,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0577,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": 225,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Jonathan Tetteh",
-   "opponent": "Elvis Ahorgah",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T20:00:00Z",
-   "is_main": false,
-   "best_price": -1000,
-   "best_book": "espnbet",
-   "worst_price": -1000,
-   "n_books": 1,
-   "fair_p": 0.8553,
-   "mkt_p": 0.9091,
-   "ev_best": -5.92,
-   "shop_gain": 0.0,
-   "hedge_price": 550,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0629,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": -1000,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Elvis Ahorgah",
-   "opponent": "Jonathan Tetteh",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T20:00:00Z",
-   "is_main": false,
-   "best_price": 550,
-   "best_book": "espnbet",
-   "worst_price": 550,
-   "n_books": 1,
-   "fair_p": 0.1447,
-   "mkt_p": 0.1538,
-   "ev_best": -5.92,
-   "shop_gain": 0.0,
-   "hedge_price": -1000,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0629,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "espnbet",
-     "price": 550,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Theophilous Allotey",
-   "opponent": "Charlie Edwards",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T21:00:00Z",
-   "is_main": false,
-   "best_price": -350,
-   "best_book": "fanduel",
-   "worst_price": -350,
-   "n_books": 1,
-   "fair_p": 0.7196,
-   "mkt_p": 0.7778,
-   "ev_best": -7.48,
-   "shop_gain": 0.0,
-   "hedge_price": 230,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0808,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": -350,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Charlie Edwards",
-   "opponent": "Theophilous Allotey",
-   "card": "2026-12-20 - Tony Yoka vs Jarrell Miller",
-   "card_date": "2026-12-20",
-   "commence": "2026-12-20T21:00:00Z",
-   "is_main": false,
-   "best_price": 230,
-   "best_book": "fanduel",
-   "worst_price": 230,
-   "n_books": 1,
-   "fair_p": 0.2804,
-   "mkt_p": 0.303,
-   "ev_best": -7.48,
-   "shop_gain": 0.0,
-   "hedge_price": -350,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0808,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 230,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
   {
    "sport": "Boxing",
    "fighter": "Mizuki Hiruta",
@@ -458,12 +278,12 @@
    "is_main": false,
    "best_price": -225,
    "best_book": "espnbet",
-   "worst_price": -300,
+   "worst_price": -285,
    "n_books": 3,
-   "fair_p": 0.7026,
+   "fair_p": 0.6828,
    "mkt_p": 0.6923,
-   "ev_best": 1.49,
-   "shop_gain": 0.0577,
+   "ev_best": -1.38,
+   "shop_gain": 0.048,
    "hedge_price": 220,
    "hedge_book": "draftkings",
    "combined_hold": 0.0048,
@@ -477,14 +297,14 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -285,
+     "book": "fanduel",
+     "price": -260,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": -300,
+     "book": "draftkings",
+     "price": -285,
      "best": false,
      "bettable": true
     }
@@ -502,9 +322,9 @@
    "best_book": "draftkings",
    "worst_price": 162,
    "n_books": 3,
-   "fair_p": 0.2974,
+   "fair_p": 0.3172,
    "mkt_p": 0.3125,
-   "ev_best": -4.83,
+   "ev_best": 1.52,
    "shop_gain": 0.0692,
    "hedge_price": -225,
    "hedge_book": "espnbet",
@@ -520,7 +340,7 @@
     },
     {
      "book": "fanduel",
-     "price": 215,
+     "price": 198,
      "best": false,
      "bettable": true
     },
