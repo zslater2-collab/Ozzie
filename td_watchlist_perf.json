@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "played-but-no-stat graded as a result; inactive voided; excluded weeks [(2026, 3)] (bad logged prices)",
   "excluded_weeks": [
     [
@@ -8,15 +8,15 @@
     ]
   ],
   "markets": {
-    "RECV_under_combo": {
-      "n": 304,
-      "hit": 0.6151,
-      "roi": 0.1255
-    },
     "ATD_longshot": {
       "n": 521,
       "hit": 0.0557,
       "roi": 0.239
+    },
+    "RECV_under_combo": {
+      "n": 304,
+      "hit": 0.6151,
+      "roi": 0.1255
     }
   },
   "focus_slice": {
@@ -27,6 +27,11 @@
     "units": 124.5
   },
   "focus_by_price_band": {
+    "core <=+2000": {
+      "n": 288,
+      "hit": 0.0625,
+      "roi": 0.1059
+    },
     "deep >+6000": {
       "n": 2,
       "hit": 0.0,
@@ -36,11 +41,6 @@
       "n": 231,
       "hit": 0.0476,
       "roi": 0.4156
-    },
-    "core <=+2000": {
-      "n": 288,
-      "hit": 0.0625,
-      "roi": 0.1059
     }
   },
   "recv_by_line": {
