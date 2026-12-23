@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated": "2026-12-23 00:34Z",
+  "generated": "2026-12-23 19:37Z",
   "n_rows": 18,
   "n_fights": 9,
-  "n_cards": 2,
+  "n_cards": 4,
   "books": [
    "betmgm",
    "draftkings",
    "espnbet",
    "fanduel"
   ],
-  "credits_left": "82887",
+  "credits_left": "82709",
   "sports": [
    "Boxing"
   ],
@@ -19,90 +19,36 @@
  "rows": [
   {
    "sport": "Boxing",
-   "fighter": "Alistair Overeem",
-   "opponent": "Errol Zimmerman",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T15:00:00Z",
-   "is_main": false,
-   "best_price": -850,
-   "best_book": "fanduel",
-   "worst_price": -850,
-   "n_books": 1,
-   "fair_p": 0.8311,
-   "mkt_p": 0.8947,
-   "ev_best": -7.11,
-   "shop_gain": 0.0,
-   "hedge_price": 450,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0766,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": -850,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Errol Zimmerman",
-   "opponent": "Alistair Overeem",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T15:00:00Z",
-   "is_main": false,
-   "best_price": 450,
-   "best_book": "fanduel",
-   "worst_price": 450,
-   "n_books": 1,
-   "fair_p": 0.1689,
-   "mkt_p": 0.1818,
-   "ev_best": -7.11,
-   "shop_gain": 0.0,
-   "hedge_price": -850,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0766,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 450,
-     "best": true,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
    "fighter": "Yokasta Valle",
    "opponent": "Brook Sibrian",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T15:15:00Z",
+   "commence": "2026-12-24T15:30:00Z",
    "is_main": false,
-   "best_price": -600,
+   "best_price": -525,
    "best_book": "draftkings",
-   "worst_price": -800,
+   "worst_price": -750,
    "n_books": 4,
-   "fair_p": 0.8139,
-   "mkt_p": 0.8571,
-   "ev_best": -5.05,
-   "shop_gain": 0.0317,
-   "hedge_price": 450,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.039,
+   "fair_p": 0.8035,
+   "mkt_p": 0.84,
+   "ev_best": -4.35,
+   "shop_gain": 0.0424,
+   "hedge_price": 400,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.04,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "draftkings",
-     "price": -600,
+     "price": -525,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -600,
+     "best": false,
      "bettable": true
     },
     {
@@ -116,12 +62,6 @@
      "price": -750,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -800,
-     "best": false,
-     "bettable": true
     }
    ]
   },
@@ -131,43 +71,43 @@
    "opponent": "Yokasta Valle",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T15:15:00Z",
+   "commence": "2026-12-24T15:30:00Z",
    "is_main": false,
-   "best_price": 450,
-   "best_book": "espnbet",
-   "worst_price": 400,
+   "best_price": 400,
+   "best_book": "fanduel",
+   "worst_price": 350,
    "n_books": 4,
-   "fair_p": 0.1861,
-   "mkt_p": 0.1818,
-   "ev_best": 2.38,
-   "shop_gain": 0.0182,
-   "hedge_price": -600,
+   "fair_p": 0.1965,
+   "mkt_p": 0.2,
+   "ev_best": -1.73,
+   "shop_gain": 0.0222,
+   "hedge_price": -525,
    "hedge_book": "draftkings",
-   "combined_hold": 0.039,
+   "combined_hold": 0.04,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
-     "book": "espnbet",
-     "price": 450,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 400,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 400,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "betmgm",
      "price": 400,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 360,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 350,
      "best": false,
      "bettable": true
     }
@@ -179,7 +119,7 @@
    "opponent": "Stephanie Silva",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T16:00:00Z",
+   "commence": "2026-12-24T17:00:00Z",
    "is_main": false,
    "best_price": -2400,
    "best_book": "fanduel",
@@ -227,7 +167,7 @@
    "opponent": "Mizuki Hiruta",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T16:00:00Z",
+   "commence": "2026-12-24T17:00:00Z",
    "is_main": false,
    "best_price": 1100,
    "best_book": "espnbet",
@@ -275,31 +215,31 @@
    "opponent": "Narymane Benloucif",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T17:00:00Z",
+   "commence": "2026-12-24T18:00:00Z",
    "is_main": false,
-   "best_price": -8000,
-   "best_book": "fanduel",
+   "best_price": -4000,
+   "best_book": "draftkings",
    "worst_price": -25000,
    "n_books": 3,
-   "fair_p": 0.9541,
-   "mkt_p": 0.9877,
-   "ev_best": -3.4,
-   "shop_gain": 0.0084,
+   "fair_p": 0.9398,
+   "mkt_p": 0.9756,
+   "ev_best": -3.67,
+   "shop_gain": 0.0204,
    "hedge_price": 2500,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0261,
-   "low_hold": false,
+   "combined_hold": 0.0141,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": -8000,
+     "book": "draftkings",
+     "price": -4000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -10000,
+     "book": "fanduel",
+     "price": -8000,
      "best": false,
      "bettable": true
     },
@@ -317,20 +257,20 @@
    "opponent": "Skye Nicolson",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
-   "commence": "2026-12-24T17:00:00Z",
+   "commence": "2026-12-24T18:00:00Z",
    "is_main": false,
    "best_price": 2500,
    "best_book": "espnbet",
-   "worst_price": 1600,
+   "worst_price": 1200,
    "n_books": 3,
-   "fair_p": 0.0459,
+   "fair_p": 0.0602,
    "mkt_p": 0.0385,
-   "ev_best": 19.31,
-   "shop_gain": 0.0204,
-   "hedge_price": -8000,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0261,
-   "low_hold": false,
+   "ev_best": 56.58,
+   "shop_gain": 0.0385,
+   "hedge_price": -4000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0141,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
@@ -340,14 +280,254 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 2000,
+     "book": "fanduel",
+     "price": 1480,
      "best": false,
      "bettable": true
     },
     {
+     "book": "draftkings",
+     "price": 1200,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Jahmal Harvey",
+   "opponent": "Craig Morgan",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": -5000,
+   "best_book": "draftkings",
+   "worst_price": -8000,
+   "n_books": 2,
+   "fair_p": 0.9369,
+   "mkt_p": 0.9804,
+   "ev_best": -4.43,
+   "shop_gain": 0.0073,
+   "hedge_price": 1420,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0462,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -5000,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "fanduel",
-     "price": 1600,
+     "price": -8000,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Alistair Overeem",
+   "opponent": "Errol Zimmerman",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": -425,
+   "best_book": "draftkings",
+   "worst_price": -550,
+   "n_books": 2,
+   "fair_p": 0.7762,
+   "mkt_p": 0.8095,
+   "ev_best": -4.12,
+   "shop_gain": 0.0366,
+   "hedge_price": 340,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0368,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": -425,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -550,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Chantelle Cameron",
+   "opponent": "Mikaela Mayer",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": -200,
+   "best_book": "betmgm",
+   "worst_price": -240,
+   "n_books": 4,
+   "fair_p": 0.6553,
+   "mkt_p": 0.6667,
+   "ev_best": -1.71,
+   "shop_gain": 0.0392,
+   "hedge_price": 188,
+   "hedge_book": "fanduel",
+   "combined_hold": 0.0139,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -225,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -225,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -240,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Mikaela Mayer",
+   "opponent": "Chantelle Cameron",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": 188,
+   "best_book": "fanduel",
+   "worst_price": 150,
+   "n_books": 4,
+   "fair_p": 0.3447,
+   "mkt_p": 0.3472,
+   "ev_best": -0.73,
+   "shop_gain": 0.0528,
+   "hedge_price": -200,
+   "hedge_book": "betmgm",
+   "combined_hold": 0.0139,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 188,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 185,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 162,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 150,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Errol Zimmerman",
+   "opponent": "Alistair Overeem",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": 340,
+   "best_book": "fanduel",
+   "worst_price": 300,
+   "n_books": 2,
+   "fair_p": 0.2238,
+   "mkt_p": 0.2273,
+   "ev_best": -1.51,
+   "shop_gain": 0.0227,
+   "hedge_price": -425,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0368,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 340,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 300,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "Boxing",
+   "fighter": "Craig Morgan",
+   "opponent": "Jahmal Harvey",
+   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
+   "card_date": "2026-12-24",
+   "commence": "2026-12-24T19:00:00Z",
+   "is_main": false,
+   "best_price": 1420,
+   "best_book": "fanduel",
+   "worst_price": 1400,
+   "n_books": 2,
+   "fair_p": 0.0631,
+   "mkt_p": 0.0658,
+   "ev_best": -4.15,
+   "shop_gain": 0.0009,
+   "hedge_price": -5000,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0462,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 1420,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 1400,
      "best": false,
      "bettable": true
     }
@@ -451,209 +631,41 @@
   },
   {
    "sport": "Boxing",
-   "fighter": "Jahmal Harvey",
-   "opponent": "Craig Morgan",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T22:00:00Z",
-   "is_main": false,
-   "best_price": -5000,
-   "best_book": "draftkings",
-   "worst_price": -8000,
-   "n_books": 2,
-   "fair_p": 0.9379,
-   "mkt_p": 0.9804,
-   "ev_best": -4.33,
-   "shop_gain": 0.0073,
-   "hedge_price": 1600,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0392,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": -5000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -8000,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Chantelle Cameron",
-   "opponent": "Mikaela Mayer",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T22:00:00Z",
-   "is_main": false,
-   "best_price": -225,
-   "best_book": "fanduel",
-   "worst_price": -240,
-   "n_books": 4,
-   "fair_p": 0.6587,
-   "mkt_p": 0.6923,
-   "ev_best": -4.85,
-   "shop_gain": 0.0136,
-   "hedge_price": 188,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0395,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": -225,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -225,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -225,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -240,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Mikaela Mayer",
-   "opponent": "Chantelle Cameron",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T22:00:00Z",
-   "is_main": false,
-   "best_price": 188,
-   "best_book": "fanduel",
-   "worst_price": 162,
-   "n_books": 4,
-   "fair_p": 0.3413,
-   "mkt_p": 0.3472,
-   "ev_best": -1.71,
-   "shop_gain": 0.0345,
-   "hedge_price": -225,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0395,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 188,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 185,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 170,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 162,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
-   "fighter": "Craig Morgan",
-   "opponent": "Jahmal Harvey",
-   "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
-   "card_date": "2026-12-24",
-   "commence": "2026-12-24T22:00:00Z",
-   "is_main": false,
-   "best_price": 1600,
-   "best_book": "fanduel",
-   "worst_price": 1300,
-   "n_books": 2,
-   "fair_p": 0.0621,
-   "mkt_p": 0.0588,
-   "ev_best": 5.5,
-   "shop_gain": 0.0126,
-   "hedge_price": -5000,
-   "hedge_book": "draftkings",
-   "combined_hold": 0.0392,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 1600,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "Boxing",
    "fighter": "Jake Paul",
    "opponent": "C\u00e9dric Doumb\u00e9",
    "card": "2026-12-24 - C\u00e9dric Doumb\u00e9 vs Jake Paul",
    "card_date": "2026-12-24",
    "commence": "2026-12-24T22:30:00Z",
    "is_main": true,
-   "best_price": -270,
-   "best_book": "fanduel",
-   "worst_price": -275,
+   "best_price": -250,
+   "best_book": "draftkings",
+   "worst_price": -300,
    "n_books": 3,
    "fair_p": 0.7002,
-   "mkt_p": 0.7297,
-   "ev_best": -4.05,
-   "shop_gain": 0.0036,
-   "hedge_price": 225,
+   "mkt_p": 0.7143,
+   "ev_best": -1.98,
+   "shop_gain": 0.0357,
+   "hedge_price": 240,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0374,
-   "low_hold": false,
+   "combined_hold": 0.0084,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": -270,
+     "book": "draftkings",
+     "price": -250,
      "best": true,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": -275,
+     "book": "fanduel",
+     "price": -270,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -275,
+     "book": "espnbet",
+     "price": -300,
      "best": false,
      "bettable": true
     }
@@ -667,23 +679,23 @@
    "card_date": "2026-12-24",
    "commence": "2026-12-24T22:30:00Z",
    "is_main": true,
-   "best_price": 225,
+   "best_price": 240,
    "best_book": "espnbet",
-   "worst_price": 210,
+   "worst_price": 190,
    "n_books": 3,
    "fair_p": 0.2998,
-   "mkt_p": 0.3077,
-   "ev_best": -2.55,
-   "shop_gain": 0.0149,
-   "hedge_price": -270,
-   "hedge_book": "fanduel",
-   "combined_hold": 0.0374,
-   "low_hold": false,
+   "mkt_p": 0.2941,
+   "ev_best": 1.94,
+   "shop_gain": 0.0507,
+   "hedge_price": -250,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0084,
+   "low_hold": true,
    "arb": false,
    "book_prices": [
     {
      "book": "espnbet",
-     "price": 225,
+     "price": 240,
      "best": true,
      "bettable": true
     },
@@ -695,7 +707,7 @@
     },
     {
      "book": "draftkings",
-     "price": 210,
+     "price": 190,
      "best": false,
      "bettable": true
     }
