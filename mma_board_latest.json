@@ -1,17 +1,19 @@
 {
  "meta": {
-  "generated": "2026-12-26 18:10Z",
-  "n_rows": 2,
-  "n_fights": 1,
-  "n_cards": 3,
+  "generated": "2026-12-26 23:46Z",
+  "n_rows": 4,
+  "n_fights": 2,
+  "n_cards": 4,
   "books": [
    "draftkings",
    "espnbet",
-   "fanduel"
+   "fanduel",
+   "williamhill_us"
   ],
-  "credits_left": "81278",
+  "credits_left": "80681",
   "sports": [
-   "Boxing"
+   "Boxing",
+   "MMA"
   ],
   "note": "moneyline line-shopping board; no fight model and no claimed edge. ev_best = best book's price vs the books' own no-vig consensus, i.e. the SHOPPING gain, not an independent edge."
  },
@@ -95,6 +97,102 @@
     {
      "book": "draftkings",
      "price": 1200,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Steve Garcia Jr.",
+   "opponent": "Yair Rodriguez",
+   "card": "2027-01-16 - Steve Garcia Jr. vs Yair Rodriguez",
+   "card_date": "2027-01-16",
+   "commence": "2027-01-16T22:00:00Z",
+   "is_main": true,
+   "best_price": -115,
+   "best_book": "espnbet",
+   "worst_price": -140,
+   "n_books": 4,
+   "fair_p": 0.5457,
+   "mkt_p": 0.5349,
+   "ev_best": 2.02,
+   "shop_gain": 0.0484,
+   "hedge_price": 114,
+   "hedge_book": "draftkings",
+   "combined_hold": 0.0022,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -115,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -135,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": -135,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": -140,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Yair Rodriguez",
+   "opponent": "Steve Garcia Jr.",
+   "card": "2027-01-16 - Steve Garcia Jr. vs Yair Rodriguez",
+   "card_date": "2027-01-16",
+   "commence": "2027-01-16T22:00:00Z",
+   "is_main": true,
+   "best_price": 114,
+   "best_book": "draftkings",
+   "worst_price": -105,
+   "n_books": 4,
+   "fair_p": 0.4543,
+   "mkt_p": 0.4673,
+   "ev_best": -2.77,
+   "shop_gain": 0.0449,
+   "hedge_price": -115,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0022,
+   "low_hold": true,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 114,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 110,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 105,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -105,
      "best": false,
      "bettable": true
     }
