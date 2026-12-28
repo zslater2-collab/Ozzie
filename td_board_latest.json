@@ -1,11 +1,111 @@
 {
  "meta": {
-  "generated": "2026-12-27 22:59Z",
+  "generated": "2026-12-28 02:56Z",
   "season": 2026,
   "best_book_rule": "shop DK+FD; Caesars runs rich",
   "note": "role x market implied total, Platt-calibrated. Efficient market -> decision aid, not edge."
  },
  "rows": [
+  {
+   "player": "Devin Singletary",
+   "nkey": "devin singletary",
+   "pos": "RB",
+   "team": "NYG",
+   "opp": "DET",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 22.0,
+   "td_share": 0.098,
+   "model_p_cal": 0.239,
+   "thin": false,
+   "snap_share": 0.34,
+   "best_price": 2200,
+   "best_book": "fanduel",
+   "mkt_p": 0.047619047619047616,
+   "n_books": 7,
+   "mkt_p_consensus": 0.047619047619047616,
+   "edge": 0.19138095238095237,
+   "flag": "",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
+   "book_prices": [
+    {
+     "book": "fanduel",
+     "price": 2200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 2200,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 2000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 2000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "betmgm",
+     "price": 1750,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "ballybet",
+     "price": 1200,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "player": "Mitchell Tinsley",
+   "nkey": "mitchell tinsley",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.082,
+   "model_p_cal": 0.25,
+   "thin": false,
+   "snap_share": 0.22,
+   "best_price": 1500,
+   "best_book": "fanatics",
+   "mkt_p": 0.0625,
+   "n_books": 1,
+   "mkt_p_consensus": 0.0625,
+   "edge": 0.1875,
+   "flag": "H1-longshot-watch",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 1500,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
   {
    "player": "Theo Johnson",
    "nkey": "theo johnson",
@@ -21,122 +121,54 @@
    "snap_share": 0.27,
    "best_price": 1750,
    "best_book": "betmgm",
-   "mkt_p": 0.0625,
+   "mkt_p": 0.07142857142857142,
    "n_books": 7,
-   "mkt_p_consensus": 0.0625,
-   "edge": 0.1945,
-   "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 1750,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1500,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 1400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1150,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Devin Singletary",
-   "nkey": "devin singletary",
-   "pos": "RB",
-   "team": "NYG",
-   "opp": "DET",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 22.0,
-   "td_share": 0.098,
-   "model_p_cal": 0.239,
-   "thin": false,
-   "snap_share": 0.34,
-   "best_price": 2500,
-   "best_book": "fanatics",
-   "mkt_p": 0.05,
-   "n_books": 7,
-   "mkt_p_consensus": 0.05,
-   "edge": 0.189,
+   "mkt_p_consensus": 0.07142857142857142,
+   "edge": 0.18557142857142858,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
     {
-     "book": "fanatics",
-     "price": 2500,
+     "book": "betmgm",
+     "price": 1750,
      "best": true,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 2200,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 2000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1900,
+     "price": 1500,
      "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": 1800,
+     "price": 1400,
      "best": false,
      "bettable": true
     },
     {
-     "book": "betmgm",
-     "price": 1750,
+     "book": "draftkings",
+     "price": 1300,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 1300,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1300,
      "best": false,
      "bettable": true
     },
     {
      "book": "ballybet",
-     "price": 1200,
+     "price": 1150,
      "best": false,
      "bettable": true
     }
@@ -150,28 +182,22 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.122,
-   "model_p_cal": 0.296,
+   "model_p_cal": 0.299,
    "thin": false,
    "snap_share": 0.42,
    "best_price": 700,
-   "best_book": "draftkings",
-   "mkt_p": 0.125,
+   "best_book": "fanduel",
+   "mkt_p": 0.13333333333333333,
    "n_books": 6,
-   "mkt_p_consensus": 0.125,
-   "edge": 0.17099999999999999,
+   "mkt_p_consensus": 0.13333333333333333,
+   "edge": 0.16566666666666666,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
     {
      "book": "fanduel",
      "price": 700,
@@ -179,20 +205,8 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 675,
+     "book": "draftkings",
+     "price": 650,
      "best": false,
      "bettable": true
     },
@@ -201,407 +215,151 @@
      "price": 650,
      "best": false,
      "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Chris Rodriguez Jr.",
-   "nkey": "chris rodriguez",
-   "pos": "RB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.115,
-   "model_p_cal": 0.298,
-   "thin": false,
-   "snap_share": 0.27,
-   "best_price": 650,
-   "best_book": "fanduel",
-   "mkt_p": 0.14285714285714285,
-   "n_books": 7,
-   "mkt_p_consensus": 0.14285714285714285,
-   "edge": 0.15514285714285714,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
+    },
     {
-     "book": "fanduel",
+     "book": "fanatics",
      "price": 650,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
-     "book": "betmgm",
+     "book": "espnbet",
+     "price": 650,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
      "price": 625,
      "best": false,
      "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 575,
-     "best": false,
-     "bettable": true
     }
    ]
   },
   {
-   "player": "Brian Thomas Jr.",
-   "nkey": "brian thomas",
+   "player": "Elijah Sarratt",
+   "nkey": "elijah sarratt",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.122,
-   "model_p_cal": 0.305,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.063,
+   "model_p_cal": 0.191,
    "thin": false,
-   "snap_share": 0.48,
-   "best_price": 500,
-   "best_book": "ballybet",
-   "mkt_p": 0.17391304347826086,
-   "n_books": 7,
-   "mkt_p_consensus": 0.17391304347826086,
-   "edge": 0.13108695652173913,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "ballybet",
-     "price": 500,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 500,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 490,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 475,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 425,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Quintin Morris",
-   "nkey": "quintin morris",
-   "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.037,
-   "model_p_cal": 0.173,
-   "thin": false,
-   "snap_share": 0.16,
-   "best_price": 2500,
-   "best_book": "draftkings",
-   "mkt_p": 0.047619047619047616,
-   "n_books": 6,
-   "mkt_p_consensus": 0.047619047619047616,
-   "edge": 0.12538095238095237,
+   "snap_share": 0.26,
+   "best_price": 1700,
+   "best_book": "fanatics",
+   "mkt_p": 0.05555555555555555,
+   "n_books": 1,
+   "mkt_p_consensus": 0.05555555555555555,
+   "edge": 0.13544444444444445,
    "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 2500,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": 2200,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 2000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 2000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 2000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1800,
-     "best": false,
+     "price": 1700,
+     "best": true,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Ameer Abdullah",
-   "nkey": "ameer abdullah",
-   "pos": "RB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.046,
-   "model_p_cal": 0.193,
-   "thin": false,
-   "snap_share": 0.1,
-   "best_price": 1400,
-   "best_book": "draftkings",
-   "mkt_p": 0.07142857142857142,
-   "n_books": 7,
-   "mkt_p_consensus": 0.07142857142857142,
-   "edge": 0.12157142857142858,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1400,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1200,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Travis Hunter",
-   "nkey": "travis hunter",
+   "player": "Colbie Young",
+   "nkey": "colbie young",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.062,
-   "model_p_cal": 0.223,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.048,
+   "model_p_cal": 0.194,
    "thin": false,
-   "snap_share": 0.11,
-   "best_price": 825,
-   "best_book": "betmgm",
-   "mkt_p": 0.125,
-   "n_books": 7,
-   "mkt_p_consensus": 0.125,
-   "edge": 0.098,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 825,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 675,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 650,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Jonathan Mingo",
-   "nkey": "jonathan mingo",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.034,
-   "model_p_cal": 0.158,
-   "thin": false,
-   "snap_share": 0.21,
-   "best_price": 2200,
-   "best_book": "betmgm",
+   "snap_share": 0.3,
+   "best_price": 1500,
+   "best_book": "fanatics",
    "mkt_p": 0.0625,
-   "n_books": 7,
+   "n_books": 1,
    "mkt_p_consensus": 0.0625,
-   "edge": 0.0955,
+   "edge": 0.1315,
    "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 1500,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1500,
-     "best": false,
-     "bettable": true
-    },
     {
      "book": "fanatics",
      "price": 1500,
-     "best": false,
+     "best": true,
      "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "player": "Joe Burrow",
+   "nkey": "joe burrow",
+   "pos": "QB",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.077,
+   "model_p_cal": 0.243,
+   "thin": false,
+   "snap_share": 0.97,
+   "best_price": 700,
+   "best_book": "fanatics",
+   "mkt_p": 0.125,
+   "n_books": 1,
+   "mkt_p_consensus": 0.125,
+   "edge": 0.118,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
     {
-     "book": "espnbet",
-     "price": 1500,
-     "best": false,
+     "book": "fanatics",
+     "price": 700,
+     "best": true,
      "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "player": "Josh Cuevas",
+   "nkey": "josh cuevas",
+   "pos": "WR/TE",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.057,
+   "model_p_cal": 0.182,
+   "thin": false,
+   "snap_share": 0.22,
+   "best_price": 1200,
+   "best_book": "fanatics",
+   "mkt_p": 0.07692307692307693,
+   "n_books": 1,
+   "mkt_p_consensus": 0.07692307692307693,
+   "edge": 0.10507692307692307,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
     {
-     "book": "ballybet",
-     "price": 1300,
-     "best": false,
+     "book": "fanatics",
+     "price": 1200,
+     "best": true,
      "bettable": true
     }
    ]
@@ -637,12 +395,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 3500,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "betmgm",
      "price": 3500,
      "best": true,
@@ -650,12 +402,18 @@
     },
     {
      "book": "draftkings",
-     "price": 2800,
+     "price": 3000,
      "best": false,
      "bettable": true
     },
     {
      "book": "williamhill_us",
+     "price": 2800,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
      "price": 2800,
      "best": false,
      "bettable": true
@@ -675,69 +433,97 @@
    ]
   },
   {
-   "player": "KaVontae Turpin",
-   "nkey": "kavontae turpin",
+   "player": "Andrei Iosivas",
+   "nkey": "andrei iosivas",
    "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.028,
-   "model_p_cal": 0.143,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.065,
+   "model_p_cal": 0.224,
    "thin": false,
-   "snap_share": 0.15,
-   "best_price": 1200,
-   "best_book": "draftkings",
-   "mkt_p": 0.08333333333333333,
-   "n_books": 7,
-   "mkt_p_consensus": 0.08333333333333333,
-   "edge": 0.05966666666666666,
+   "snap_share": 0.52,
+   "best_price": 550,
+   "best_book": "fanatics",
+   "mkt_p": 0.15384615384615385,
+   "n_books": 1,
+   "mkt_p_consensus": 0.15384615384615385,
+   "edge": 0.07015384615384615,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 1200,
+     "book": "fanatics",
+     "price": 550,
      "best": true,
      "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 1150,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1100,
-     "best": false,
-     "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "player": "Jacoby Brissett",
+   "nkey": "jacoby brissett",
+   "pos": "QB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.048,
+   "model_p_cal": 0.168,
+   "thin": false,
+   "snap_share": 0.97,
+   "best_price": 900,
+   "best_book": "fanatics",
+   "mkt_p": 0.1,
+   "n_books": 1,
+   "mkt_p_consensus": 0.1,
+   "edge": 0.068,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
     {
      "book": "fanatics",
-     "price": 1100,
-     "best": false,
+     "price": 900,
+     "best": true,
      "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "player": "Rasheen Ali",
+   "nkey": "rasheen ali",
+   "pos": "RB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.016,
+   "model_p_cal": 0.097,
+   "thin": false,
+   "snap_share": 0.01,
+   "best_price": 2500,
+   "best_book": "fanatics",
+   "mkt_p": 0.038461538461538464,
+   "n_books": 1,
+   "mkt_p_consensus": 0.038461538461538464,
+   "edge": 0.05853846153846154,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
     {
-     "book": "espnbet",
-     "price": 1100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 850,
-     "best": false,
+     "book": "fanatics",
+     "price": 2500,
+     "best": true,
      "bettable": true
     }
    ]
@@ -811,267 +597,97 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "nkey": "jk dobbins",
-   "pos": "RB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.142,
-   "model_p_cal": 0.328,
+   "player": "Cam Grandy",
+   "nkey": "cam grandy",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.012,
+   "model_p_cal": 0.097,
    "thin": false,
-   "snap_share": 0.31,
+   "snap_share": 0.09,
+   "best_price": 2200,
+   "best_book": "fanatics",
+   "mkt_p": 0.043478260869565216,
+   "n_books": 1,
+   "mkt_p_consensus": 0.043478260869565216,
+   "edge": 0.05352173913043479,
+   "flag": "H1-longshot-watch",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 2200,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "player": "Mike Gesicki",
+   "nkey": "mike gesicki",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.132,
+   "model_p_cal": 0.312,
+   "thin": false,
+   "snap_share": 0.42,
    "best_price": 285,
    "best_book": "fanatics",
-   "mkt_p": 0.2702702702702703,
-   "n_books": 7,
-   "mkt_p_consensus": 0.2702702702702703,
-   "edge": 0.05772972972972973,
+   "mkt_p": 0.2597402597402597,
+   "n_books": 1,
+   "mkt_p_consensus": 0.2597402597402597,
+   "edge": 0.052259740259740284,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
      "book": "fanatics",
      "price": 285,
      "best": true,
      "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 280,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 280,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 270,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 250,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 250,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 240,
-     "best": false,
-     "bettable": true
     }
    ]
   },
   {
-   "player": "Luke Schoonmaker",
-   "nkey": "luke schoonmaker",
+   "player": "Jack Endries",
+   "nkey": "jack endries",
    "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.016,
-   "model_p_cal": 0.108,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.025,
+   "model_p_cal": 0.141,
    "thin": false,
-   "snap_share": 0.21,
-   "best_price": 1900,
+   "snap_share": 0.24,
+   "best_price": 950,
    "best_book": "fanatics",
-   "mkt_p": 0.05555555555555555,
-   "n_books": 7,
-   "mkt_p_consensus": 0.05555555555555555,
-   "edge": 0.052444444444444446,
-   "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "fanatics",
-     "price": 1900,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 1700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Hunter Luepke",
-   "nkey": "hunter luepke",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.014,
-   "model_p_cal": 0.101,
-   "thin": false,
-   "snap_share": 0.2,
-   "best_price": 2200,
-   "best_book": "draftkings",
-   "mkt_p": 0.05,
-   "n_books": 7,
-   "mkt_p_consensus": 0.05,
-   "edge": 0.051000000000000004,
+   "mkt_p": 0.09523809523809523,
+   "n_books": 1,
+   "mkt_p_consensus": 0.09523809523809523,
+   "edge": 0.045761904761904754,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 2200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 2100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1900,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": 1900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1500,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Tyler Goodson",
-   "nkey": "tyler goodson",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.036,
-   "model_p_cal": 0.162,
-   "thin": false,
-   "snap_share": 0.18,
-   "best_price": 800,
-   "best_book": "fanduel",
-   "mkt_p": 0.12310606060606061,
-   "n_books": 6,
-   "mkt_p_consensus": 0.12310606060606061,
-   "edge": 0.0388939393939394,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 800,
+     "price": 950,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 725,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 700,
-     "best": false,
      "bettable": true
     }
    ]
@@ -1107,13 +723,13 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 950,
-     "best": true,
+     "book": "williamhill_us",
+     "price": 900,
+     "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "fanduel",
      "price": 900,
      "best": false,
      "bettable": true
@@ -1138,7 +754,7 @@
     },
     {
      "book": "ballybet",
-     "price": 550,
+     "price": 575,
      "best": false,
      "bettable": true
     }
@@ -1152,17 +768,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.022,
-   "model_p_cal": 0.131,
+   "model_p_cal": 0.132,
    "thin": false,
    "snap_share": 0.21,
    "best_price": 1000,
    "best_book": "fanduel",
-   "mkt_p": 0.09523809523809523,
+   "mkt_p": 0.1,
    "n_books": 7,
-   "mkt_p_consensus": 0.09523809523809523,
-   "edge": 0.03576190476190477,
+   "mkt_p_consensus": 0.1,
+   "edge": 0.032,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1175,38 +791,38 @@
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 1000,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "betmgm",
      "price": 1000,
      "best": true,
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "ballybet",
      "price": 950,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 900,
      "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 850,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
      "best": false,
      "bettable": true
     }
@@ -1227,10 +843,10 @@
    "snap_share": 0.17,
    "best_price": 1850,
    "best_book": "betmgm",
-   "mkt_p": 0.058823529411764705,
+   "mkt_p": 0.0625,
    "n_books": 7,
-   "mkt_p_consensus": 0.058823529411764705,
-   "edge": 0.03217647058823529,
+   "mkt_p_consensus": 0.0625,
+   "edge": 0.028499999999999998,
    "flag": "H1-longshot-watch",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1249,25 +865,25 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 1700,
+     "book": "williamhill_us",
+     "price": 1500,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 1600,
+     "price": 1500,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 1500,
      "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
-     "price": 1600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
      "price": 1500,
      "best": false,
      "bettable": true
@@ -1281,69 +897,33 @@
    ]
   },
   {
-   "player": "Nate Boerkircher",
-   "nkey": "nate boerkircher",
+   "player": "Drew Sample",
+   "nkey": "drew sample",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.041,
-   "model_p_cal": 0.183,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.024,
+   "model_p_cal": 0.139,
    "thin": false,
-   "snap_share": 0.51,
-   "best_price": 625,
-   "best_book": "betmgm",
-   "mkt_p": 0.15384615384615385,
-   "n_books": 7,
-   "mkt_p_consensus": 0.15384615384615385,
-   "edge": 0.02915384615384614,
+   "snap_share": 0.53,
+   "best_price": 800,
+   "best_book": "fanatics",
+   "mkt_p": 0.1111111111111111,
+   "n_books": 1,
+   "mkt_p_consensus": 0.1111111111111111,
+   "edge": 0.027888888888888907,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": 625,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 600,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 550,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 525,
-     "best": false,
+     "price": 800,
+     "best": true,
      "bettable": true
     }
    ]
@@ -1356,17 +936,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.019,
-   "model_p_cal": 0.12,
+   "model_p_cal": 0.122,
    "thin": false,
    "snap_share": 0.99,
    "best_price": 1300,
    "best_book": "ballybet",
-   "mkt_p": 0.09090909090909091,
+   "mkt_p": 0.09523809523809523,
    "n_books": 7,
-   "mkt_p_consensus": 0.09090909090909091,
-   "edge": 0.029090909090909084,
+   "mkt_p_consensus": 0.09523809523809523,
+   "edge": 0.026761904761904765,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1386,13 +966,7 @@
     },
     {
      "book": "draftkings",
-     "price": 1000,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1000,
+     "price": 950,
      "best": false,
      "bettable": true
     },
@@ -1403,13 +977,19 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 950,
+     "book": "williamhill_us",
+     "price": 900,
      "best": false,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
+     "book": "fanatics",
+     "price": 900,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
      "price": 900,
      "best": false,
      "bettable": true
@@ -1429,31 +1009,43 @@
    "model_p_cal": 0.139,
    "thin": false,
    "snap_share": 0.12,
-   "best_price": 775,
-   "best_book": "betmgm",
-   "mkt_p": 0.125,
+   "best_price": 800,
+   "best_book": "draftkings",
+   "mkt_p": 0.11764705882352941,
    "n_books": 7,
-   "mkt_p_consensus": 0.125,
-   "edge": 0.014000000000000012,
+   "mkt_p_consensus": 0.11764705882352941,
+   "edge": 0.021352941176470602,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 800,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 800,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "betmgm",
      "price": 775,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "fanduel",
      "price": 750,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "espnbet",
      "price": 750,
      "best": false,
      "bettable": true
@@ -1465,88 +1057,8 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 700,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": 440,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Dak Prescott",
-   "nkey": "dak prescott",
-   "pos": "QB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.067,
-   "model_p_cal": 0.218,
-   "thin": false,
-   "snap_share": 0.99,
-   "best_price": 450,
-   "best_book": "betmgm",
-   "mkt_p": 0.20408163265306123,
-   "n_books": 7,
-   "mkt_p_consensus": 0.20408163265306123,
-   "edge": 0.01391836734693877,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
      "price": 450,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 400,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 390,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 375,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 375,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 370,
      "best": false,
      "bettable": true
     }
@@ -1566,7 +1078,7 @@
    "thin": false,
    "snap_share": 0.2,
    "best_price": 380,
-   "best_book": "betmgm",
+   "best_book": "draftkings",
    "mkt_p": 0.2127659574468085,
    "n_books": 7,
    "mkt_p_consensus": 0.2127659574468085,
@@ -1576,6 +1088,12 @@
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
+    {
+     "book": "draftkings",
+     "price": 380,
+     "best": true,
+     "bettable": true
+    },
     {
      "book": "betmgm",
      "price": 380,
@@ -1589,80 +1107,6 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 370,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 370,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 370,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 360,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 340,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Trevor Lawrence",
-   "nkey": "trevor lawrence",
-   "pos": "QB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.063,
-   "model_p_cal": 0.225,
-   "thin": false,
-   "snap_share": 0.97,
-   "best_price": 425,
-   "best_book": "betmgm",
-   "mkt_p": 0.2127659574468085,
-   "n_books": 7,
-   "mkt_p_consensus": 0.2127659574468085,
-   "edge": 0.012234042553191493,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 425,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 410,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 400,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
      "price": 370,
      "best": false,
@@ -1675,13 +1119,13 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 350,
+     "book": "fanatics",
+     "price": 360,
      "best": false,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "ballybet",
      "price": 340,
      "best": false,
      "bettable": true
@@ -1696,9 +1140,9 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.026,
-   "model_p_cal": 0.143,
+   "model_p_cal": 0.144,
    "thin": false,
    "snap_share": 0.56,
    "best_price": 750,
@@ -1706,7 +1150,7 @@
    "mkt_p": 0.13333333333333333,
    "n_books": 7,
    "mkt_p_consensus": 0.13333333333333333,
-   "edge": 0.009666666666666657,
+   "edge": 0.010666666666666658,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1757,69 +1201,33 @@
    ]
   },
   {
-   "player": "Ryan Flournoy",
-   "nkey": "ryan flournoy",
+   "player": "Ja'Kobi Lane",
+   "nkey": "jakobi lane",
    "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.085,
-   "model_p_cal": 0.245,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.151,
+   "model_p_cal": 0.29,
    "thin": false,
-   "snap_share": 0.75,
-   "best_price": 340,
+   "snap_share": 0.58,
+   "best_price": 250,
    "best_book": "fanatics",
-   "mkt_p": 0.23809523809523808,
-   "n_books": 7,
-   "mkt_p_consensus": 0.23809523809523808,
-   "edge": 0.0069047619047619135,
+   "mkt_p": 0.2857142857142857,
+   "n_books": 1,
+   "mkt_p_consensus": 0.2857142857142857,
+   "edge": 0.004285714285714282,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
      "book": "fanatics",
-     "price": 340,
+     "price": 250,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 333,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 320,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 320,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 310,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 300,
-     "best": false,
      "bettable": true
     }
    ]
@@ -1832,17 +1240,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.008,
-   "model_p_cal": 0.079,
+   "model_p_cal": 0.08,
    "thin": false,
    "snap_share": 0.04,
    "best_price": 1200,
    "best_book": "draftkings",
-   "mkt_p": 0.07692307692307693,
+   "mkt_p": 0.08012820512820512,
    "n_books": 4,
-   "mkt_p_consensus": 0.07692307692307693,
-   "edge": 0.0020769230769230734,
+   "mkt_p_consensus": 0.08012820512820512,
+   "edge": -0.00012820512820511942,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1850,12 +1258,6 @@
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 1200,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
      "price": 1200,
      "best": true,
      "bettable": true
@@ -1871,72 +1273,10 @@
      "price": 1100,
      "best": false,
      "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Josh Cameron",
-   "nkey": "josh cameron",
-   "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.053,
-   "model_p_cal": 0.206,
-   "thin": false,
-   "snap_share": 0.48,
-   "best_price": 475,
-   "best_book": "betmgm",
-   "mkt_p": 0.20833333333333334,
-   "n_books": 7,
-   "mkt_p_consensus": 0.20833333333333334,
-   "edge": -0.002333333333333354,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 475,
-     "best": true,
-     "bettable": true
     },
     {
      "book": "fanatics",
-     "price": 420,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 390,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 380,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 375,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 375,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 375,
+     "price": 1100,
      "best": false,
      "bettable": true
     }
@@ -1955,12 +1295,12 @@
    "model_p_cal": 0.208,
    "thin": false,
    "snap_share": 0.8,
-   "best_price": 400,
+   "best_price": 425,
    "best_book": "draftkings",
-   "mkt_p": 0.21052631578947367,
+   "mkt_p": 0.20833333333333334,
    "n_books": 7,
-   "mkt_p_consensus": 0.21052631578947367,
-   "edge": -0.002526315789473682,
+   "mkt_p_consensus": 0.20833333333333334,
+   "edge": -0.00033333333333335213,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -1968,14 +1308,26 @@
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 400,
+     "price": 425,
      "best": true,
      "bettable": true
     },
     {
      "book": "fanatics",
      "price": 400,
-     "best": true,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 400,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 380,
+     "best": false,
      "bettable": true
     },
     {
@@ -1985,26 +1337,14 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
+     "book": "williamhill_us",
      "price": 375,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanduel",
-     "price": 370,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 360,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "ballybet",
-     "price": 275,
+     "price": 270,
      "best": false,
      "bettable": true
     }
@@ -2023,8 +1363,8 @@
    "model_p_cal": 0.063,
    "thin": false,
    "snap_share": 0.09,
-   "best_price": 1200,
-   "best_book": "draftkings",
+   "best_price": 1300,
+   "best_book": "fanduel",
    "mkt_p": 0.07692307692307693,
    "n_books": 7,
    "mkt_p_consensus": 0.07692307692307693,
@@ -2035,27 +1375,27 @@
    "wx_wind": 0.0,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 1200,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": 1200,
+     "price": 1300,
      "best": true,
      "bettable": true
     },
     {
      "book": "fanatics",
-     "price": 1200,
+     "price": 1300,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": 1200,
+     "best": false,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 1200,
-     "best": true,
+     "best": false,
      "bettable": true
     },
     {
@@ -2086,28 +1426,22 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.018,
-   "model_p_cal": 0.117,
+   "model_p_cal": 0.118,
    "thin": false,
    "snap_share": 0.27,
    "best_price": 700,
-   "best_book": "draftkings",
+   "best_book": "fanduel",
    "mkt_p": 0.13333333333333333,
    "n_books": 7,
    "mkt_p_consensus": 0.13333333333333333,
-   "edge": -0.016333333333333325,
+   "edge": -0.015333333333333338,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
     {
      "book": "fanduel",
      "price": 700,
@@ -2115,13 +1449,7 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 700,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
+     "book": "draftkings",
      "price": 650,
      "best": false,
      "bettable": true
@@ -2129,6 +1457,18 @@
     {
      "book": "fanatics",
      "price": 650,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 650,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 625,
      "best": false,
      "bettable": true
     },
@@ -2147,163 +1487,65 @@
    ]
   },
   {
-   "player": "DeAndre Carter",
-   "nkey": "deandre carter",
+   "player": "Dohnte Meyers",
+   "nkey": "dohnte meyers",
    "pos": "WR/TE",
-   "team": "DET",
-   "opp": "NYG",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
-   "td_share": 0.002,
-   "model_p_cal": 0.036,
-   "thin": true,
-   "snap_share": 0.01,
-   "best_price": 2900,
-   "best_book": "ballybet",
-   "mkt_p": 0.05512820512820513,
-   "n_books": 2,
-   "mkt_p_consensus": 0.05512820512820513,
-   "edge": -0.01912820512820513,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.023,
+   "model_p_cal": 0.137,
+   "thin": false,
+   "snap_share": 0.38,
+   "best_price": 525,
+   "best_book": "fanatics",
+   "mkt_p": 0.16,
+   "n_books": 1,
+   "mkt_p_consensus": 0.16,
+   "edge": -0.022999999999999993,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "ballybet",
-     "price": 2900,
+     "book": "fanatics",
+     "price": 525,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 1200,
-     "best": false,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Tanner Koziol",
-   "nkey": "tanner koziol",
+   "player": "Mark Andrews",
+   "nkey": "mark andrews",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.001,
-   "model_p_cal": 0.033,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.096,
+   "model_p_cal": 0.234,
    "thin": false,
-   "snap_share": 0.14,
-   "best_price": 2000,
-   "best_book": "draftkings",
-   "mkt_p": 0.05263157894736842,
-   "n_books": 7,
-   "mkt_p_consensus": 0.05263157894736842,
-   "edge": -0.019631578947368417,
-   "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
+   "snap_share": 0.62,
+   "best_price": 285,
+   "best_book": "fanatics",
+   "mkt_p": 0.2597402597402597,
+   "n_books": 1,
+   "mkt_p_consensus": 0.2597402597402597,
+   "edge": -0.025740259740259702,
+   "flag": "",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 2000,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 2000,
-     "best": true,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": 1900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "James Mitchell",
-   "nkey": "james mitchell",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.001,
-   "model_p_cal": 0.029,
-   "thin": false,
-   "snap_share": 0.18,
-   "best_price": 2000,
-   "best_book": "fanduel",
-   "mkt_p": 0.05263157894736842,
-   "n_books": 5,
-   "mkt_p_consensus": 0.05263157894736842,
-   "edge": -0.023631578947368417,
-   "flag": "H1-longshot-watch",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 2000,
+     "price": 285,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 1900,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 1800,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 1300,
-     "best": false,
      "bettable": true
     }
    ]
@@ -2316,17 +1558,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.113,
-   "model_p_cal": 0.285,
+   "model_p_cal": 0.288,
    "thin": false,
    "snap_share": 0.58,
-   "best_price": 280,
+   "best_price": 275,
    "best_book": "ballybet",
-   "mkt_p": 0.3149801587301587,
+   "mkt_p": 0.3225806451612903,
    "n_books": 6,
-   "mkt_p_consensus": 0.3149801587301587,
-   "edge": -0.029980158730158746,
+   "mkt_p_consensus": 0.3225806451612903,
+   "edge": -0.034580645161290335,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -2334,25 +1576,19 @@
    "book_prices": [
     {
      "book": "ballybet",
-     "price": 280,
+     "price": 275,
      "best": true,
      "bettable": true
     },
     {
      "book": "draftkings",
-     "price": 220,
+     "price": 210,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanduel",
-     "price": 220,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 215,
+     "price": 210,
      "best": false,
      "bettable": true
     },
@@ -2363,8 +1599,14 @@
      "bettable": true
     },
     {
+     "book": "williamhill_us",
+     "price": 205,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
-     "price": 210,
+     "price": 200,
      "best": false,
      "bettable": true
     }
@@ -2378,28 +1620,22 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.002,
    "model_p_cal": 0.036,
    "thin": false,
    "snap_share": 0.03,
    "best_price": 1500,
-   "best_book": "draftkings",
-   "mkt_p": 0.06666666666666667,
+   "best_book": "betmgm",
+   "mkt_p": 0.07692307692307693,
    "n_books": 7,
-   "mkt_p_consensus": 0.06666666666666667,
-   "edge": -0.03066666666666667,
-   "flag": "H1-longshot-watch",
+   "mkt_p_consensus": 0.07692307692307693,
+   "edge": -0.04092307692307693,
+   "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
-    {
-     "book": "draftkings",
-     "price": 1500,
-     "best": true,
-     "bettable": true
-    },
     {
      "book": "betmgm",
      "price": 1500,
@@ -2407,9 +1643,9 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 1500,
-     "best": true,
+     "book": "draftkings",
+     "price": 1400,
+     "best": false,
      "bettable": true
     },
     {
@@ -2425,219 +1661,53 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "espnbet",
      "price": 1200,
      "best": false,
      "bettable": true
     },
     {
+     "book": "fanduel",
+     "price": 1100,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "fanatics",
-     "price": 1000,
+     "price": 1100,
      "best": false,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Brenton Strange",
-   "nkey": "brenton strange",
+   "player": "Matthew Hibner",
+   "nkey": "matthew hibner",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.053,
-   "model_p_cal": 0.206,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.018,
+   "model_p_cal": 0.105,
    "thin": false,
-   "snap_share": 0.74,
-   "best_price": 333,
-   "best_book": "betmgm",
-   "mkt_p": 0.24691358024691357,
-   "n_books": 7,
-   "mkt_p_consensus": 0.24691358024691357,
-   "edge": -0.04091358024691358,
+   "snap_share": 0.47,
+   "best_price": 575,
+   "best_book": "fanatics",
+   "mkt_p": 0.14814814814814814,
+   "n_books": 1,
+   "mkt_p_consensus": 0.14814814814814814,
+   "edge": -0.043148148148148144,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": 333,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 320,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 310,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 305,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 300,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 275,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Jakobi Meyers",
-   "nkey": "jakobi meyers",
-   "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.159,
-   "model_p_cal": 0.346,
-   "thin": false,
-   "snap_share": 0.79,
-   "best_price": 180,
-   "best_book": "betmgm",
-   "mkt_p": 0.39215686274509803,
-   "n_books": 7,
-   "mkt_p_consensus": 0.39215686274509803,
-   "edge": -0.04615686274509806,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 180,
+     "price": 575,
      "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 160,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 156,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 155,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 155,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "Brevyn Spann-Ford",
-   "nkey": "brevyn spann ford",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.024,
-   "model_p_cal": 0.134,
-   "thin": false,
-   "snap_share": 0.57,
-   "best_price": 500,
-   "best_book": "betmgm",
-   "mkt_p": 0.18181818181818182,
-   "n_books": 7,
-   "mkt_p_consensus": 0.18181818181818182,
-   "edge": -0.047818181818181815,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": 500,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 450,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 425,
-     "best": false,
      "bettable": true
     }
    ]
@@ -2655,12 +1725,12 @@
    "model_p_cal": 0.333,
    "thin": false,
    "snap_share": 0.76,
-   "best_price": 165,
+   "best_price": 170,
    "best_book": "draftkings",
-   "mkt_p": 0.38461538461538464,
+   "mkt_p": 0.37735849056603776,
    "n_books": 7,
-   "mkt_p_consensus": 0.38461538461538464,
-   "edge": -0.05161538461538462,
+   "mkt_p_consensus": 0.37735849056603776,
+   "edge": -0.044358490566037745,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -2668,25 +1738,31 @@
    "book_prices": [
     {
      "book": "draftkings",
-     "price": 165,
+     "price": 170,
      "best": true,
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 163,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanduel",
-     "price": 160,
+     "price": 165,
      "best": false,
      "bettable": true
     },
     {
      "book": "fanatics",
-     "price": 160,
+     "price": 165,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 165,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "williamhill_us",
+     "price": 163,
      "best": false,
      "bettable": true
     },
@@ -2697,14 +1773,58 @@
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 160,
+     "book": "ballybet",
+     "price": 135,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "player": "DeAndre Carter",
+   "nkey": "deandre carter",
+   "pos": "WR/TE",
+   "team": "DET",
+   "opp": "NYG",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 28.5,
+   "td_share": 0.002,
+   "model_p_cal": 0.037,
+   "thin": true,
+   "snap_share": 0.01,
+   "best_price": 2800,
+   "best_book": "ballybet",
+   "mkt_p": 0.08712121212121213,
+   "n_books": 4,
+   "mkt_p_consensus": 0.08712121212121213,
+   "edge": -0.05012121212121213,
+   "flag": "",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
+   "book_prices": [
+    {
+     "book": "ballybet",
+     "price": 2800,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanduel",
+     "price": 1100,
      "best": false,
      "bettable": true
     },
     {
-     "book": "ballybet",
-     "price": 133,
+     "book": "williamhill_us",
+     "price": 1000,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": 1000,
      "best": false,
      "bettable": true
     }
@@ -2724,7 +1844,7 @@
    "thin": false,
    "snap_share": 0.39,
    "best_price": 260,
-   "best_book": "fanduel",
+   "best_book": "draftkings",
    "mkt_p": 0.2857142857142857,
    "n_books": 5,
    "mkt_p_consensus": 0.2857142857142857,
@@ -2735,15 +1855,15 @@
    "wx_wind": 0.0,
    "book_prices": [
     {
-     "book": "fanduel",
+     "book": "draftkings",
      "price": 260,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": 250,
-     "best": false,
+     "book": "fanduel",
+     "price": 260,
+     "best": true,
      "bettable": true
     },
     {
@@ -2760,64 +1880,104 @@
     },
     {
      "book": "ballybet",
-     "price": 230,
+     "price": 235,
      "best": false,
      "bettable": true
     }
    ]
   },
   {
-   "player": "C.J. Williams",
-   "nkey": "cj williams",
-   "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.001,
-   "model_p_cal": 0.03,
+   "player": "Derrick Henry",
+   "nkey": "derrick henry",
+   "pos": "RB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.33,
+   "model_p_cal": 0.415,
    "thin": false,
-   "snap_share": 0.1,
-   "best_price": 850,
-   "best_book": "draftkings",
-   "mkt_p": 0.11764705882352941,
-   "n_books": 5,
-   "mkt_p_consensus": 0.11764705882352941,
-   "edge": -0.08764705882352941,
+   "snap_share": 0.55,
+   "best_price": 105,
+   "best_book": "fanatics",
+   "mkt_p": 0.4878048780487805,
+   "n_books": 1,
+   "mkt_p_consensus": 0.4878048780487805,
+   "edge": -0.0728048780487805,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "draftkings",
-     "price": 850,
+     "book": "fanatics",
+     "price": 105,
      "best": true,
      "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 850,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": 750,
-     "best": false,
-     "bettable": true
-    },
+    }
+   ]
+  },
+  {
+   "player": "Tee Higgins",
+   "nkey": "tee higgins",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.167,
+   "model_p_cal": 0.348,
+   "thin": false,
+   "snap_share": 0.79,
+   "best_price": 130,
+   "best_book": "fanatics",
+   "mkt_p": 0.43478260869565216,
+   "n_books": 1,
+   "mkt_p_consensus": 0.43478260869565216,
+   "edge": -0.08678260869565219,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
     {
      "book": "fanatics",
-     "price": 750,
-     "best": false,
+     "price": 130,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "nkey": "jamarr chase",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.235,
+   "model_p_cal": 0.408,
+   "thin": false,
+   "snap_share": 0.85,
+   "best_price": 100,
+   "best_book": "fanatics",
+   "mkt_p": 0.5,
+   "n_books": 1,
+   "mkt_p_consensus": 0.5,
+   "edge": -0.09200000000000003,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 100,
+     "best": true,
      "bettable": true
     }
    ]
@@ -2837,10 +1997,10 @@
    "snap_share": 0.78,
    "best_price": 160,
    "best_book": "draftkings",
-   "mkt_p": 0.3952569169960474,
+   "mkt_p": 0.39215686274509803,
    "n_books": 7,
-   "mkt_p_consensus": 0.3952569169960474,
-   "edge": -0.10425691699604744,
+   "mkt_p_consensus": 0.39215686274509803,
+   "edge": -0.10115686274509805,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -2862,6 +2022,12 @@
      "book": "espnbet",
      "price": 160,
      "best": true,
+     "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": 155,
+     "best": false,
      "bettable": true
     },
     {
@@ -2871,12 +2037,6 @@
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": 150,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "betmgm",
      "price": 150,
      "best": false,
@@ -2884,75 +2044,7 @@
     },
     {
      "book": "ballybet",
-     "price": 128,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "George Pickens",
-   "nkey": "george pickens",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.167,
-   "model_p_cal": 0.335,
-   "thin": false,
-   "snap_share": 0.78,
-   "best_price": 125,
-   "best_book": "fanduel",
-   "mkt_p": 0.4444444444444444,
-   "n_books": 7,
-   "mkt_p_consensus": 0.4444444444444444,
-   "edge": -0.1094444444444444,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "fanduel",
-     "price": 125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": 125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 125,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 123,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 120,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": 120,
+     "price": 132,
      "best": false,
      "bettable": true
     }
@@ -2972,7 +2064,7 @@
    "thin": false,
    "snap_share": 0.6,
    "best_price": 135,
-   "best_book": "espnbet",
+   "best_book": "draftkings",
    "mkt_p": 0.43478260869565216,
    "n_books": 7,
    "mkt_p_consensus": 0.43478260869565216,
@@ -2983,6 +2075,12 @@
    "wx_wind": 0.0,
    "book_prices": [
     {
+     "book": "draftkings",
+     "price": 135,
+     "best": true,
+     "bettable": true
+    },
+    {
      "book": "espnbet",
      "price": 135,
      "best": true,
@@ -2991,12 +2089,6 @@
     {
      "book": "williamhill_us",
      "price": 132,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": 130,
      "best": false,
      "bettable": true
     },
@@ -3020,76 +2112,40 @@
     },
     {
      "book": "ballybet",
-     "price": 105,
+     "price": 108,
      "best": false,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Parker Washington",
-   "nkey": "parker washington",
+   "player": "Zay Flowers",
+   "nkey": "zay flowers",
    "pos": "WR/TE",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.177,
-   "model_p_cal": 0.363,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.099,
+   "model_p_cal": 0.238,
    "thin": false,
    "snap_share": 0.74,
-   "best_price": 105,
-   "best_book": "betmgm",
-   "mkt_p": 0.5121951219512195,
-   "n_books": 7,
-   "mkt_p_consensus": 0.5121951219512195,
-   "edge": -0.14919512195121953,
+   "best_price": 150,
+   "best_book": "fanatics",
+   "mkt_p": 0.4,
+   "n_books": 1,
+   "mkt_p_consensus": 0.4,
+   "edge": -0.16200000000000003,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": 105,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": 100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": 100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -105,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -108,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -110,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": -115,
-     "best": false,
+     "price": 150,
+     "best": true,
      "bettable": true
     }
    ]
@@ -3102,49 +2158,49 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.152,
-   "model_p_cal": 0.327,
+   "model_p_cal": 0.33,
    "thin": false,
    "snap_share": 0.85,
-   "best_price": 102,
-   "best_book": "ballybet",
+   "best_price": 100,
+   "best_book": "williamhill_us",
    "mkt_p": 0.5,
    "n_books": 7,
    "mkt_p_consensus": 0.5,
-   "edge": -0.173,
+   "edge": -0.16999999999999998,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
    "wx_wind": 0.0,
    "book_prices": [
     {
-     "book": "ballybet",
-     "price": 102,
+     "book": "williamhill_us",
+     "price": 100,
      "best": true,
      "bettable": true
     },
     {
-     "book": "draftkings",
+     "book": "ballybet",
      "price": 100,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": 100,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "betmgm",
      "price": 100,
-     "best": false,
+     "best": true,
      "bettable": true
     },
     {
      "book": "espnbet",
      "price": 100,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -105,
      "best": false,
      "bettable": true
     },
@@ -3156,75 +2212,7 @@
     },
     {
      "book": "fanatics",
-     "price": -105,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "player": "CeeDee Lamb",
-   "nkey": "ceedee lamb",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.219,
-   "model_p_cal": 0.38,
-   "thin": false,
-   "snap_share": 0.82,
-   "best_price": -115,
-   "best_book": "betmgm",
-   "mkt_p": 0.5555555555555556,
-   "n_books": 7,
-   "mkt_p_consensus": 0.5555555555555556,
-   "edge": -0.17555555555555558,
-   "flag": "",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": -115,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -117,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -120,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanatics",
-     "price": -125,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -125,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -129,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -130,
+     "price": -110,
      "best": false,
      "bettable": true
     }
@@ -3238,17 +2226,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.196,
-   "model_p_cal": 0.368,
+   "model_p_cal": 0.371,
    "thin": false,
    "snap_share": 0.79,
-   "best_price": -114,
+   "best_price": -117,
    "best_book": "ballybet",
-   "mkt_p": 0.5555555555555556,
+   "mkt_p": 0.5652173913043478,
    "n_books": 7,
-   "mkt_p_consensus": 0.5555555555555556,
-   "edge": -0.1875555555555556,
+   "mkt_p_consensus": 0.5652173913043478,
+   "edge": -0.1942173913043478,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -3256,7 +2244,7 @@
    "book_prices": [
     {
      "book": "ballybet",
-     "price": -114,
+     "price": -117,
      "best": true,
      "bettable": true
     },
@@ -3267,19 +2255,13 @@
      "bettable": true
     },
     {
-     "book": "draftkings",
-     "price": -125,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "espnbet",
      "price": -125,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
+     "book": "draftkings",
      "price": -130,
      "best": false,
      "bettable": true
@@ -3295,6 +2277,44 @@
      "price": -136,
      "best": false,
      "bettable": true
+    },
+    {
+     "book": "fanatics",
+     "price": -145,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "player": "Tahj Brooks",
+   "nkey": "tahj brooks",
+   "pos": "RB",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.005,
+   "model_p_cal": 0.062,
+   "thin": false,
+   "snap_share": 0.04,
+   "best_price": 285,
+   "best_book": "fanatics",
+   "mkt_p": 0.2597402597402597,
+   "n_books": 1,
+   "mkt_p_consensus": 0.2597402597402597,
+   "edge": -0.19774025974025972,
+   "flag": "",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": [
+    {
+     "book": "fanatics",
+     "price": 285,
+     "best": true,
+     "bettable": true
     }
    ]
   },
@@ -3306,9 +2326,9 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.113,
-   "model_p_cal": 0.286,
+   "model_p_cal": 0.288,
    "thin": false,
    "snap_share": 0.89,
    "best_price": 102,
@@ -3316,7 +2336,7 @@
    "mkt_p": 0.5,
    "n_books": 7,
    "mkt_p_consensus": 0.5,
-   "edge": -0.21400000000000002,
+   "edge": -0.21200000000000002,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -3329,12 +2349,6 @@
      "bettable": true
     },
     {
-     "book": "williamhill_us",
-     "price": 101,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "draftkings",
      "price": 100,
      "best": false,
@@ -3359,145 +2373,79 @@
      "bettable": true
     },
     {
+     "book": "williamhill_us",
+     "price": -106,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "fanatics",
-     "price": -105,
+     "price": -110,
      "best": false,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Javonte Williams",
-   "nkey": "javonte williams",
+   "player": "Justice Hill",
+   "nkey": "justice hill",
    "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.282,
-   "model_p_cal": 0.427,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.089,
+   "model_p_cal": 0.225,
    "thin": false,
-   "snap_share": 0.74,
-   "best_price": -175,
-   "best_book": "betmgm",
-   "mkt_p": 0.6721311475409836,
-   "n_books": 7,
-   "mkt_p_consensus": 0.6721311475409836,
-   "edge": -0.24513114754098358,
+   "snap_share": 0.45,
+   "best_price": 120,
+   "best_book": "fanatics",
+   "mkt_p": 0.45454545454545453,
+   "n_books": 1,
+   "mkt_p_consensus": 0.45454545454545453,
+   "edge": -0.22954545454545452,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "betmgm",
-     "price": -175,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -190,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -200,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -205,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
-     "price": -210,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -215,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": -215,
-     "best": false,
+     "price": 120,
+     "best": true,
      "bettable": true
     }
    ]
   },
   {
-   "player": "Bhayshul Tuten",
-   "nkey": "bhayshul tuten",
+   "player": "Chase Brown",
+   "nkey": "chase brown",
    "pos": "RB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.186,
-   "model_p_cal": 0.371,
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.137,
+   "model_p_cal": 0.318,
    "thin": false,
-   "snap_share": 0.53,
-   "best_price": -185,
-   "best_book": "fanduel",
-   "mkt_p": 0.6551724137931034,
-   "n_books": 7,
-   "mkt_p_consensus": 0.6551724137931034,
-   "edge": -0.28417241379310343,
+   "snap_share": 0.69,
+   "best_price": -145,
+   "best_book": "fanatics",
+   "mkt_p": 0.5918367346938775,
+   "n_books": 1,
+   "mkt_p_consensus": 0.5918367346938775,
+   "edge": -0.27383673469387754,
    "flag": "",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
    "book_prices": [
     {
-     "book": "fanduel",
-     "price": -185,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -185,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "ballybet",
-     "price": -186,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "williamhill_us",
-     "price": -190,
-     "best": false,
-     "bettable": true
-    },
-    {
      "book": "fanatics",
-     "price": -190,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "betmgm",
-     "price": -190,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -195,
-     "best": false,
+     "price": -145,
+     "best": true,
      "bettable": true
     }
    ]
@@ -3510,17 +2458,17 @@
    "opp": "NYG",
    "game": "NYG@DET",
    "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
+   "implied_total": 28.5,
    "td_share": 0.318,
-   "model_p_cal": 0.461,
+   "model_p_cal": 0.465,
    "thin": false,
    "snap_share": 0.75,
    "best_price": -295,
    "best_book": "betmgm",
-   "mkt_p": 0.7727272727272727,
+   "mkt_p": 0.7701149425287356,
    "n_books": 7,
-   "mkt_p_consensus": 0.7727272727272727,
-   "edge": -0.3117272727272727,
+   "mkt_p_consensus": 0.7701149425287356,
+   "edge": -0.30511494252873556,
    "flag": "",
    "wx_tag": "indoor",
    "wx_precip": 0.0,
@@ -3539,6 +2487,12 @@
      "bettable": true
     },
     {
+     "book": "fanatics",
+     "price": -330,
+     "best": false,
+     "bettable": true
+    },
+    {
      "book": "williamhill_us",
      "price": -335,
      "best": false,
@@ -3546,19 +2500,13 @@
     },
     {
      "book": "draftkings",
-     "price": -340,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "fanduel",
      "price": -350,
      "best": false,
      "bettable": true
     },
     {
-     "book": "fanatics",
-     "price": -375,
+     "book": "fanduel",
+     "price": -360,
      "best": false,
      "bettable": true
     },
@@ -3571,454 +2519,36 @@
    ]
   },
   {
-   "player": "Tanner Hudson",
-   "nkey": "tanner hudson",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.064,
-   "model_p_cal": 0.221,
-   "thin": false,
-   "snap_share": 0.26,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Jake Ferguson",
-   "nkey": "jake ferguson",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.123,
-   "model_p_cal": 0.291,
-   "thin": false,
-   "snap_share": 0.56,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Camden Brown",
-   "nkey": "camden brown",
-   "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.0,
-   "model_p_cal": 0.016,
-   "thin": false,
-   "snap_share": 0.12,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Mark Andrews",
-   "nkey": "mark andrews",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.101,
-   "model_p_cal": 0.241,
-   "thin": false,
-   "snap_share": 0.62,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "LaJohntay Wester",
-   "nkey": "lajohntay wester",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.002,
-   "model_p_cal": 0.031,
-   "thin": false,
-   "snap_share": 0.12,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Erick All",
-   "nkey": "erick all",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.007,
-   "model_p_cal": 0.075,
-   "thin": false,
-   "snap_share": 0.32,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Matthew Hibner",
-   "nkey": "matthew hibner",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.019,
-   "model_p_cal": 0.107,
-   "thin": false,
-   "snap_share": 0.47,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Tyler Huntley",
-   "nkey": "tyler huntley",
-   "pos": "QB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.056,
-   "model_p_cal": 0.182,
-   "thin": false,
-   "snap_share": 0.74,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Jacoby Brissett",
-   "nkey": "jacoby brissett",
-   "pos": "QB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.049,
-   "model_p_cal": 0.171,
-   "thin": false,
-   "snap_share": 0.97,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Mitchell Tinsley",
-   "nkey": "mitchell tinsley",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.092,
-   "model_p_cal": 0.263,
-   "thin": false,
-   "snap_share": 0.22,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Tee Higgins",
-   "nkey": "tee higgins",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.171,
-   "model_p_cal": 0.351,
-   "thin": false,
-   "snap_share": 0.79,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Emari Demercado",
-   "nkey": "emari demercado",
+   "player": "Samaje Perine",
+   "nkey": "samaje perine",
    "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.05,
-   "model_p_cal": 0.191,
-   "thin": false,
-   "snap_share": 0.16,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Josh Cuevas",
-   "nkey": "josh cuevas",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
+   "team": "CIN",
+   "opp": "BAL",
    "game": "BAL@CIN",
    "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.057,
-   "model_p_cal": 0.183,
+   "implied_total": 29.0,
+   "td_share": 0.098,
+   "model_p_cal": 0.271,
    "thin": false,
-   "snap_share": 0.22,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
+   "snap_share": 0.39,
+   "best_price": -155,
+   "best_book": "fanatics",
+   "mkt_p": 0.6078431372549019,
+   "n_books": 1,
+   "mkt_p_consensus": 0.6078431372549019,
+   "edge": -0.3368431372549019,
+   "flag": "",
    "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Ja'Kobi Lane",
-   "nkey": "jakobi lane",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.145,
-   "model_p_cal": 0.285,
-   "thin": false,
-   "snap_share": 0.58,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Phil Mafah",
-   "nkey": "phil mafah",
-   "pos": "RB",
-   "team": "NYG",
-   "opp": "DET",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 22.0,
-   "td_share": 0.136,
-   "model_p_cal": 0.279,
-   "thin": false,
-   "snap_share": 0.04,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Jaxson Dart",
-   "nkey": "jaxson dart",
-   "pos": "QB",
-   "team": "NYG",
-   "opp": "DET",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 22.0,
-   "td_share": 0.112,
-   "model_p_cal": 0.254,
-   "thin": false,
-   "snap_share": 0.56,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Justice Hill",
-   "nkey": "justice hill",
-   "pos": "RB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.085,
-   "model_p_cal": 0.222,
-   "thin": false,
-   "snap_share": 0.45,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Lamar Jackson",
-   "nkey": "lamar jackson",
-   "pos": "QB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.073,
-   "model_p_cal": 0.206,
-   "thin": false,
-   "snap_share": 0.71,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
+   "wx_wind": 4.5,
+   "book_prices": [
+    {
+     "book": "fanatics",
+     "price": -155,
+     "best": true,
+     "bettable": true
+    }
+   ]
   },
   {
    "player": "Darnell Mooney",
@@ -4046,18 +2576,18 @@
    "book_prices": []
   },
   {
-   "player": "Joe Burrow",
-   "nkey": "joe burrow",
-   "pos": "QB",
-   "team": "CIN",
-   "opp": "BAL",
+   "player": "Gage Larvadain",
+   "nkey": "gage larvadain",
+   "pos": "WR/TE",
+   "team": "BAL",
+   "opp": "CIN",
    "game": "BAL@CIN",
    "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.08,
-   "model_p_cal": 0.246,
+   "implied_total": 21.5,
+   "td_share": 0.018,
+   "model_p_cal": 0.104,
    "thin": false,
-   "snap_share": 0.97,
+   "snap_share": 0.03,
    "best_price": null,
    "best_book": null,
    "mkt_p": null,
@@ -4067,22 +2597,22 @@
    "flag": "no price",
    "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 3.5,
+   "wx_wind": 4.5,
    "book_prices": []
   },
   {
-   "player": "Jordan Hudson",
-   "nkey": "jordan hudson",
+   "player": "Chris Moore",
+   "nkey": "chris moore",
    "pos": "WR/TE",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.014,
-   "model_p_cal": 0.102,
-   "thin": true,
-   "snap_share": 0.01,
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.093,
+   "model_p_cal": 0.23,
+   "thin": false,
+   "snap_share": 0.32,
    "best_price": null,
    "best_book": null,
    "mkt_p": null,
@@ -4090,9 +2620,59 @@
    "mkt_p_consensus": null,
    "edge": null,
    "flag": "no price",
-   "wx_tag": "indoor",
+   "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Devontez Walker",
+   "nkey": "devontez walker",
+   "pos": "WR/TE",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.062,
+   "model_p_cal": 0.191,
+   "thin": false,
+   "snap_share": 0.36,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Durham Smythe",
+   "nkey": "durham smythe",
+   "pos": "WR/TE",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.025,
+   "model_p_cal": 0.121,
+   "thin": false,
+   "snap_share": 0.49,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
    "book_prices": []
   },
   {
@@ -4121,93 +2701,18 @@
    "book_prices": []
   },
   {
-   "player": "Derrick Henry",
-   "nkey": "derrick henry",
-   "pos": "RB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.342,
-   "model_p_cal": 0.424,
-   "thin": false,
-   "snap_share": 0.55,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Drew Sample",
-   "nkey": "drew sample",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.026,
-   "model_p_cal": 0.143,
-   "thin": false,
-   "snap_share": 0.53,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Jashaun Corbin",
-   "nkey": "jashaun corbin",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.003,
-   "model_p_cal": 0.045,
-   "thin": false,
-   "snap_share": 0.14,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Elijah Sarratt",
-   "nkey": "elijah sarratt",
+   "player": "LaJohntay Wester",
+   "nkey": "lajohntay wester",
    "pos": "WR/TE",
    "team": "BAL",
    "opp": "CIN",
    "game": "BAL@CIN",
    "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.001,
-   "model_p_cal": 0.022,
-   "thin": true,
-   "snap_share": 0.26,
+   "implied_total": 21.5,
+   "td_share": 0.002,
+   "model_p_cal": 0.031,
+   "thin": false,
+   "snap_share": 0.12,
    "best_price": null,
    "best_book": null,
    "mkt_p": null,
@@ -4217,432 +2722,7 @@
    "flag": "no price",
    "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "LeQuint Allen Jr.",
-   "nkey": "lequint allen",
-   "pos": "RB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.023,
-   "model_p_cal": 0.138,
-   "thin": false,
-   "snap_share": 0.14,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Mike Gesicki",
-   "nkey": "mike gesicki",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.135,
-   "model_p_cal": 0.314,
-   "thin": false,
-   "snap_share": 0.42,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Israel Abanikanda",
-   "nkey": "israel abanikanda",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.001,
-   "model_p_cal": 0.019,
-   "thin": true,
-   "snap_share": 0.07,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Jack Endries",
-   "nkey": "jack endries",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.025,
-   "model_p_cal": 0.141,
-   "thin": false,
-   "snap_share": 0.24,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Gage Larvadain",
-   "nkey": "gage larvadain",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.022,
-   "model_p_cal": 0.114,
-   "thin": false,
-   "snap_share": 0.03,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Samaje Perine",
-   "nkey": "samaje perine",
-   "pos": "RB",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.082,
-   "model_p_cal": 0.249,
-   "thin": false,
-   "snap_share": 0.39,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Braxton Berrios",
-   "nkey": "braxton berrios",
-   "pos": "WR/TE",
-   "team": "NYG",
-   "opp": "DET",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 22.0,
-   "td_share": 0.012,
-   "model_p_cal": 0.086,
-   "thin": false,
-   "snap_share": 0.09,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Rasheen Ali",
-   "nkey": "rasheen ali",
-   "pos": "RB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.016,
-   "model_p_cal": 0.097,
-   "thin": false,
-   "snap_share": 0.01,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Rashod Bateman",
-   "nkey": "rashod bateman",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.076,
-   "model_p_cal": 0.211,
-   "thin": false,
-   "snap_share": 0.72,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Chris Moore",
-   "nkey": "chris moore",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.093,
-   "model_p_cal": 0.231,
-   "thin": false,
-   "snap_share": 0.32,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Dohnte Meyers",
-   "nkey": "dohnte meyers",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.023,
-   "model_p_cal": 0.135,
-   "thin": false,
-   "snap_share": 0.38,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Larry Borom",
-   "nkey": "larry borom",
-   "pos": "OTHER",
-   "team": "DET",
-   "opp": "NYG",
-   "game": "NYG@DET",
-   "commence": "2026-12-29T01:15:00Z",
-   "implied_total": 28.0,
-   "td_share": 0.033,
-   "model_p_cal": 0.16,
-   "thin": true,
-   "snap_share": 0.34,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Tahj Brooks",
-   "nkey": "tahj brooks",
-   "pos": "RB",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.005,
-   "model_p_cal": 0.06,
-   "thin": false,
-   "snap_share": 0.04,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Devontez Walker",
-   "nkey": "devontez walker",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.062,
-   "model_p_cal": 0.192,
-   "thin": false,
-   "snap_share": 0.36,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Joe Flacco",
-   "nkey": "joe flacco",
-   "pos": "QB",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.037,
-   "model_p_cal": 0.17,
-   "thin": false,
-   "snap_share": 0.07,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Andrei Iosivas",
-   "nkey": "andrei iosivas",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.065,
-   "model_p_cal": 0.223,
-   "thin": false,
-   "snap_share": 0.52,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Ja'Marr Chase",
-   "nkey": "jamarr chase",
-   "pos": "WR/TE",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.241,
-   "model_p_cal": 0.411,
-   "thin": false,
-   "snap_share": 0.85,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
+   "wx_wind": 4.5,
    "book_prices": []
   },
   {
@@ -4671,18 +2751,18 @@
    "book_prices": []
   },
   {
-   "player": "Colbie Young",
-   "nkey": "colbie young",
-   "pos": "WR/TE",
+   "player": "Kendall Milton",
+   "nkey": "kendall milton",
+   "pos": "RB",
    "team": "CIN",
    "opp": "BAL",
    "game": "BAL@CIN",
    "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.048,
-   "model_p_cal": 0.193,
+   "implied_total": 29.0,
+   "td_share": 0.009,
+   "model_p_cal": 0.085,
    "thin": false,
-   "snap_share": 0.3,
+   "snap_share": 0.08,
    "best_price": null,
    "best_book": null,
    "mkt_p": null,
@@ -4692,7 +2772,282 @@
    "flag": "no price",
    "wx_tag": "clear",
    "wx_precip": 0.0,
-   "wx_wind": 3.5,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Tyler Huntley",
+   "nkey": "tyler huntley",
+   "pos": "QB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.056,
+   "model_p_cal": 0.181,
+   "thin": false,
+   "snap_share": 0.74,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Erick All",
+   "nkey": "erick all",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.007,
+   "model_p_cal": 0.076,
+   "thin": false,
+   "snap_share": 0.32,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Larry Borom",
+   "nkey": "larry borom",
+   "pos": "OTHER",
+   "team": "DET",
+   "opp": "NYG",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 28.5,
+   "td_share": 0.033,
+   "model_p_cal": 0.162,
+   "thin": true,
+   "snap_share": 0.34,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
+   "book_prices": []
+  },
+  {
+   "player": "Tanner Hudson",
+   "nkey": "tanner hudson",
+   "pos": "WR/TE",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.064,
+   "model_p_cal": 0.222,
+   "thin": false,
+   "snap_share": 0.26,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Joe Fagnano",
+   "nkey": "joe fagnano",
+   "pos": "QB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.011,
+   "model_p_cal": 0.081,
+   "thin": false,
+   "snap_share": 0.7,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Jaxson Dart",
+   "nkey": "jaxson dart",
+   "pos": "QB",
+   "team": "NYG",
+   "opp": "DET",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 22.0,
+   "td_share": 0.112,
+   "model_p_cal": 0.254,
+   "thin": false,
+   "snap_share": 0.56,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
+   "book_prices": []
+  },
+  {
+   "player": "Joe Flacco",
+   "nkey": "joe flacco",
+   "pos": "QB",
+   "team": "CIN",
+   "opp": "BAL",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 29.0,
+   "td_share": 0.032,
+   "model_p_cal": 0.159,
+   "thin": false,
+   "snap_share": 0.07,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Lamar Jackson",
+   "nkey": "lamar jackson",
+   "pos": "QB",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.073,
+   "model_p_cal": 0.205,
+   "thin": false,
+   "snap_share": 0.71,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Phil Mafah",
+   "nkey": "phil mafah",
+   "pos": "RB",
+   "team": "NYG",
+   "opp": "DET",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 22.0,
+   "td_share": 0.136,
+   "model_p_cal": 0.279,
+   "thin": false,
+   "snap_share": 0.04,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
+   "book_prices": []
+  },
+  {
+   "player": "Rashod Bateman",
+   "nkey": "rashod bateman",
+   "pos": "WR/TE",
+   "team": "BAL",
+   "opp": "CIN",
+   "game": "BAL@CIN",
+   "commence": "2027-01-01T01:15:00Z",
+   "implied_total": 21.5,
+   "td_share": 0.076,
+   "model_p_cal": 0.21,
+   "thin": false,
+   "snap_share": 0.72,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "clear",
+   "wx_precip": 0.0,
+   "wx_wind": 4.5,
+   "book_prices": []
+  },
+  {
+   "player": "Braxton Berrios",
+   "nkey": "braxton berrios",
+   "pos": "WR/TE",
+   "team": "NYG",
+   "opp": "DET",
+   "game": "NYG@DET",
+   "commence": "2026-12-29T01:15:00Z",
+   "implied_total": 22.0,
+   "td_share": 0.012,
+   "model_p_cal": 0.086,
+   "thin": false,
+   "snap_share": 0.09,
+   "best_price": null,
+   "best_book": null,
+   "mkt_p": null,
+   "n_books": null,
+   "mkt_p_consensus": null,
+   "edge": null,
+   "flag": "no price",
+   "wx_tag": "indoor",
+   "wx_precip": 0.0,
+   "wx_wind": 0.0,
    "book_prices": []
   },
   {
@@ -4708,156 +3063,6 @@
    "model_p_cal": 0.36,
    "thin": false,
    "snap_share": 0.05,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Zay Flowers",
-   "nkey": "zay flowers",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.1,
-   "model_p_cal": 0.24,
-   "thin": false,
-   "snap_share": 0.74,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Joe Fagnano",
-   "nkey": "joe fagnano",
-   "pos": "QB",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.011,
-   "model_p_cal": 0.081,
-   "thin": false,
-   "snap_share": 0.7,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Chase Brown",
-   "nkey": "chase brown",
-   "pos": "RB",
-   "team": "CIN",
-   "opp": "BAL",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 28.75,
-   "td_share": 0.137,
-   "model_p_cal": 0.317,
-   "thin": false,
-   "snap_share": 0.69,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Quinn Ewers",
-   "nkey": "quinn ewers",
-   "pos": "QB",
-   "team": "JAX",
-   "opp": "DAL",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 30.0,
-   "td_share": 0.027,
-   "model_p_cal": 0.15,
-   "thin": false,
-   "snap_share": 0.41,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "indoor",
-   "wx_precip": 0.0,
-   "wx_wind": 0.0,
-   "book_prices": []
-  },
-  {
-   "player": "Durham Smythe",
-   "nkey": "durham smythe",
-   "pos": "WR/TE",
-   "team": "BAL",
-   "opp": "CIN",
-   "game": "BAL@CIN",
-   "commence": "2027-01-01T01:15:00Z",
-   "implied_total": 21.75,
-   "td_share": 0.025,
-   "model_p_cal": 0.122,
-   "thin": false,
-   "snap_share": 0.49,
-   "best_price": null,
-   "best_book": null,
-   "mkt_p": null,
-   "n_books": null,
-   "mkt_p_consensus": null,
-   "edge": null,
-   "flag": "no price",
-   "wx_tag": "clear",
-   "wx_precip": 0.0,
-   "wx_wind": 3.5,
-   "book_prices": []
-  },
-  {
-   "player": "Kendre Miller",
-   "nkey": "kendre miller",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "JAX",
-   "game": "JAX@DAL",
-   "commence": "2026-12-28T01:20:00Z",
-   "implied_total": 26.75,
-   "td_share": 0.143,
-   "model_p_cal": 0.313,
-   "thin": false,
-   "snap_share": 0.3,
    "best_price": null,
    "best_book": null,
    "mkt_p": null,
