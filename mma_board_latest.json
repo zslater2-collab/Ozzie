@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated": "2026-12-28 16:30Z",
-  "n_rows": 4,
-  "n_fights": 2,
-  "n_cards": 3,
+  "generated": "2026-12-28 23:24Z",
+  "n_rows": 6,
+  "n_fights": 3,
+  "n_cards": 7,
   "books": [
    "draftkings",
    "espnbet",
    "fanduel",
    "williamhill_us"
   ],
-  "credits_left": "79601",
+  "credits_left": "79356",
   "sports": [
    "Boxing",
    "MMA"
@@ -110,23 +110,23 @@
    "card_date": "2027-01-16",
    "commence": "2027-01-16T22:00:00Z",
    "is_main": true,
-   "best_price": -125,
+   "best_price": -130,
    "best_book": "espnbet",
    "worst_price": -140,
    "n_books": 4,
-   "fair_p": 0.5457,
-   "mkt_p": 0.5556,
-   "ev_best": -1.78,
-   "shop_gain": 0.0278,
+   "fair_p": 0.5467,
+   "mkt_p": 0.5652,
+   "ev_best": -3.28,
+   "shop_gain": 0.0181,
    "hedge_price": 114,
    "hedge_book": "draftkings",
-   "combined_hold": 0.0228,
+   "combined_hold": 0.0325,
    "low_hold": false,
    "arb": false,
    "book_prices": [
     {
      "book": "espnbet",
-     "price": -125,
+     "price": -130,
      "best": true,
      "bettable": true
     },
@@ -162,13 +162,13 @@
    "best_book": "draftkings",
    "worst_price": 105,
    "n_books": 4,
-   "fair_p": 0.4543,
+   "fair_p": 0.4533,
    "mkt_p": 0.4673,
-   "ev_best": -2.77,
+   "ev_best": -2.98,
    "shop_gain": 0.0205,
-   "hedge_price": -125,
+   "hedge_price": -130,
    "hedge_book": "espnbet",
-   "combined_hold": 0.0228,
+   "combined_hold": 0.0325,
    "low_hold": false,
    "arb": false,
    "book_prices": [
@@ -179,14 +179,14 @@
      "bettable": true
     },
     {
-     "book": "fanduel",
+     "book": "espnbet",
      "price": 110,
      "best": false,
      "bettable": true
     },
     {
-     "book": "espnbet",
-     "price": 105,
+     "book": "fanduel",
+     "price": 110,
      "best": false,
      "bettable": true
     },
@@ -194,6 +194,66 @@
      "book": "williamhill_us",
      "price": 105,
      "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Roberto Soldic",
+   "opponent": "Daniel Rodriguez",
+   "card": "2027-01-17 - Roberto Soldic vs Daniel Rodriguez",
+   "card_date": "2027-01-17",
+   "commence": "2027-01-17T01:00:00Z",
+   "is_main": true,
+   "best_price": -650,
+   "best_book": "espnbet",
+   "worst_price": -650,
+   "n_books": 1,
+   "fair_p": 0.8198,
+   "mkt_p": 0.8667,
+   "ev_best": -5.41,
+   "shop_gain": 0.0,
+   "hedge_price": 425,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0571,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": -650,
+     "best": true,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Daniel Rodriguez",
+   "opponent": "Roberto Soldic",
+   "card": "2027-01-17 - Roberto Soldic vs Daniel Rodriguez",
+   "card_date": "2027-01-17",
+   "commence": "2027-01-17T01:00:00Z",
+   "is_main": true,
+   "best_price": 425,
+   "best_book": "espnbet",
+   "worst_price": 425,
+   "n_books": 1,
+   "fair_p": 0.1802,
+   "mkt_p": 0.1905,
+   "ev_best": -5.41,
+   "shop_gain": 0.0,
+   "hedge_price": -650,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0571,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "espnbet",
+     "price": 425,
+     "best": true,
      "bettable": true
     }
    ]
