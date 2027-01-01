@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated": "2027-01-01 01:28Z",
+  "generated": "2027-01-01 20:53Z",
   "n_rows": 6,
   "n_fights": 3,
-  "n_cards": 3,
+  "n_cards": 2,
   "books": [
    "betmgm",
    "draftkings",
@@ -11,7 +11,7 @@
    "fanduel",
    "williamhill_us"
   ],
-  "credits_left": "99919",
+  "credits_left": "99694",
   "sports": [
    "Boxing",
    "MMA"
@@ -105,12 +105,54 @@
   },
   {
    "sport": "MMA",
-   "fighter": "Steve Garcia Jr.",
-   "opponent": "Yair Rodriguez",
-   "card": "2027-01-16 - Steve Garcia Jr. vs Yair Rodriguez",
+   "fighter": "Roberto Soldic",
+   "opponent": "Daniel Rodriguez",
+   "card": "2027-01-16 - Daniel Rodriguez vs Roberto Soldic",
    "card_date": "2027-01-16",
    "commence": "2027-01-16T22:00:00Z",
    "is_main": true,
+   "best_price": -550,
+   "best_book": "betmgm",
+   "worst_price": -750,
+   "n_books": 3,
+   "fair_p": 0.8271,
+   "mkt_p": 0.8462,
+   "ev_best": -2.25,
+   "shop_gain": 0.0362,
+   "hedge_price": 475,
+   "hedge_book": "espnbet",
+   "combined_hold": 0.0201,
+   "low_hold": false,
+   "arb": false,
+   "book_prices": [
+    {
+     "book": "betmgm",
+     "price": -550,
+     "best": true,
+     "bettable": true
+    },
+    {
+     "book": "draftkings",
+     "price": -625,
+     "best": false,
+     "bettable": true
+    },
+    {
+     "book": "espnbet",
+     "price": -750,
+     "best": false,
+     "bettable": true
+    }
+   ]
+  },
+  {
+   "sport": "MMA",
+   "fighter": "Steve Garcia Jr.",
+   "opponent": "Yair Rodriguez",
+   "card": "2027-01-16 - Daniel Rodriguez vs Roberto Soldic",
+   "card_date": "2027-01-16",
+   "commence": "2027-01-16T22:00:00Z",
+   "is_main": false,
    "best_price": -120,
    "best_book": "espnbet",
    "worst_price": -140,
@@ -161,10 +203,10 @@
    "sport": "MMA",
    "fighter": "Yair Rodriguez",
    "opponent": "Steve Garcia Jr.",
-   "card": "2027-01-16 - Steve Garcia Jr. vs Yair Rodriguez",
+   "card": "2027-01-16 - Daniel Rodriguez vs Roberto Soldic",
    "card_date": "2027-01-16",
    "commence": "2027-01-16T22:00:00Z",
-   "is_main": true,
+   "is_main": false,
    "best_price": 114,
    "best_book": "draftkings",
    "worst_price": 100,
@@ -213,53 +255,11 @@
   },
   {
    "sport": "MMA",
-   "fighter": "Roberto Soldic",
-   "opponent": "Daniel Rodriguez",
-   "card": "2027-01-17 - Roberto Soldic vs Daniel Rodriguez",
-   "card_date": "2027-01-17",
-   "commence": "2027-01-17T01:00:00Z",
-   "is_main": true,
-   "best_price": -550,
-   "best_book": "betmgm",
-   "worst_price": -750,
-   "n_books": 3,
-   "fair_p": 0.8271,
-   "mkt_p": 0.8462,
-   "ev_best": -2.25,
-   "shop_gain": 0.0362,
-   "hedge_price": 475,
-   "hedge_book": "espnbet",
-   "combined_hold": 0.0201,
-   "low_hold": false,
-   "arb": false,
-   "book_prices": [
-    {
-     "book": "betmgm",
-     "price": -550,
-     "best": true,
-     "bettable": true
-    },
-    {
-     "book": "draftkings",
-     "price": -625,
-     "best": false,
-     "bettable": true
-    },
-    {
-     "book": "espnbet",
-     "price": -750,
-     "best": false,
-     "bettable": true
-    }
-   ]
-  },
-  {
-   "sport": "MMA",
    "fighter": "Daniel Rodriguez",
    "opponent": "Roberto Soldic",
-   "card": "2027-01-17 - Roberto Soldic vs Daniel Rodriguez",
-   "card_date": "2027-01-17",
-   "commence": "2027-01-17T01:00:00Z",
+   "card": "2027-01-16 - Daniel Rodriguez vs Roberto Soldic",
+   "card_date": "2027-01-16",
+   "commence": "2027-01-16T22:00:00Z",
    "is_main": true,
    "best_price": 475,
    "best_book": "espnbet",
