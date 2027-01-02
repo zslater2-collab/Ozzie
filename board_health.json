@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02 07:14Z",
+ "checked_at": "2027-01-02 15:52Z",
  "n_stale": 1,
  "boards": [
   {
@@ -7,31 +7,33 @@
    "file": "hr_board_latest.json",
    "workflow": "hr_board.yml",
    "max_age_h": 10,
-   "age_h": 6.28,
+   "age_h": 14.91,
    "source": "generated_at",
    "rows": 0,
    "stamp": "2027-01-02 00:58Z",
-   "status": "ok",
-   "consecutive_stale": 0
+   "status": "idle",
+   "note": "no upcoming events -- offseason/empty slate, not an outage",
+   "consecutive_stale": 1
   },
   {
    "name": "NFL TD",
    "file": "td_board_latest.json",
    "workflow": "td_board.yml",
    "max_age_h": 22,
-   "age_h": 32.53,
+   "age_h": 41.16,
    "source": "meta.generated",
    "rows": 571,
    "stamp": "2026-12-31 22:43Z",
    "status": "stale",
-   "consecutive_stale": 2
+   "consecutive_stale": 3,
+   "escalate": true
   },
   {
    "name": "NHL goals",
    "file": "nhl_board_latest.json",
    "workflow": "nhl_board.yml",
    "max_age_h": 16,
-   "age_h": 3.69,
+   "age_h": 12.33,
    "source": "meta.generated",
    "rows": 500,
    "stamp": "2027-01-02 03:33Z",
@@ -43,7 +45,7 @@
    "file": "mma_board_latest.json",
    "workflow": "mma_board.yml",
    "max_age_h": 16,
-   "age_h": 5.93,
+   "age_h": 14.56,
    "source": "meta.generated",
    "rows": 6,
    "stamp": "2027-01-02 01:19Z",
