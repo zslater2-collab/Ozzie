@@ -27,7 +27,16 @@ FOCUS_MAX_IMPLIED = 0.07
 def is_focus(mkt, pos, thin, mkt_p):
     return bool(mkt=="ATD_longshot" and pos=="WR/TE" and thin is False
                 and mkt_p is not None and mkt_p <= FOCUS_MAX_IMPLIED)
-SEASON = int(os.environ.get("NFL_SEASON", dt.date.today().year))
+def _nfl_season_today():
+    # The NFL season LABEL rolls over in SEPTEMBER: January/February games belong to the previous
+    # year's season (Jan 2027 = the 2026 playoffs). This was dt.date.today().year, so from
+    # 2027-01-01 every run asked nflreadpy for season 2027 and it refused outright
+    # ("Season must be between 2006 and 2026") -- the board was down all day 2027-01-02.
+    # current_week() did NOT raise on the bad season, it just got an empty schedule and returned
+    # week 1, so the wrong-season bug would have mislabelled the tracker even without the crash.
+    t = dt.date.today()
+    return t.year if t.month >= 9 else t.year - 1
+SEASON = int(os.environ.get("NFL_SEASON", _nfl_season_today()))
 KEY    = os.environ.get("ODDS_API_KEY", "")
 B, S   = "https://api.the-odds-api.com/v4", "americanfootball_nfl"
 MA_BOOKS = "draftkings,fanduel,betmgm,williamhill_us,fanatics,espnbet,ballybet"
