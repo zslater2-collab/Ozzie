@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "note": "played-but-no-stat graded as a result; inactive voided; excluded weeks [(2026, 3)] (bad logged prices)",
   "excluded_weeks": [
     [
@@ -8,47 +8,47 @@
     ]
   ],
   "markets": {
-    "RECV_under_combo": {
-      "n": 304,
-      "hit": 0.6151,
-      "roi": 0.1255
-    },
     "ATD_longshot": {
-      "n": 528,
-      "hit": 0.0549,
-      "roi": 0.2225
+      "n": 533,
+      "hit": 0.0563,
+      "roi": 0.2786
+    },
+    "RECV_under_combo": {
+      "n": 306,
+      "hit": 0.6111,
+      "roi": 0.1181
     }
   },
   "focus_slice": {
-    "n": 528,
-    "hit": 0.0549,
-    "roi": 0.2225,
-    "wins": 29,
-    "units": 117.5
+    "n": 533,
+    "hit": 0.0563,
+    "roi": 0.2786,
+    "wins": 30,
+    "units": 148.5
   },
   "focus_by_price_band": {
+    "core <=+2000": {
+      "n": 294,
+      "hit": 0.0612,
+      "roi": 0.0833
+    },
+    "mid +2000..6000": {
+      "n": 237,
+      "hit": 0.0506,
+      "roi": 0.5316
+    },
     "deep >+6000": {
       "n": 2,
       "hit": 0.0,
       "roi": -1.0
-    },
-    "mid +2000..6000": {
-      "n": 234,
-      "hit": 0.047,
-      "roi": 0.3974
-    },
-    "core <=+2000": {
-      "n": 292,
-      "hit": 0.0616,
-      "roi": 0.0908
     }
   },
   "recv_by_line": {
     "line >=4.5": {
-      "n": 304,
-      "hit": 0.6151,
-      "impl": 0.5563,
-      "roi": 0.1255
+      "n": 306,
+      "hit": 0.6111,
+      "impl": 0.5562,
+      "roi": 0.1181
     }
   }
 }
